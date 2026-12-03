@@ -1,0 +1,42 @@
+{
+  "components": {
+    "components-box": {
+      "id": "components-box",
+      "path": "./src/components/Box.stories.tsx",
+      "name": "Box",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Box",
+        "exportName": "Box",
+        "filePath": "src/components/Box.tsx",
+        "props": {
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "\"info\" | \"default\" | \"muted\" | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null
+          }
+        }
+      },
+      "argTypes": {
+        "variant": {
+          "name": "variant",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "\"info\" | \"default\" | \"muted\" | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "\"info\" | \"default\" | \"muted\" | null | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,656 @@
+{
+  "components": {
+    "components-tree": {
+      "id": "components-tree",
+      "path": "./src/components/Tree.stories.tsx",
+      "name": "Tree",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Tree",
+        "exportName": "Tree",
+        "filePath": "src/components/Tree.tsx",
+        "props": {
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<TreeHandle> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TreeProps",
+              "fileName": "src/components/Tree.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TreeProps",
+                "fileName": "src/components/Tree.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"sm\" | \"md\" | \"lg\"",
+              "value": [
+                {
+                  "value": "\"sm\""
+                },
+                {
+                  "value": "\"md\""
+                },
+                {
+                  "value": "\"lg\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'md'"
+            },
+            "parent": {
+              "name": "TreeProps",
+              "fileName": "src/components/Tree.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TreeProps",
+                "fileName": "src/components/Tree.tsx"
+              }
+            ]
+          },
+          "selectable": {
+            "name": "selectable",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "트리 노드 선택 기능 활성화 여부",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "TreeProps",
+              "fileName": "src/components/Tree.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TreeProps",
+                "fileName": "src/components/Tree.tsx"
+              }
+            ]
+          },
+          "selectedId": {
+            "name": "selectedId",
+            "required": false,
+            "type": {
+              "name": "string | null | undefined"
+            },
+            "description": "현재 선택된 아이템 ID (Controlled)",
+            "defaultValue": null,
+            "parent": {
+              "name": "TreeProps",
+              "fileName": "src/components/Tree.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TreeProps",
+                "fileName": "src/components/Tree.tsx"
+              }
+            ]
+          },
+          "defaultSelectedId": {
+            "name": "defaultSelectedId",
+            "required": false,
+            "type": {
+              "name": "string | null | undefined"
+            },
+            "description": "초기 선택될 기본 아이템 ID (Uncontrolled)",
+            "defaultValue": {
+              "value": "null"
+            },
+            "parent": {
+              "name": "TreeProps",
+              "fileName": "src/components/Tree.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TreeProps",
+                "fileName": "src/components/Tree.tsx"
+              }
+            ]
+          },
+          "onSelectedIdChange": {
+            "name": "onSelectedIdChange",
+            "required": false,
+            "type": {
+              "name": "(itemId: string) => void"
+            },
+            "description": "선택된 아이템 ID 변경 시 호출되는 콜백",
+            "defaultValue": null,
+            "parent": {
+              "name": "TreeProps",
+              "fileName": "src/components/Tree.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TreeProps",
+                "fileName": "src/components/Tree.tsx"
+              }
+            ]
+          },
+          "expandedIds": {
+            "name": "expandedIds",
+            "required": false,
+            "type": {
+              "name": "readonly string[]",
+              "element": {
+                "name": "string"
+              }
+            },
+            "description": "현재 펼쳐진 부모 노드 ID 목록 (Controlled)",
+            "defaultValue": null,
+            "parent": {
+              "name": "TreeProps",
+              "fileName": "src/components/Tree.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TreeProps",
+                "fileName": "src/components/Tree.tsx"
+              }
+            ]
+          },
+          "defaultExpandedIds": {
+            "name": "defaultExpandedIds",
+            "required": false,
+            "type": {
+              "name": "readonly string[]",
+              "element": {
+                "name": "string"
+              }
+            },
+            "description": "초기 펼침 상태인 기본 노드 ID 목록 (Uncontrolled)",
+            "defaultValue": {
+              "value": "[]"
+            },
+            "parent": {
+              "name": "TreeProps",
+              "fileName": "src/components/Tree.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TreeProps",
+                "fileName": "src/components/Tree.tsx"
+              }
+            ]
+          },
+          "onExpandedIdsChange": {
+            "name": "onExpandedIdsChange",
+            "required": false,
+            "type": {
+              "name": "(ids: string[]) => void"
+            },
+            "description": "펼쳐진 노드 ID 목록 변경 시 호출되는 콜백",
+            "defaultValue": null,
+            "parent": {
+              "name": "TreeProps",
+              "fileName": "src/components/Tree.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TreeProps",
+                "fileName": "src/components/Tree.tsx"
+              }
+            ]
+          },
+          "onItemClick": {
+            "name": "onItemClick",
+            "required": false,
+            "type": {
+              "name": "(itemId: string) => void"
+            },
+            "description": "트리 아이템 클릭 시 호출되는 콜백",
+            "defaultValue": null,
+            "parent": {
+              "name": "TreeProps",
+              "fileName": "src/components/Tree.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TreeProps",
+                "fileName": "src/components/Tree.tsx"
+              }
+            ]
+          },
+          "expandableIds": {
+            "name": "expandableIds",
+            "required": false,
+            "type": {
+              "name": "readonly string[]",
+              "element": {
+                "name": "string"
+              }
+            },
+            "description": "자식이 없더라도 펼침 아이콘을 강제로 표시할 노드 ID 목록 (지연 로딩용)",
+            "defaultValue": null,
+            "parent": {
+              "name": "TreeProps",
+              "fileName": "src/components/Tree.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TreeProps",
+                "fileName": "src/components/Tree.tsx"
+              }
+            ]
+          },
+          "searchQuery": {
+            "name": "searchQuery",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "노드 라벨 필터링 및 하이라이트에 사용할 검색어",
+            "defaultValue": {
+              "value": "''"
+            },
+            "parent": {
+              "name": "TreeProps",
+              "fileName": "src/components/Tree.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TreeProps",
+                "fileName": "src/components/Tree.tsx"
+              }
+            ]
+          },
+          "searchDebounceMs": {
+            "name": "searchDebounceMs",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "검색어 입력 디바운스 지연 시간 (ms)",
+            "defaultValue": {
+              "value": "180"
+            },
+            "parent": {
+              "name": "TreeProps",
+              "fileName": "src/components/Tree.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TreeProps",
+                "fileName": "src/components/Tree.tsx"
+              }
+            ]
+          },
+          "filterOnSearch": {
+            "name": "filterOnSearch",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "searchQuery 입력 시 일치하지 않는 TreeItem 자동 숨김 여부 (기본값: true)",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "TreeProps",
+              "fileName": "src/components/Tree.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TreeProps",
+                "fileName": "src/components/Tree.tsx"
+              }
+            ]
+          },
+          "emptyMessage": {
+            "name": "emptyMessage",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "검색 결과가 없거나 트리가 비어 있을 때 표시할 안내 UI",
+            "defaultValue": {
+              "value": "'항목이 없습니다.'"
+            },
+            "parent": {
+              "name": "TreeProps",
+              "fileName": "src/components/Tree.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TreeProps",
+                "fileName": "src/components/Tree.tsx"
+              }
+            ]
+          },
+          "indentSize": {
+            "name": "indentSize",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "계층 깊이(depth)당 들여쓰기 간격 (px)",
+            "defaultValue": {
+              "value": "16"
+            },
+            "parent": {
+              "name": "TreeProps",
+              "fileName": "src/components/Tree.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TreeProps",
+                "fileName": "src/components/Tree.tsx"
+              }
+            ]
+          },
+          "showIndentGuides": {
+            "name": "showIndentGuides",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "계층 구조를 시각적으로 연결하는 수직 들여쓰기 가이드선 표시 여부",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "TreeProps",
+              "fileName": "src/components/Tree.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TreeProps",
+                "fileName": "src/components/Tree.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<TreeHandle> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<TreeHandle> | undefined"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"sm\" | \"md\" | \"lg\"",
+            "name": "enum",
+            "value": [
+              "sm",
+              "md",
+              "lg"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"sm\" | \"md\" | \"lg\""
+            },
+            "defaultValue": {
+              "summary": "'md'"
+            }
+          }
+        },
+        "selectable": {
+          "name": "selectable",
+          "description": "트리 노드 선택 기능 활성화 여부",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "selectedId": {
+          "name": "selectedId",
+          "description": "현재 선택된 아이템 ID (Controlled)",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | null | undefined"
+            }
+          }
+        },
+        "defaultSelectedId": {
+          "name": "defaultSelectedId",
+          "description": "초기 선택될 기본 아이템 ID (Uncontrolled)",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | null | undefined"
+            }
+          }
+        },
+        "onSelectedIdChange": {
+          "name": "onSelectedIdChange",
+          "description": "선택된 아이템 ID 변경 시 호출되는 콜백",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(itemId: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(itemId: string) => void"
+            }
+          }
+        },
+        "expandedIds": {
+          "name": "expandedIds",
+          "description": "현재 펼쳐진 부모 노드 ID 목록 (Controlled)",
+          "type": {
+            "required": false,
+            "raw": "readonly string[]",
+            "name": "array",
+            "value": {
+              "name": "string"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "readonly string[]"
+            }
+          }
+        },
+        "defaultExpandedIds": {
+          "name": "defaultExpandedIds",
+          "description": "초기 펼침 상태인 기본 노드 ID 목록 (Uncontrolled)",
+          "type": {
+            "required": false,
+            "raw": "readonly string[]",
+            "name": "array",
+            "value": {
+              "name": "string"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "readonly string[]"
+            },
+            "defaultValue": {
+              "summary": "[]"
+            }
+          }
+        },
+        "onExpandedIdsChange": {
+          "name": "onExpandedIdsChange",
+          "description": "펼쳐진 노드 ID 목록 변경 시 호출되는 콜백",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(ids: string[]) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(ids: string[]) => void"
+            }
+          }
+        },
+        "onItemClick": {
+          "name": "onItemClick",
+          "description": "트리 아이템 클릭 시 호출되는 콜백",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(itemId: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(itemId: string) => void"
+            }
+          }
+        },
+        "expandableIds": {
+          "name": "expandableIds",
+          "description": "자식이 없더라도 펼침 아이콘을 강제로 표시할 노드 ID 목록 (지연 로딩용)",
+          "type": {
+            "required": false,
+            "raw": "readonly string[]",
+            "name": "array",
+            "value": {
+              "name": "string"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "readonly string[]"
+            }
+          }
+        },
+        "searchQuery": {
+          "name": "searchQuery",
+          "description": "노드 라벨 필터링 및 하이라이트에 사용할 검색어",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "''"
+            }
+          }
+        },
+        "searchDebounceMs": {
+          "name": "searchDebounceMs",
+          "description": "검색어 입력 디바운스 지연 시간 (ms)",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "180"
+            }
+          }
+        },
+        "filterOnSearch": {
+          "name": "filterOnSearch",
+          "description": "searchQuery 입력 시 일치하지 않는 TreeItem 자동 숨김 여부 (기본값: true)",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "emptyMessage": {
+          "name": "emptyMessage",
+          "description": "검색 결과가 없거나 트리가 비어 있을 때 표시할 안내 UI",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            },
+            "defaultValue": {
+              "summary": "'항목이 없습니다.'"
+            }
+          }
+        },
+        "indentSize": {
+          "name": "indentSize",
+          "description": "계층 깊이(depth)당 들여쓰기 간격 (px)",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "16"
+            }
+          }
+        },
+        "showIndentGuides": {
+          "name": "showIndentGuides",
+          "description": "계층 구조를 시각적으로 연결하는 수직 들여쓰기 가이드선 표시 여부",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        }
+      }
+    }
+  }
+}

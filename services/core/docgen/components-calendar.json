@@ -1,0 +1,402 @@
+{
+  "components": {
+    "components-calendar": {
+      "id": "components-calendar",
+      "path": "./src/components/Calendar.stories.tsx",
+      "name": "Calendar",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Calendar",
+        "exportName": "Calendar",
+        "filePath": "src/components/Calendar.tsx",
+        "props": {
+          "mode": {
+            "name": "mode",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"single\" | \"multiple\"",
+              "value": [
+                {
+                  "value": "\"single\""
+                },
+                {
+                  "value": "\"multiple\""
+                }
+              ]
+            },
+            "description": "날짜 선택 모드 ('single': 단일 날짜, 'multiple': 다중 날짜)",
+            "defaultValue": {
+              "value": "'single'"
+            },
+            "parent": {
+              "name": "CalendarProps",
+              "fileName": "src/components/Calendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CalendarProps",
+                "fileName": "src/components/Calendar.tsx"
+              }
+            ]
+          },
+          "today": {
+            "name": "today",
+            "required": false,
+            "type": {
+              "name": "boolean | ButtonText | undefined"
+            },
+            "description": "하단 '오늘' 버튼 표시 여부 또는 커스텀 버튼 텍스트",
+            "defaultValue": null,
+            "parent": {
+              "name": "CalendarProps",
+              "fileName": "src/components/Calendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CalendarProps",
+                "fileName": "src/components/Calendar.tsx"
+              }
+            ]
+          },
+          "clear": {
+            "name": "clear",
+            "required": false,
+            "type": {
+              "name": "boolean | ButtonText | undefined"
+            },
+            "description": "하단 '초기화' 버튼 표시 여부 또는 커스텀 버튼 텍스트",
+            "defaultValue": null,
+            "parent": {
+              "name": "CalendarProps",
+              "fileName": "src/components/Calendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CalendarProps",
+                "fileName": "src/components/Calendar.tsx"
+              }
+            ]
+          },
+          "ok": {
+            "name": "ok",
+            "required": false,
+            "type": {
+              "name": "boolean | ButtonText | undefined"
+            },
+            "description": "하단 '확인' 버튼 표시 여부 또는 커스텀 버튼 텍스트",
+            "defaultValue": null,
+            "parent": {
+              "name": "CalendarProps",
+              "fileName": "src/components/Calendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CalendarProps",
+                "fileName": "src/components/Calendar.tsx"
+              }
+            ]
+          },
+          "onClose": {
+            "name": "onClose",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "달력 팝업 또는 패널이 닫힐 때 호출되는 콜백",
+            "defaultValue": null,
+            "parent": {
+              "name": "CalendarProps",
+              "fileName": "src/components/Calendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CalendarProps",
+                "fileName": "src/components/Calendar.tsx"
+              }
+            ]
+          },
+          "yearRangeOffset": {
+            "name": "yearRangeOffset",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "현재 연도 기준 연도 선택 드롭다운의 앞뒤 표시 범위(±년)",
+            "defaultValue": {
+              "value": "30"
+            },
+            "parent": {
+              "name": "CalendarProps",
+              "fileName": "src/components/Calendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CalendarProps",
+                "fileName": "src/components/Calendar.tsx"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "Date | Date[] | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CalendarProps",
+              "fileName": "src/components/Calendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CalendarProps",
+                "fileName": "src/components/Calendar.tsx"
+              }
+            ]
+          },
+          "defaultValue": {
+            "name": "defaultValue",
+            "required": false,
+            "type": {
+              "name": "Date | Date[] | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CalendarProps",
+              "fileName": "src/components/Calendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CalendarProps",
+                "fileName": "src/components/Calendar.tsx"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": false,
+            "type": {
+              "name": "(date?: Date | Date[] | undefined) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CalendarProps",
+              "fileName": "src/components/Calendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CalendarProps",
+                "fileName": "src/components/Calendar.tsx"
+              }
+            ]
+          },
+          "required": {
+            "name": "required",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CalendarProps",
+              "fileName": "src/components/Calendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CalendarProps",
+                "fileName": "src/components/Calendar.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CalendarProps",
+              "fileName": "src/components/Calendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CalendarProps",
+                "fileName": "src/components/Calendar.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "mode": {
+          "name": "mode",
+          "description": "날짜 선택 모드 ('single': 단일 날짜, 'multiple': 다중 날짜)",
+          "type": {
+            "required": false,
+            "raw": "\"single\" | \"multiple\"",
+            "name": "enum",
+            "value": [
+              "single",
+              "multiple"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"single\" | \"multiple\""
+            },
+            "defaultValue": {
+              "summary": "'single'"
+            }
+          }
+        },
+        "today": {
+          "name": "today",
+          "description": "하단 '오늘' 버튼 표시 여부 또는 커스텀 버튼 텍스트",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "boolean | ButtonText | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean | ButtonText | undefined"
+            }
+          }
+        },
+        "clear": {
+          "name": "clear",
+          "description": "하단 '초기화' 버튼 표시 여부 또는 커스텀 버튼 텍스트",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "boolean | ButtonText | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean | ButtonText | undefined"
+            }
+          }
+        },
+        "ok": {
+          "name": "ok",
+          "description": "하단 '확인' 버튼 표시 여부 또는 커스텀 버튼 텍스트",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "boolean | ButtonText | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean | ButtonText | undefined"
+            }
+          }
+        },
+        "onClose": {
+          "name": "onClose",
+          "description": "달력 팝업 또는 패널이 닫힐 때 호출되는 콜백",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "yearRangeOffset": {
+          "name": "yearRangeOffset",
+          "description": "현재 연도 기준 연도 선택 드롭다운의 앞뒤 표시 범위(±년)",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "30"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Date | Date[] | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Date | Date[] | undefined"
+            }
+          }
+        },
+        "defaultValue": {
+          "name": "defaultValue",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Date | Date[] | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Date | Date[] | undefined"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(date?: Date | Date[] | undefined) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(date?: Date | Date[] | undefined) => void"
+            }
+          }
+        },
+        "required": {
+          "name": "required",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

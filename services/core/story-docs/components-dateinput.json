@@ -1,0 +1,416 @@
+{
+  "components": {
+    "components-dateinput": {
+      "id": "components-dateinput",
+      "name": "DateInput",
+      "path": "./src/components/DateInput.stories.tsx",
+      "import": "import { DateInput } from '@openabnr/areo-ui';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "components-dateinput--default": {
+          "id": "components-dateinput--default",
+          "name": "Default",
+          "snippet": "const Default = () => <div className=\"flex flex-col gap-2\">\n  <DateInput\n    mode=\"single\"\n    size=\"md\"\n    readOnly={false}\n    disabled={false}\n    required={false}\n    closeOnSelect={false}\n    today\n    clear\n    ok={false}\n    onChange={fn()}\n    defaultValue=\"2026-11-01\"\n  />\n  <button type=\"button\">외부 영역</button>\n</div>;",
+          "template": [
+            "const Default = () => <div className=\"flex flex-col gap-2\">\n  <DateInput",
+            {
+              "kind": "attr",
+              "arg": "mode",
+              "text": "\n    mode=\"single\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"md\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "readOnly",
+              "text": "\n    readOnly={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "required",
+              "text": "\n    required={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "closeOnSelect",
+              "text": "\n    closeOnSelect={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "today",
+              "text": "\n    today",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "clear",
+              "text": "\n    clear",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "ok",
+              "text": "\n    ok={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"2026-11-01\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "mode",
+                "size",
+                "readOnly",
+                "disabled",
+                "required",
+                "closeOnSelect",
+                "today",
+                "clear",
+                "ok",
+                "onChange",
+                "defaultValue"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n  <button type=\"button\">외부 영역</button>\n</div>;"
+          ]
+        },
+        "components-dateinput--multiple": {
+          "id": "components-dateinput--multiple",
+          "name": "Multiple",
+          "snippet": "const Multiple = () => (\n  <DateInput\n    mode=\"multiple\"\n    size=\"md\"\n    readOnly={false}\n    disabled={false}\n    required={false}\n    closeOnSelect={false}\n    today\n    clear\n    ok={false}\n    onChange={fn()}\n    defaultValue=\"2026-11-01,2026-11-05,2026-11-12\"\n    placeholder=\"YYYY-MM-DD,YYYY-MM-DD\"\n    className=\"w-72\"\n  />\n);",
+          "template": [
+            "const Multiple = () => (\n  <DateInput",
+            {
+              "kind": "attr",
+              "arg": "mode",
+              "text": "\n    mode=\"multiple\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"md\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "readOnly",
+              "text": "\n    readOnly={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "required",
+              "text": "\n    required={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "closeOnSelect",
+              "text": "\n    closeOnSelect={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "today",
+              "text": "\n    today",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "clear",
+              "text": "\n    clear",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "ok",
+              "text": "\n    ok={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"2026-11-01,2026-11-05,2026-11-12\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"YYYY-MM-DD,YYYY-MM-DD\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"w-72\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "mode",
+                "size",
+                "readOnly",
+                "disabled",
+                "required",
+                "closeOnSelect",
+                "today",
+                "clear",
+                "ok",
+                "onChange",
+                "defaultValue",
+                "placeholder",
+                "className"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-dateinput--close-on-select": {
+          "id": "components-dateinput--close-on-select",
+          "name": "Close On Select",
+          "snippet": "const CloseOnSelect = () => <div className=\"flex flex-col gap-2\">\n  <DateInput\n    mode=\"single\"\n    size=\"md\"\n    readOnly={false}\n    disabled={false}\n    required={false}\n    closeOnSelect\n    today\n    clear\n    ok={false}\n    onChange={fn()}\n    defaultValue=\"2026-11-01\"\n  />\n  <button type=\"button\">외부 닫기</button>\n</div>;",
+          "template": [
+            "const CloseOnSelect = () => <div className=\"flex flex-col gap-2\">\n  <DateInput",
+            {
+              "kind": "attr",
+              "arg": "mode",
+              "text": "\n    mode=\"single\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"md\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "readOnly",
+              "text": "\n    readOnly={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "required",
+              "text": "\n    required={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "closeOnSelect",
+              "text": "\n    closeOnSelect",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "today",
+              "text": "\n    today",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "clear",
+              "text": "\n    clear",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "ok",
+              "text": "\n    ok={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"2026-11-01\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "mode",
+                "size",
+                "readOnly",
+                "disabled",
+                "required",
+                "closeOnSelect",
+                "today",
+                "clear",
+                "ok",
+                "onChange",
+                "defaultValue"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n  <button type=\"button\">외부 닫기</button>\n</div>;"
+          ]
+        },
+        "components-dateinput--sizes": {
+          "id": "components-dateinput--sizes",
+          "name": "Sizes",
+          "snippet": "const Sizes = () => (\n  <div className=\"flex w-60 flex-col gap-4\">\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Small (sm)\n      </span>\n      <DateInput size=\"sm\" defaultValue=\"2026-11-01\" />\n    </div>\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Medium (md)\n      </span>\n      <DateInput size=\"md\" defaultValue=\"2026-11-01\" />\n    </div>\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Large (lg)\n      </span>\n      <DateInput size=\"lg\" defaultValue=\"2026-11-01\" />\n    </div>\n  </div>\n);",
+          "template": [
+            "const Sizes = () => (\n  <div className=\"flex w-60 flex-col gap-4\">\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Small (sm)\n      </span>\n      <DateInput size=\"sm\" defaultValue=\"2026-11-01\" />\n    </div>\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Medium (md)\n      </span>\n      <DateInput size=\"md\" defaultValue=\"2026-11-01\" />\n    </div>\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Large (lg)\n      </span>\n      <DateInput size=\"lg\" defaultValue=\"2026-11-01\" />\n    </div>\n  </div>\n);"
+          ]
+        },
+        "components-dateinput--controlled": {
+          "id": "components-dateinput--controlled",
+          "name": "Controlled",
+          "snippet": "const Controlled = () => <ControlledDateInputDemo\n  mode=\"single\"\n  size=\"md\"\n  readOnly={false}\n  disabled={false}\n  required={false}\n  closeOnSelect={false}\n  today\n  clear\n  ok={false}\n  onChange={fn()}\n/>;",
+          "template": [
+            "const Controlled = () => <ControlledDateInputDemo",
+            {
+              "kind": "attr",
+              "arg": "mode",
+              "text": "\n  mode=\"single\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n  size=\"md\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "readOnly",
+              "text": "\n  readOnly={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n  disabled={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "required",
+              "text": "\n  required={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "closeOnSelect",
+              "text": "\n  closeOnSelect={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "today",
+              "text": "\n  today",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "clear",
+              "text": "\n  clear",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "ok",
+              "text": "\n  ok={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n  onChange={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "mode",
+                "size",
+                "readOnly",
+                "disabled",
+                "required",
+                "closeOnSelect",
+                "today",
+                "clear",
+                "ok",
+                "onChange"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-dateinput--states": {
+          "id": "components-dateinput--states",
+          "name": "States",
+          "snippet": "const States = () => (\n  <div className=\"flex w-60 flex-col gap-4\">\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        읽기 전용\n      </span>\n      <DateInput\n        aria-label=\"읽기 전용 날짜\"\n        readOnly\n        defaultValue=\"2026-11-01\"\n      />\n    </div>\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        비활성화 (disabled)\n      </span>\n      <DateInput\n        aria-label=\"비활성화 날짜\"\n        disabled\n        defaultValue=\"2026-11-01\"\n      />\n    </div>\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        하단 확인(ok) 버튼 포함\n      </span>\n      <DateInput\n        aria-label=\"확인 버튼 날짜\"\n        ok={{ text: '선택완료' }}\n        defaultValue=\"2026-11-01\"\n      />\n    </div>\n    <DynamicReadOnlyDemo />\n  </div>\n);",
+          "template": [
+            "const States = () => (\n  <div className=\"flex w-60 flex-col gap-4\">\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        읽기 전용\n      </span>\n      <DateInput\n        aria-label=\"읽기 전용 날짜\"\n        readOnly\n        defaultValue=\"2026-11-01\"\n      />\n    </div>\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        비활성화 (disabled)\n      </span>\n      <DateInput\n        aria-label=\"비활성화 날짜\"\n        disabled\n        defaultValue=\"2026-11-01\"\n      />\n    </div>\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        하단 확인(ok) 버튼 포함\n      </span>\n      <DateInput\n        aria-label=\"확인 버튼 날짜\"\n        ok={{ text: '선택완료' }}\n        defaultValue=\"2026-11-01\"\n      />\n    </div>\n    <DynamicReadOnlyDemo />\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

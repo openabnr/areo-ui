@@ -1,0 +1,226 @@
+{
+  "components": {
+    "components-title": {
+      "id": "components-title",
+      "path": "./src/components/Title.stories.tsx",
+      "name": "Title",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Title",
+        "exportName": "Title",
+        "filePath": "src/components/Title.tsx",
+        "props": {
+          "as": {
+            "name": "as",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"h1\" | \"h2\" | \"h3\" | \"h4\" | \"h5\" | \"h6\" | \"span\" | \"div\"",
+              "value": [
+                {
+                  "value": "\"h1\""
+                },
+                {
+                  "value": "\"h2\""
+                },
+                {
+                  "value": "\"h3\""
+                },
+                {
+                  "value": "\"h4\""
+                },
+                {
+                  "value": "\"h5\""
+                },
+                {
+                  "value": "\"h6\""
+                },
+                {
+                  "value": "\"span\""
+                },
+                {
+                  "value": "\"div\""
+                }
+              ]
+            },
+            "description": "렌더링할 시맨틱 HTML 태그",
+            "defaultValue": {
+              "value": "'span'"
+            },
+            "parent": {
+              "name": "TitleProps",
+              "fileName": "src/components/Title.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TitleProps",
+                "fileName": "src/components/Title.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TitleProps",
+              "fileName": "src/components/Title.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TitleProps",
+                "fileName": "src/components/Title.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TitleProps",
+              "fileName": "src/components/Title.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TitleProps",
+                "fileName": "src/components/Title.tsx"
+              }
+            ]
+          },
+          "indicator": {
+            "name": "indicator",
+            "required": false,
+            "type": {
+              "name": "\"none\" | \"bullet-orange\" | \"bullet-red\" | \"doc\" | null | undefined"
+            },
+            "description": "제목 좌측에 표시할 시각적 인디케이터 유형 ('none' | 'bullet-orange' | 'bullet-red' | 'doc')",
+            "defaultValue": {
+              "value": "'none'"
+            },
+            "parent": {
+              "name": "TitleProps",
+              "fileName": "src/components/Title.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TitleProps",
+                "fileName": "src/components/Title.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "\"lg\" | \"md\" | \"sm\" | null | undefined"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'md'"
+            }
+          }
+        }
+      },
+      "argTypes": {
+        "as": {
+          "name": "as",
+          "description": "렌더링할 시맨틱 HTML 태그",
+          "type": {
+            "required": false,
+            "raw": "\"h1\" | \"h2\" | \"h3\" | \"h4\" | \"h5\" | \"h6\" | \"span\" | \"div\"",
+            "name": "enum",
+            "value": [
+              "h1",
+              "h2",
+              "h3",
+              "h4",
+              "h5",
+              "h6",
+              "span",
+              "div"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"h1\" | \"h2\" | \"h3\" | \"h4\" | \"h5\" | \"h6\" | \"span\" | \"div\""
+            },
+            "defaultValue": {
+              "summary": "'span'"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLElement> | undefined"
+            }
+          }
+        },
+        "indicator": {
+          "name": "indicator",
+          "description": "제목 좌측에 표시할 시각적 인디케이터 유형 ('none' | 'bullet-orange' | 'bullet-red' | 'doc')",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "\"none\" | \"bullet-orange\" | \"bullet-red\" | \"doc\" | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "\"none\" | \"bullet-orange\" | \"bullet-red\" | \"doc\" | null | undefined"
+            },
+            "defaultValue": {
+              "summary": "'none'"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "\"lg\" | \"md\" | \"sm\" | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "\"lg\" | \"md\" | \"sm\" | null | undefined"
+            },
+            "defaultValue": {
+              "summary": "'md'"
+            }
+          }
+        }
+      }
+    }
+  }
+}

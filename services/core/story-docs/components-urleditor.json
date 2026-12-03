@@ -1,0 +1,239 @@
+{
+  "components": {
+    "components-urleditor": {
+      "id": "components-urleditor",
+      "name": "UrlEditor",
+      "path": "./src/components/UrlEditor.stories.tsx",
+      "import": "import { UrlEditor } from '@openabnr/areo-ui';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "components-urleditor--default": {
+          "id": "components-urleditor--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <UrlEditor\n    variant=\"default\"\n    size=\"md\"\n    disabled={false}\n    readOnly={false}\n    className=\"w-96 min-h-24 p-2\"\n    onChange={fn()}\n    value={`도면 서비스 안내 및 문서 링크:\n- 메인 사이트: https://mars2.abonaro.kr\n- 도움말 문서: www.google.com\n- 백엔드 WMS 엔드포인트: http://192.168.1.74:38478`}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <UrlEditor",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"default\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"md\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "readOnly",
+              "text": "\n    readOnly={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"w-96 min-h-24 p-2\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value={`도면 서비스 안내 및 문서 링크:\n- 메인 사이트: https://mars2.abonaro.kr\n- 도움말 문서: www.google.com\n- 백엔드 WMS 엔드포인트: http://192.168.1.74:38478`}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "size",
+                "disabled",
+                "readOnly",
+                "className",
+                "onChange",
+                "value"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-urleditor--uncontrolled-editing": {
+          "id": "components-urleditor--uncontrolled-editing",
+          "name": "Uncontrolled Editing",
+          "snippet": "const UncontrolledEditing = () => <div className=\"flex flex-col gap-2\">\n  <UrlEditor\n    variant=\"default\"\n    size=\"md\"\n    disabled={false}\n    readOnly={false}\n    className=\"w-96 min-h-24 p-2\"\n    onChange={fn()}\n    placeholder=\"URL 또는 메모를 입력하세요...\"\n  />\n  <button type=\"button\">포커스 이동</button>\n</div>;",
+          "template": [
+            "const UncontrolledEditing = () => <div className=\"flex flex-col gap-2\">\n  <UrlEditor",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"default\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"md\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "readOnly",
+              "text": "\n    readOnly={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"w-96 min-h-24 p-2\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"URL 또는 메모를 입력하세요...\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "size",
+                "disabled",
+                "readOnly",
+                "className",
+                "onChange",
+                "placeholder"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n  <button type=\"button\">포커스 이동</button>\n</div>;"
+          ]
+        },
+        "components-urleditor--sizes": {
+          "id": "components-urleditor--sizes",
+          "name": "Sizes",
+          "snippet": "const Sizes = () => (\n  <div className=\"flex w-96 flex-col gap-4\">\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Small (sm)\n      </span>\n      <UrlEditor\n        key=\"size-sm\"\n        size=\"sm\"\n        value=\"공식 문서: https://openlayers.org\"\n        className=\"w-full\"\n      />\n    </div>\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Medium (md - 기본값)\n      </span>\n      <UrlEditor\n        key=\"size-md\"\n        size=\"md\"\n        value=\"공식 문서: https://openlayers.org\"\n        className=\"w-full\"\n      />\n    </div>\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Large (lg)\n      </span>\n      <UrlEditor\n        key=\"size-lg\"\n        size=\"lg\"\n        value=\"공식 문서: https://openlayers.org\"\n        className=\"w-full\"\n      />\n    </div>\n  </div>\n);",
+          "template": [
+            "const Sizes = () => (\n  <div className=\"flex w-96 flex-col gap-4\">\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Small (sm)\n      </span>\n      <UrlEditor\n        key=\"size-sm\"\n        size=\"sm\"\n        value=\"공식 문서: https://openlayers.org\"\n        className=\"w-full\"\n      />\n    </div>\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Medium (md - 기본값)\n      </span>\n      <UrlEditor\n        key=\"size-md\"\n        size=\"md\"\n        value=\"공식 문서: https://openlayers.org\"\n        className=\"w-full\"\n      />\n    </div>\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Large (lg)\n      </span>\n      <UrlEditor\n        key=\"size-lg\"\n        size=\"lg\"\n        value=\"공식 문서: https://openlayers.org\"\n        className=\"w-full\"\n      />\n    </div>\n  </div>\n);"
+          ]
+        },
+        "components-urleditor--variants": {
+          "id": "components-urleditor--variants",
+          "name": "Variants",
+          "snippet": "const Variants = () => (\n  <div className=\"flex w-96 flex-col gap-4\">\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Default (테두리 및 흰색 배경)\n      </span>\n      <UrlEditor\n        key=\"variant-default\"\n        variant=\"default\"\n        value=\"포털 주소: https://naver.com\"\n        className=\"w-full p-2\"\n      />\n    </div>\n    <div className=\"rounded-sm bg-neutral-100 p-2\">\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Ghost (투명 배경 및 테두리 없음)\n      </span>\n      <UrlEditor\n        key=\"variant-ghost\"\n        variant=\"ghost\"\n        value=\"포털 주소: https://naver.com\"\n        className=\"w-full\"\n      />\n    </div>\n  </div>\n);",
+          "template": [
+            "const Variants = () => (\n  <div className=\"flex w-96 flex-col gap-4\">\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Default (테두리 및 흰색 배경)\n      </span>\n      <UrlEditor\n        key=\"variant-default\"\n        variant=\"default\"\n        value=\"포털 주소: https://naver.com\"\n        className=\"w-full p-2\"\n      />\n    </div>\n    <div className=\"rounded-sm bg-neutral-100 p-2\">\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Ghost (투명 배경 및 테두리 없음)\n      </span>\n      <UrlEditor\n        key=\"variant-ghost\"\n        variant=\"ghost\"\n        value=\"포털 주소: https://naver.com\"\n        className=\"w-full\"\n      />\n    </div>\n  </div>\n);"
+          ]
+        },
+        "components-urleditor--states": {
+          "id": "components-urleditor--states",
+          "name": "States",
+          "snippet": "const States = () => (\n  <div className=\"flex w-96 flex-col gap-4\">\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        ReadOnly (읽기 전용 - 텍스트 수정 불가, 링크 클릭 가능)\n      </span>\n      <UrlEditor\n        key=\"state-readonly\"\n        readOnly\n        value={`검색 포털: https://google.com\\n읽기 전용 상태입니다.`}\n        className=\"w-full p-2\"\n      />\n    </div>\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Disabled (비활성화 - 수정 및 링크 클릭 불가)\n      </span>\n      <UrlEditor\n        key=\"state-disabled\"\n        disabled\n        readOnly\n        length={0}\n        value={`비활성 URL: https://google.com\\n클릭 및 선택이 비활성화됩니다.`}\n        className=\"w-full p-2\"\n      />\n    </div>\n  </div>\n);",
+          "template": [
+            "const States = () => (\n  <div className=\"flex w-96 flex-col gap-4\">\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        ReadOnly (읽기 전용 - 텍스트 수정 불가, 링크 클릭 가능)\n      </span>\n      <UrlEditor\n        key=\"state-readonly\"\n        readOnly\n        value={`검색 포털: https://google.com\\n읽기 전용 상태입니다.`}\n        className=\"w-full p-2\"\n      />\n    </div>\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Disabled (비활성화 - 수정 및 링크 클릭 불가)\n      </span>\n      <UrlEditor\n        key=\"state-disabled\"\n        disabled\n        readOnly\n        length={0}\n        value={`비활성 URL: https://google.com\\n클릭 및 선택이 비활성화됩니다.`}\n        className=\"w-full p-2\"\n      />\n    </div>\n  </div>\n);"
+          ]
+        },
+        "components-urleditor--byte-limit": {
+          "id": "components-urleditor--byte-limit",
+          "name": "Byte Limit",
+          "snippet": "const ByteLimit = () => <ByteLimitDemo />;",
+          "template": [
+            "const ByteLimit = () => <ByteLimitDemo />;"
+          ]
+        },
+        "components-urleditor--controlled": {
+          "id": "components-urleditor--controlled",
+          "name": "Controlled",
+          "snippet": "const Controlled = () => <ControlledUrlEditorDemo\n  variant=\"default\"\n  size=\"md\"\n  disabled={false}\n  readOnly={false}\n  className=\"w-96 min-h-24 p-2\"\n  onChange={fn()}\n/>;",
+          "template": [
+            "const Controlled = () => <ControlledUrlEditorDemo",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n  variant=\"default\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n  size=\"md\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n  disabled={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "readOnly",
+              "text": "\n  readOnly={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n  className=\"w-96 min-h-24 p-2\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n  onChange={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "size",
+                "disabled",
+                "readOnly",
+                "className",
+                "onChange"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

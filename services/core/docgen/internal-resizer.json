@@ -1,0 +1,220 @@
+{
+  "components": {
+    "internal-resizer": {
+      "id": "internal-resizer",
+      "path": "./src/components/resizable/resizer.stories.tsx",
+      "name": "Resizer",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Resizer",
+        "exportName": "Resizer",
+        "filePath": "src/components/resizable/resizer.tsx",
+        "props": {
+          "direction": {
+            "name": "direction",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"top\" | \"right\" | \"bottom\" | \"left\" | \"topRight\" | \"bottomRight\" | \"bottomLeft\" | \"topLeft\"",
+              "value": [
+                {
+                  "value": "\"top\""
+                },
+                {
+                  "value": "\"right\""
+                },
+                {
+                  "value": "\"bottom\""
+                },
+                {
+                  "value": "\"left\""
+                },
+                {
+                  "value": "\"topRight\""
+                },
+                {
+                  "value": "\"bottomRight\""
+                },
+                {
+                  "value": "\"bottomLeft\""
+                },
+                {
+                  "value": "\"topLeft\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ResizerProps",
+              "fileName": "src/components/resizable/resizer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ResizerProps",
+                "fileName": "src/components/resizable/resizer.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ResizerProps",
+              "fileName": "src/components/resizable/resizer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ResizerProps",
+                "fileName": "src/components/resizable/resizer.tsx"
+              }
+            ]
+          },
+          "replaceStyles": {
+            "name": "replaceStyles",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ResizerProps",
+              "fileName": "src/components/resizable/resizer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ResizerProps",
+                "fileName": "src/components/resizable/resizer.tsx"
+              }
+            ]
+          },
+          "onResizeStart": {
+            "name": "onResizeStart",
+            "required": true,
+            "type": {
+              "name": "OnStartCallback"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ResizerProps",
+              "fileName": "src/components/resizable/resizer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ResizerProps",
+                "fileName": "src/components/resizable/resizer.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ResizerProps",
+              "fileName": "src/components/resizable/resizer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ResizerProps",
+                "fileName": "src/components/resizable/resizer.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "direction": {
+          "name": "direction",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "\"top\" | \"right\" | \"bottom\" | \"left\" | \"topRight\" | \"bottomRight\" | \"bottomLeft\" | \"topLeft\"",
+            "name": "enum",
+            "value": [
+              "top",
+              "right",
+              "bottom",
+              "left",
+              "topRight",
+              "bottomRight",
+              "bottomLeft",
+              "topLeft"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"top\" | \"right\" | \"bottom\" | \"left\" | \"topRight\" | \"bottomRight\" | \"bottomLeft\" | \"topLeft\""
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "replaceStyles": {
+          "name": "replaceStyles",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "onResizeStart": {
+          "name": "onResizeStart",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "OnStartCallback"
+          },
+          "table": {
+            "type": {
+              "summary": "OnStartCallback"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

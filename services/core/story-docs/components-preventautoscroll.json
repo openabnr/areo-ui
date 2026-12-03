@@ -1,0 +1,21 @@
+{
+  "components": {
+    "components-preventautoscroll": {
+      "id": "components-preventautoscroll",
+      "name": "PreventAutoScroll",
+      "path": "./src/components/PreventAutoScroll.stories.tsx",
+      "import": "import { Button, PreventAutoScroll } from '@openabnr/areo-ui';",
+      "stories": {
+        "components-preventautoscroll--default": {
+          "id": "components-preventautoscroll--default",
+          "name": "Default",
+          "snippet": "const Default = () => <PreventAutoScrollDemo />;",
+          "template": [
+            "const Default = () => <PreventAutoScrollDemo />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

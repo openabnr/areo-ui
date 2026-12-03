@@ -1,0 +1,751 @@
+{
+  "components": {
+    "components-dialog": {
+      "id": "components-dialog",
+      "name": "Dialog",
+      "path": "./src/components/Dialog.stories.tsx",
+      "import": "import { Button, Dialog, SimpleSelect } from '@openabnr/areo-ui';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "components-dialog--default": {
+          "id": "components-dialog--default",
+          "name": "Default",
+          "snippet": "const Default = () => <DefaultDialogDemo\n  title=\"기본 정보\"\n  width={480}\n  height={300}\n  minWidth={240}\n  minHeight={160}\n  resizable={false}\n  hasBackdrop={false}\n  loading={false}\n  allowPopout\n  noTitle={false}\n  usePortal={false}\n  onClose={fn()}\n  onBeforeClose={() => true}\n  onResizeStart={fn()}\n  onResize={fn()}\n  onResizeStop={fn()}\n  onPopoutChange={fn()}\n/>;",
+          "template": [
+            "const Default = () => <DefaultDialogDemo",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n  title=\"기본 정보\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n  width={480}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n  height={300}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "minWidth",
+              "text": "\n  minWidth={240}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "minHeight",
+              "text": "\n  minHeight={160}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "resizable",
+              "text": "\n  resizable={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "hasBackdrop",
+              "text": "\n  hasBackdrop={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": "\n  loading={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "allowPopout",
+              "text": "\n  allowPopout",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "noTitle",
+              "text": "\n  noTitle={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "usePortal",
+              "text": "\n  usePortal={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": "\n  onClose={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onBeforeClose",
+              "text": "\n  onBeforeClose={() => true}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onResizeStart",
+              "text": "\n  onResizeStart={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onResize",
+              "text": "\n  onResize={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onResizeStop",
+              "text": "\n  onResizeStop={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPopoutChange",
+              "text": "\n  onPopoutChange={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "width",
+                "height",
+                "minWidth",
+                "minHeight",
+                "resizable",
+                "hasBackdrop",
+                "loading",
+                "allowPopout",
+                "noTitle",
+                "usePortal",
+                "onClose",
+                "onBeforeClose",
+                "onResizeStart",
+                "onResize",
+                "onResizeStop",
+                "onPopoutChange"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-dialog--resizable": {
+          "id": "components-dialog--resizable",
+          "name": "Resizable",
+          "snippet": "const Resizable = () => <ResizableDialogDemo\n  title=\"레이어 속성 설정 (Resizable)\"\n  width={560}\n  height={380}\n  minWidth={320}\n  minHeight={220}\n  resizable\n  hasBackdrop={false}\n  loading={false}\n  allowPopout\n  noTitle={false}\n  usePortal={false}\n  onClose={fn()}\n  onBeforeClose={() => true}\n  onResizeStart={fn()}\n  onResize={fn()}\n  onResizeStop={fn()}\n  onPopoutChange={fn()}\n  left={120}\n  top={100}\n/>;",
+          "template": [
+            "const Resizable = () => <ResizableDialogDemo",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n  title=\"레이어 속성 설정 (Resizable)\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n  width={560}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n  height={380}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "minWidth",
+              "text": "\n  minWidth={320}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "minHeight",
+              "text": "\n  minHeight={220}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "resizable",
+              "text": "\n  resizable",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "hasBackdrop",
+              "text": "\n  hasBackdrop={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": "\n  loading={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "allowPopout",
+              "text": "\n  allowPopout",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "noTitle",
+              "text": "\n  noTitle={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "usePortal",
+              "text": "\n  usePortal={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": "\n  onClose={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onBeforeClose",
+              "text": "\n  onBeforeClose={() => true}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onResizeStart",
+              "text": "\n  onResizeStart={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onResize",
+              "text": "\n  onResize={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onResizeStop",
+              "text": "\n  onResizeStop={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPopoutChange",
+              "text": "\n  onPopoutChange={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "left",
+              "text": "\n  left={120}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "top",
+              "text": "\n  top={100}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "width",
+                "height",
+                "minWidth",
+                "minHeight",
+                "resizable",
+                "hasBackdrop",
+                "loading",
+                "allowPopout",
+                "noTitle",
+                "usePortal",
+                "onClose",
+                "onBeforeClose",
+                "onResizeStart",
+                "onResize",
+                "onResizeStop",
+                "onPopoutChange",
+                "left",
+                "top"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-dialog--with-backdrop": {
+          "id": "components-dialog--with-backdrop",
+          "name": "With Backdrop",
+          "snippet": "const WithBackdrop = () => <WithBackdropDialogDemo\n  title=\"작업 확인\"\n  width={440}\n  height={220}\n  minWidth={240}\n  minHeight={160}\n  resizable={false}\n  hasBackdrop\n  loading={false}\n  allowPopout\n  noTitle={false}\n  usePortal={false}\n  onClose={fn()}\n  onBeforeClose={() => true}\n  onResizeStart={fn()}\n  onResize={fn()}\n  onResizeStop={fn()}\n  onPopoutChange={fn()}\n  backdropColor=\"rgba(15, 23, 42, 0.45)\"\n/>;",
+          "template": [
+            "const WithBackdrop = () => <WithBackdropDialogDemo",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n  title=\"작업 확인\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n  width={440}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n  height={220}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "minWidth",
+              "text": "\n  minWidth={240}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "minHeight",
+              "text": "\n  minHeight={160}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "resizable",
+              "text": "\n  resizable={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "hasBackdrop",
+              "text": "\n  hasBackdrop",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": "\n  loading={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "allowPopout",
+              "text": "\n  allowPopout",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "noTitle",
+              "text": "\n  noTitle={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "usePortal",
+              "text": "\n  usePortal={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": "\n  onClose={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onBeforeClose",
+              "text": "\n  onBeforeClose={() => true}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onResizeStart",
+              "text": "\n  onResizeStart={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onResize",
+              "text": "\n  onResize={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onResizeStop",
+              "text": "\n  onResizeStop={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPopoutChange",
+              "text": "\n  onPopoutChange={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "backdropColor",
+              "text": "\n  backdropColor=\"rgba(15, 23, 42, 0.45)\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "width",
+                "height",
+                "minWidth",
+                "minHeight",
+                "resizable",
+                "hasBackdrop",
+                "loading",
+                "allowPopout",
+                "noTitle",
+                "usePortal",
+                "onClose",
+                "onBeforeClose",
+                "onResizeStart",
+                "onResize",
+                "onResizeStop",
+                "onPopoutChange",
+                "backdropColor"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-dialog--no-title-portal": {
+          "id": "components-dialog--no-title-portal",
+          "name": "No Title Portal",
+          "snippet": "const NoTitlePortal = () => (\n  <div className=\"relative h-screen w-screen bg-neutral-100\">\n    <Dialog\n      noTitle\n      usePortal\n      hasBackdrop\n      allowPopout={false}\n      minWidth=\"240px\"\n      minHeight=\"160px\"\n      width={320}\n      height={200}\n    >\n      <div className=\"flex h-full items-center justify-center\">\n        <span>타이틀 없는 포털 대화상자</span>\n      </div>\n    </Dialog>\n  </div>\n);",
+          "template": [
+            "const NoTitlePortal = () => (\n  <div className=\"relative h-screen w-screen bg-neutral-100\">\n    <Dialog\n      noTitle\n      usePortal\n      hasBackdrop\n      allowPopout={false}\n      minWidth=\"240px\"\n      minHeight=\"160px\"\n      width={320}\n      height={200}\n    >\n      <div className=\"flex h-full items-center justify-center\">\n        <span>타이틀 없는 포털 대화상자</span>\n      </div>\n    </Dialog>\n  </div>\n);"
+          ]
+        },
+        "components-dialog--loading": {
+          "id": "components-dialog--loading",
+          "name": "Loading",
+          "snippet": "const Loading = () => <LoadingDialogDemo\n  title=\"데이터 로딩 중\"\n  width={420}\n  height={240}\n  minWidth={240}\n  minHeight={160}\n  resizable={false}\n  hasBackdrop={false}\n  loading\n  allowPopout\n  noTitle={false}\n  usePortal={false}\n  onClose={fn()}\n  onBeforeClose={() => true}\n  onResizeStart={fn()}\n  onResize={fn()}\n  onResizeStop={fn()}\n  onPopoutChange={fn()}\n/>;",
+          "template": [
+            "const Loading = () => <LoadingDialogDemo",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n  title=\"데이터 로딩 중\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n  width={420}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n  height={240}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "minWidth",
+              "text": "\n  minWidth={240}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "minHeight",
+              "text": "\n  minHeight={160}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "resizable",
+              "text": "\n  resizable={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "hasBackdrop",
+              "text": "\n  hasBackdrop={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": "\n  loading",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "allowPopout",
+              "text": "\n  allowPopout",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "noTitle",
+              "text": "\n  noTitle={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "usePortal",
+              "text": "\n  usePortal={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": "\n  onClose={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onBeforeClose",
+              "text": "\n  onBeforeClose={() => true}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onResizeStart",
+              "text": "\n  onResizeStart={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onResize",
+              "text": "\n  onResize={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onResizeStop",
+              "text": "\n  onResizeStop={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPopoutChange",
+              "text": "\n  onPopoutChange={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "width",
+                "height",
+                "minWidth",
+                "minHeight",
+                "resizable",
+                "hasBackdrop",
+                "loading",
+                "allowPopout",
+                "noTitle",
+                "usePortal",
+                "onClose",
+                "onBeforeClose",
+                "onResizeStart",
+                "onResize",
+                "onResizeStop",
+                "onPopoutChange"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-dialog--stacked-dialogs": {
+          "id": "components-dialog--stacked-dialogs",
+          "name": "Stacked Dialogs",
+          "snippet": "const StackedDialogs = () => <StackedDialogsDemo />;",
+          "template": [
+            "const StackedDialogs = () => <StackedDialogsDemo />;"
+          ]
+        },
+        "components-dialog--controlled-popout": {
+          "id": "components-dialog--controlled-popout",
+          "name": "Controlled Popout",
+          "snippet": "const ControlledPopout = () => <ControlledPopoutDemo\n  title=\"제어형 다이얼로그\"\n  width={460}\n  height={280}\n  minWidth={240}\n  minHeight={160}\n  resizable={false}\n  hasBackdrop={false}\n  loading={false}\n  allowPopout\n  noTitle={false}\n  usePortal={false}\n  onClose={fn()}\n  onBeforeClose={() => true}\n  onResizeStart={fn()}\n  onResize={fn()}\n  onResizeStop={fn()}\n  onPopoutChange={fn()}\n/>;",
+          "template": [
+            "const ControlledPopout = () => <ControlledPopoutDemo",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n  title=\"제어형 다이얼로그\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n  width={460}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n  height={280}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "minWidth",
+              "text": "\n  minWidth={240}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "minHeight",
+              "text": "\n  minHeight={160}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "resizable",
+              "text": "\n  resizable={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "hasBackdrop",
+              "text": "\n  hasBackdrop={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": "\n  loading={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "allowPopout",
+              "text": "\n  allowPopout",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "noTitle",
+              "text": "\n  noTitle={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "usePortal",
+              "text": "\n  usePortal={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": "\n  onClose={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onBeforeClose",
+              "text": "\n  onBeforeClose={() => true}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onResizeStart",
+              "text": "\n  onResizeStart={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onResize",
+              "text": "\n  onResize={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onResizeStop",
+              "text": "\n  onResizeStop={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPopoutChange",
+              "text": "\n  onPopoutChange={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "width",
+                "height",
+                "minWidth",
+                "minHeight",
+                "resizable",
+                "hasBackdrop",
+                "loading",
+                "allowPopout",
+                "noTitle",
+                "usePortal",
+                "onClose",
+                "onBeforeClose",
+                "onResizeStart",
+                "onResize",
+                "onResizeStop",
+                "onPopoutChange"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-dialog--uncontrolled-popout-lifecycle": {
+          "id": "components-dialog--uncontrolled-popout-lifecycle",
+          "name": "Uncontrolled Popout Lifecycle",
+          "snippet": "const UncontrolledPopoutLifecycle = () => (\n  <div className=\"relative h-screen w-screen bg-neutral-100\">\n    <Dialog\n      title=\"비제어 팝아웃\"\n      width={460}\n      height={280}\n      loading\n      allowPopout\n    >\n      <div>비제어 팝아웃 본문</div>\n    </Dialog>\n  </div>\n);",
+          "template": [
+            "const UncontrolledPopoutLifecycle = () => (\n  <div className=\"relative h-screen w-screen bg-neutral-100\">\n    <Dialog\n      title=\"비제어 팝아웃\"\n      width={460}\n      height={280}\n      loading\n      allowPopout\n    >\n      <div>비제어 팝아웃 본문</div>\n    </Dialog>\n  </div>\n);"
+          ]
+        },
+        "components-dialog--portal-root-and-min-fallback": {
+          "id": "components-dialog--portal-root-and-min-fallback",
+          "name": "Portal Root And Min Fallback",
+          "snippet": "const PortalRootAndMinFallback = () => {\n  let rootEl = document.querySelector('#areoDialogRoot');\n  if (!rootEl) {\n    rootEl = document.createElement('div');\n    rootEl.id = 'areoDialogRoot';\n    document.body.appendChild(rootEl);\n  }\n\n  return (\n    <div className=\"relative h-screen w-screen bg-neutral-100\">\n      <Dialog\n        usePortal\n        title=\"포털 루트 및 최소 크기 폴백\"\n        minWidth={Number.NaN}\n        minHeight={null as unknown as number}\n        width={360}\n        height={220}\n      >\n        <div>#areoDialogRoot 내부 렌더링</div>\n      </Dialog>\n\n      <Dialog\n        isPoppedOut\n        title=\"초기 팝아웃 다이얼로그\"\n        width={360}\n        height={220}\n      >\n        <div>초기 팝아웃 본문</div>\n      </Dialog>\n    </div>\n  );\n};",
+          "template": [
+            "const PortalRootAndMinFallback = () => {\n  let rootEl = document.querySelector('#areoDialogRoot');\n  if (!rootEl) {\n    rootEl = document.createElement('div');\n    rootEl.id = 'areoDialogRoot';\n    document.body.appendChild(rootEl);\n  }\n\n  return (\n    <div className=\"relative h-screen w-screen bg-neutral-100\">\n      <Dialog\n        usePortal\n        title=\"포털 루트 및 최소 크기 폴백\"\n        minWidth={Number.NaN}\n        minHeight={null as unknown as number}\n        width={360}\n        height={220}\n      >\n        <div>#areoDialogRoot 내부 렌더링</div>\n      </Dialog>\n\n      <Dialog\n        isPoppedOut\n        title=\"초기 팝아웃 다이얼로그\"\n        width={360}\n        height={220}\n      >\n        <div>초기 팝아웃 본문</div>\n      </Dialog>\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

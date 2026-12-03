@@ -1,0 +1,358 @@
+{
+  "components": {
+    "components-pagination": {
+      "id": "components-pagination",
+      "path": "./src/components/Pagination.stories.tsx",
+      "name": "Pagination",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Pagination",
+        "exportName": "Pagination",
+        "filePath": "src/components/Pagination.tsx",
+        "props": {
+          "length": {
+            "name": "length",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "한 번에 표시할 최대 페이지 버튼 개수",
+            "defaultValue": {
+              "value": "5"
+            },
+            "parent": {
+              "name": "PaginationProps",
+              "fileName": "src/components/Pagination.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PaginationProps",
+                "fileName": "src/components/Pagination.tsx"
+              }
+            ]
+          },
+          "pageCount": {
+            "name": "pageCount",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "전체 페이지 수",
+            "defaultValue": {
+              "value": "10"
+            },
+            "parent": {
+              "name": "PaginationProps",
+              "fileName": "src/components/Pagination.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PaginationProps",
+                "fileName": "src/components/Pagination.tsx"
+              }
+            ]
+          },
+          "current": {
+            "name": "current",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "현재 활성화된 페이지 번호 (Controlled)",
+            "defaultValue": null,
+            "parent": {
+              "name": "PaginationProps",
+              "fileName": "src/components/Pagination.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PaginationProps",
+                "fileName": "src/components/Pagination.tsx"
+              }
+            ]
+          },
+          "defaultCurrent": {
+            "name": "defaultCurrent",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "초기 활성화될 기본 페이지 번호 (Uncontrolled)",
+            "defaultValue": {
+              "value": "1"
+            },
+            "parent": {
+              "name": "PaginationProps",
+              "fileName": "src/components/Pagination.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PaginationProps",
+                "fileName": "src/components/Pagination.tsx"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": false,
+            "type": {
+              "name": "(page: number) => void"
+            },
+            "description": "페이지 번호 변경 시 호출되는 콜백",
+            "defaultValue": null,
+            "parent": {
+              "name": "PaginationProps",
+              "fileName": "src/components/Pagination.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PaginationProps",
+                "fileName": "src/components/Pagination.tsx"
+              }
+            ]
+          },
+          "useGotoPage": {
+            "name": "useGotoPage",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "특정 페이지 번호로 직접 이동하는 입력 UI 표시 여부",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "PaginationProps",
+              "fileName": "src/components/Pagination.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PaginationProps",
+                "fileName": "src/components/Pagination.tsx"
+              }
+            ]
+          },
+          "withEllipsis": {
+            "name": "withEllipsis",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "페이지 범위 생략 부호(...) 표시 여부",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "PaginationProps",
+              "fileName": "src/components/Pagination.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PaginationProps",
+                "fileName": "src/components/Pagination.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLElement> | undefined"
+            },
+            "description": "Allows getting a ref to the component instance.\nOnce the component unmounts, React will set `ref.current` to `null`\n(or call the ref with `null` if you passed a callback ref).",
+            "defaultValue": null,
+            "parent": {
+              "name": "PaginationProps",
+              "fileName": "src/components/Pagination.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PaginationProps",
+                "fileName": "src/components/Pagination.tsx"
+              }
+            ]
+          },
+          "align": {
+            "name": "align",
+            "required": false,
+            "type": {
+              "name": "\"center\" | \"left\" | \"right\" | null | undefined"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'center'"
+            }
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "\"md\" | \"sm\" | null | undefined"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'md'"
+            }
+          }
+        }
+      },
+      "argTypes": {
+        "length": {
+          "name": "length",
+          "description": "한 번에 표시할 최대 페이지 버튼 개수",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "5"
+            }
+          }
+        },
+        "pageCount": {
+          "name": "pageCount",
+          "description": "전체 페이지 수",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "10"
+            }
+          }
+        },
+        "current": {
+          "name": "current",
+          "description": "현재 활성화된 페이지 번호 (Controlled)",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "defaultCurrent": {
+          "name": "defaultCurrent",
+          "description": "초기 활성화될 기본 페이지 번호 (Uncontrolled)",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "1"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "페이지 번호 변경 시 호출되는 콜백",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(page: number) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(page: number) => void"
+            }
+          }
+        },
+        "useGotoPage": {
+          "name": "useGotoPage",
+          "description": "특정 페이지 번호로 직접 이동하는 입력 UI 표시 여부",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "withEllipsis": {
+          "name": "withEllipsis",
+          "description": "페이지 범위 생략 부호(...) 표시 여부",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "Allows getting a ref to the component instance.\nOnce the component unmounts, React will set `ref.current` to `null`\n(or call the ref with `null` if you passed a callback ref).",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLElement> | undefined"
+            }
+          }
+        },
+        "align": {
+          "name": "align",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "\"center\" | \"left\" | \"right\" | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "\"center\" | \"left\" | \"right\" | null | undefined"
+            },
+            "defaultValue": {
+              "summary": "'center'"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "\"md\" | \"sm\" | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "\"md\" | \"sm\" | null | undefined"
+            },
+            "defaultValue": {
+              "summary": "'md'"
+            }
+          }
+        }
+      }
+    }
+  }
+}

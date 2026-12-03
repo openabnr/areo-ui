@@ -1,0 +1,496 @@
+{
+  "components": {
+    "layout-sidebar": {
+      "id": "layout-sidebar",
+      "path": "./src/components/Sidebar.stories.tsx",
+      "name": "SidebarContent",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "SidebarContent",
+        "exportName": "SidebarContent",
+        "filePath": "src/components/Sidebar.tsx",
+        "props": {
+          "side": {
+            "name": "side",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"left\" | \"right\"",
+              "value": [
+                {
+                  "value": "\"left\""
+                },
+                {
+                  "value": "\"right\""
+                }
+              ]
+            },
+            "description": "사이드바가 배치될 화면 위치 ('left' | 'right')",
+            "defaultValue": {
+              "value": "'left'"
+            },
+            "parent": {
+              "name": "SidebarContentProps",
+              "fileName": "src/components/Sidebar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SidebarContentProps",
+                "fileName": "src/components/Sidebar.tsx"
+              }
+            ]
+          },
+          "animated": {
+            "name": "animated",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "사이드바 접힘/펼침 전환 시 애니메이션 활성화 여부",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "SidebarContentProps",
+              "fileName": "src/components/Sidebar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SidebarContentProps",
+                "fileName": "src/components/Sidebar.tsx"
+              }
+            ]
+          },
+          "allowPopout": {
+            "name": "allowPopout",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "사이드바 헤더에 새 브라우저 창 분리(Popout) 버튼 허용 여부",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "SidebarContentProps",
+              "fileName": "src/components/Sidebar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SidebarContentProps",
+                "fileName": "src/components/Sidebar.tsx"
+              }
+            ]
+          },
+          "windowTitle": {
+            "name": "windowTitle",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "팝아웃 분리 시 새 브라우저 창의 제목",
+            "defaultValue": {
+              "value": "`${side.toUpperCase()} Sidebar Window`"
+            },
+            "parent": {
+              "name": "SidebarContentProps",
+              "fileName": "src/components/Sidebar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SidebarContentProps",
+                "fileName": "src/components/Sidebar.tsx"
+              }
+            ]
+          },
+          "popoutPlaceholder": {
+            "name": "popoutPlaceholder",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "팝아웃 상태일 때 기존 사이드바 영역에 대신 표시할 안내 UI",
+            "defaultValue": null,
+            "parent": {
+              "name": "SidebarContentProps",
+              "fileName": "src/components/Sidebar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SidebarContentProps",
+                "fileName": "src/components/Sidebar.tsx"
+              }
+            ]
+          },
+          "onPopoutWindowClose": {
+            "name": "onPopoutWindowClose",
+            "required": false,
+            "type": {
+              "name": "(features: WindowFeatures) => void"
+            },
+            "description": "분리된 팝아웃 창이 닫힐 때 마지막 창 위치·크기와 함께 호출되는 콜백",
+            "defaultValue": null,
+            "parent": {
+              "name": "SidebarContentProps",
+              "fileName": "src/components/Sidebar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SidebarContentProps",
+                "fileName": "src/components/Sidebar.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SidebarContentProps",
+              "fileName": "src/components/Sidebar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SidebarContentProps",
+                "fileName": "src/components/Sidebar.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SidebarContentProps",
+              "fileName": "src/components/Sidebar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SidebarContentProps",
+                "fileName": "src/components/Sidebar.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SidebarContentProps",
+              "fileName": "src/components/Sidebar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SidebarContentProps",
+                "fileName": "src/components/Sidebar.tsx"
+              }
+            ]
+          },
+          "defaultWidth": {
+            "name": "defaultWidth",
+            "required": false,
+            "type": {
+              "name": "SizeValue | undefined"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "320"
+            },
+            "parent": {
+              "name": "SidebarContentProps",
+              "fileName": "src/components/Sidebar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SidebarContentProps",
+                "fileName": "src/components/Sidebar.tsx"
+              }
+            ]
+          },
+          "minWidth": {
+            "name": "minWidth",
+            "required": false,
+            "type": {
+              "name": "SizeValue | undefined"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "200"
+            },
+            "parent": {
+              "name": "SidebarContentProps",
+              "fileName": "src/components/Sidebar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SidebarContentProps",
+                "fileName": "src/components/Sidebar.tsx"
+              }
+            ]
+          },
+          "maxWidth": {
+            "name": "maxWidth",
+            "required": false,
+            "type": {
+              "name": "SizeValue | undefined"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "600"
+            },
+            "parent": {
+              "name": "SidebarContentProps",
+              "fileName": "src/components/Sidebar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SidebarContentProps",
+                "fileName": "src/components/Sidebar.tsx"
+              }
+            ]
+          },
+          "resizable": {
+            "name": "resizable",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "사이드바 경계선 드래그 리사이즈 활성화 여부",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "SidebarContentProps",
+              "fileName": "src/components/Sidebar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SidebarContentProps",
+                "fileName": "src/components/Sidebar.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "side": {
+          "name": "side",
+          "description": "사이드바가 배치될 화면 위치 ('left' | 'right')",
+          "type": {
+            "required": false,
+            "raw": "\"left\" | \"right\"",
+            "name": "enum",
+            "value": [
+              "left",
+              "right"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"left\" | \"right\""
+            },
+            "defaultValue": {
+              "summary": "'left'"
+            }
+          }
+        },
+        "animated": {
+          "name": "animated",
+          "description": "사이드바 접힘/펼침 전환 시 애니메이션 활성화 여부",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "allowPopout": {
+          "name": "allowPopout",
+          "description": "사이드바 헤더에 새 브라우저 창 분리(Popout) 버튼 허용 여부",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "windowTitle": {
+          "name": "windowTitle",
+          "description": "팝아웃 분리 시 새 브라우저 창의 제목",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "`${side.toUpperCase()} Sidebar Window`"
+            }
+          }
+        },
+        "popoutPlaceholder": {
+          "name": "popoutPlaceholder",
+          "description": "팝아웃 상태일 때 기존 사이드바 영역에 대신 표시할 안내 UI",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "onPopoutWindowClose": {
+          "name": "onPopoutWindowClose",
+          "description": "분리된 팝아웃 창이 닫힐 때 마지막 창 위치·크기와 함께 호출되는 콜백",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(features: WindowFeatures) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(features: WindowFeatures) => void"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "defaultWidth": {
+          "name": "defaultWidth",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "SizeValue | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "SizeValue | undefined"
+            },
+            "defaultValue": {
+              "summary": "320"
+            }
+          }
+        },
+        "minWidth": {
+          "name": "minWidth",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "SizeValue | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "SizeValue | undefined"
+            },
+            "defaultValue": {
+              "summary": "200"
+            }
+          }
+        },
+        "maxWidth": {
+          "name": "maxWidth",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "SizeValue | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "SizeValue | undefined"
+            },
+            "defaultValue": {
+              "summary": "600"
+            }
+          }
+        },
+        "resizable": {
+          "name": "resizable",
+          "description": "사이드바 경계선 드래그 리사이즈 활성화 여부",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        }
+      }
+    }
+  }
+}

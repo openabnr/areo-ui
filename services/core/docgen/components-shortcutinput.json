@@ -1,0 +1,422 @@
+{
+  "components": {
+    "components-shortcutinput": {
+      "id": "components-shortcutinput",
+      "path": "./src/components/ShortcutInput.stories.tsx",
+      "name": "ShortcutInput",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ShortcutInput",
+        "exportName": "ShortcutInput",
+        "filePath": "src/components/ShortcutInput.tsx",
+        "props": {
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "ShortcutKey | null | undefined"
+            },
+            "description": "현재 설정된 단축키 조합 객체 (Controlled)",
+            "defaultValue": null,
+            "parent": {
+              "name": "ShortcutInputProps",
+              "fileName": "src/components/ShortcutInput.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ShortcutInputProps",
+                "fileName": "src/components/ShortcutInput.tsx"
+              }
+            ]
+          },
+          "defaultValue": {
+            "name": "defaultValue",
+            "required": false,
+            "type": {
+              "name": "ShortcutKey | null | undefined"
+            },
+            "description": "초기 설정될 기본 단축키 조합 객체 (Uncontrolled)",
+            "defaultValue": {
+              "value": "null"
+            },
+            "parent": {
+              "name": "ShortcutInputProps",
+              "fileName": "src/components/ShortcutInput.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ShortcutInputProps",
+                "fileName": "src/components/ShortcutInput.tsx"
+              }
+            ]
+          },
+          "recordingPlaceholder": {
+            "name": "recordingPlaceholder",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "포커스되어 새 단축키 입력을 대기 중일 때 표시할 안내 문구",
+            "defaultValue": {
+              "value": "'키 조합을 누르세요...'"
+            },
+            "parent": {
+              "name": "ShortcutInputProps",
+              "fileName": "src/components/ShortcutInput.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ShortcutInputProps",
+                "fileName": "src/components/ShortcutInput.tsx"
+              }
+            ]
+          },
+          "clearable": {
+            "name": "clearable",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "설정된 단축키를 지우는 초기화(X) 버튼 표시 여부",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "ShortcutInputProps",
+              "fileName": "src/components/ShortcutInput.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ShortcutInputProps",
+                "fileName": "src/components/ShortcutInput.tsx"
+              }
+            ]
+          },
+          "allowSingleKey": {
+            "name": "allowSingleKey",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Ctrl/Alt/Shift 보조 키 없이 단일 키만으로 단축키 등록을 허용할지 여부",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "ShortcutInputProps",
+              "fileName": "src/components/ShortcutInput.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ShortcutInputProps",
+                "fileName": "src/components/ShortcutInput.tsx"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": false,
+            "type": {
+              "name": "(shortcut: ShortcutKey | null) => void"
+            },
+            "description": "단축키 조합이 등록되거나 해제될 때 호출되는 콜백",
+            "defaultValue": null,
+            "parent": {
+              "name": "ShortcutInputProps",
+              "fileName": "src/components/ShortcutInput.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ShortcutInputProps",
+                "fileName": "src/components/ShortcutInput.tsx"
+              }
+            ]
+          },
+          "onClear": {
+            "name": "onClear",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "초기화(X) 버튼 클릭 시 호출되는 콜백",
+            "defaultValue": null,
+            "parent": {
+              "name": "ShortcutInputProps",
+              "fileName": "src/components/ShortcutInput.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ShortcutInputProps",
+                "fileName": "src/components/ShortcutInput.tsx"
+              }
+            ]
+          },
+          "placeholder": {
+            "name": "placeholder",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'단축키 입력'"
+            },
+            "parent": {
+              "name": "ShortcutInputProps",
+              "fileName": "src/components/ShortcutInput.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ShortcutInputProps",
+                "fileName": "src/components/ShortcutInput.tsx"
+              }
+            ]
+          },
+          "wrapperClassName": {
+            "name": "wrapperClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ShortcutInputProps",
+              "fileName": "src/components/ShortcutInput.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ShortcutInputProps",
+                "fileName": "src/components/ShortcutInput.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLInputElement> | undefined"
+            },
+            "description": "Allows getting a ref to the component instance.\nOnce the component unmounts, React will set `ref.current` to `null`\n(or call the ref with `null` if you passed a callback ref).",
+            "defaultValue": null,
+            "parent": {
+              "name": "ShortcutInputProps",
+              "fileName": "src/components/ShortcutInput.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ShortcutInputProps",
+                "fileName": "src/components/ShortcutInput.tsx"
+              }
+            ]
+          },
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "\"default\" | \"ghost\" | null | undefined"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'default'"
+            }
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "\"lg\" | \"md\" | \"sm\" | null | undefined"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'md'"
+            }
+          }
+        }
+      },
+      "argTypes": {
+        "value": {
+          "name": "value",
+          "description": "현재 설정된 단축키 조합 객체 (Controlled)",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ShortcutKey | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "ShortcutKey | null | undefined"
+            }
+          }
+        },
+        "defaultValue": {
+          "name": "defaultValue",
+          "description": "초기 설정될 기본 단축키 조합 객체 (Uncontrolled)",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ShortcutKey | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "ShortcutKey | null | undefined"
+            }
+          }
+        },
+        "recordingPlaceholder": {
+          "name": "recordingPlaceholder",
+          "description": "포커스되어 새 단축키 입력을 대기 중일 때 표시할 안내 문구",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'키 조합을 누르세요...'"
+            }
+          }
+        },
+        "clearable": {
+          "name": "clearable",
+          "description": "설정된 단축키를 지우는 초기화(X) 버튼 표시 여부",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "allowSingleKey": {
+          "name": "allowSingleKey",
+          "description": "Ctrl/Alt/Shift 보조 키 없이 단일 키만으로 단축키 등록을 허용할지 여부",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "단축키 조합이 등록되거나 해제될 때 호출되는 콜백",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(shortcut: ShortcutKey | null) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(shortcut: ShortcutKey | null) => void"
+            }
+          }
+        },
+        "onClear": {
+          "name": "onClear",
+          "description": "초기화(X) 버튼 클릭 시 호출되는 콜백",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "placeholder": {
+          "name": "placeholder",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'단축키 입력'"
+            }
+          }
+        },
+        "wrapperClassName": {
+          "name": "wrapperClassName",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "Allows getting a ref to the component instance.\nOnce the component unmounts, React will set `ref.current` to `null`\n(or call the ref with `null` if you passed a callback ref).",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLInputElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLInputElement> | undefined"
+            }
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "\"default\" | \"ghost\" | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "\"default\" | \"ghost\" | null | undefined"
+            },
+            "defaultValue": {
+              "summary": "'default'"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "\"lg\" | \"md\" | \"sm\" | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "\"lg\" | \"md\" | \"sm\" | null | undefined"
+            },
+            "defaultValue": {
+              "summary": "'md'"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "components": {
+    "components-collapsible": {
+      "id": "components-collapsible",
+      "name": "Collapsible",
+      "path": "./src/components/Collapsible.stories.tsx",
+      "import": "import {\n  Button,\n  Checkbox,\n  Collapsible,\n  CollapsibleContent,\n  CollapsibleTrigger,\n  TextField,\n} from '@openabnr/areo-ui';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "components-collapsible--default": {
+          "id": "components-collapsible--default",
+          "name": "Default",
+          "snippet": "const Default = () => <Collapsible\n  onOpenChange={fn()}\n  defaultOpen\n  className=\"w-80 border border-secondary-border p-3\"\n>\n  <div className=\"flex items-center justify-between\">\n    <span className=\"text-xs font-semibold text-secondary-foreground\">\n      도면 기본 정보\n    </span>\n    <CollapsibleTrigger\n      render={\n        <Button size=\"sm\" variant=\"outline-secondary\">\n          토글\n        </Button>\n      }\n    />\n  </div>\n  <CollapsibleContent>\n    <div className=\"mt-3 flex flex-col gap-2 border-t border-secondary-border/60 pt-3 text-2xs text-neutral-600\">\n      <p>• 좌표계: EPSG:5179 (Korea 2000)</p>\n      <p>• 단위: 미터 (m)</p>\n      <p>• 레이어 개수: 12개</p>\n    </div>\n  </CollapsibleContent>\n</Collapsible>;",
+          "template": [
+            "const Default = () => <Collapsible",
+            {
+              "kind": "attr",
+              "arg": "onOpenChange",
+              "text": "\n  onOpenChange={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultOpen",
+              "text": "\n  defaultOpen",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "className",
+                "onOpenChange",
+                "defaultOpen",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  className=\"w-80 border border-secondary-border p-3\"\n>\n  <div className=\"flex items-center justify-between\">\n    <span className=\"text-xs font-semibold text-secondary-foreground\">\n      도면 기본 정보\n    </span>\n    <CollapsibleTrigger\n      render={\n        <Button size=\"sm\" variant=\"outline-secondary\">\n          토글\n        </Button>\n      }\n    />\n  </div>\n  <CollapsibleContent>\n    <div className=\"mt-3 flex flex-col gap-2 border-t border-secondary-border/60 pt-3 text-2xs text-neutral-600\">\n      <p>• 좌표계: EPSG:5179 (Korea 2000)</p>\n      <p>• 단위: 미터 (m)</p>\n      <p>• 레이어 개수: 12개</p>\n    </div>\n  </CollapsibleContent>\n</Collapsible>;"
+          ]
+        },
+        "components-collapsible--transition-end-event": {
+          "id": "components-collapsible--transition-end-event",
+          "name": "Transition End Event",
+          "snippet": "const TransitionEndEvent = () => <TransitionEndDemo />;",
+          "template": [
+            "const TransitionEndEvent = () => <TransitionEndDemo />;"
+          ]
+        },
+        "components-collapsible--accordion-style": {
+          "id": "components-collapsible--accordion-style",
+          "name": "Accordion Style",
+          "snippet": "const AccordionStyle = () => <AccordionDemo />;",
+          "template": [
+            "const AccordionStyle = () => <AccordionDemo />;"
+          ]
+        },
+        "components-collapsible--layer-property-panel": {
+          "id": "components-collapsible--layer-property-panel",
+          "name": "Layer Property Panel",
+          "snippet": "const LayerPropertyPanel = () => (\n  <div className=\"flex w-88 flex-col gap-2\">\n    <Collapsible\n      defaultOpen\n      className=\"border border-secondary-border bg-white shadow-xs\"\n    >\n      <div className=\"flex items-center justify-between border-b border-secondary-border bg-neutral-50/75 px-3 py-2\">\n        <span className=\"text-xs font-semibold text-secondary-foreground\">\n          레이어 메타데이터\n        </span>\n        <CollapsibleTrigger\n          render={\n            <Button size=\"sm\" variant=\"outline-secondary\">\n              열기/닫기\n            </Button>\n          }\n        />\n      </div>\n      <CollapsibleContent>\n        <div className=\"flex flex-col gap-2.5 p-3\">\n          <div className=\"flex items-center justify-between gap-2\">\n            <span className=\"w-20 text-2xs text-neutral-600\">레이어명</span>\n            <TextField\n              size=\"sm\"\n              defaultValue=\"tl_scco_ctprvn\"\n              className=\"grow font-mono\"\n            />\n          </div>\n          <div className=\"flex items-center justify-between gap-2\">\n            <span className=\"w-20 text-2xs text-neutral-600\">허용 오차</span>\n            <TextField\n              size=\"sm\"\n              defaultValue=\"0.5m\"\n              className=\"grow font-mono\"\n            />\n          </div>\n        </div>\n      </CollapsibleContent>\n    </Collapsible>\n\n    <Collapsible className=\"border border-secondary-border bg-white shadow-xs\">\n      <div className=\"flex items-center justify-between border-b border-secondary-border bg-neutral-50/75 px-3 py-2\">\n        <span className=\"text-xs font-semibold text-secondary-foreground\">\n          공간 필터 (BBOX)\n        </span>\n        <CollapsibleTrigger\n          render={\n            <Button size=\"sm\" variant=\"outline-secondary\">\n              열기/닫기\n            </Button>\n          }\n        />\n      </div>\n      <CollapsibleContent>\n        <div className=\"flex flex-col gap-2 p-3 text-2xs text-neutral-600\">\n          <p>\n            현재 뷰포트 영역(Envelope) 내 피처만 렌더링되도록 쿼리가\n            제한됩니다.\n          </p>\n          <div className=\"flex justify-end pt-1\">\n            <Button size=\"sm\" variant=\"primary\">\n              필터 적용\n            </Button>\n          </div>\n        </div>\n      </CollapsibleContent>\n    </Collapsible>\n  </div>\n);",
+          "template": [
+            "const LayerPropertyPanel = () => (\n  <div className=\"flex w-88 flex-col gap-2\">\n    <Collapsible\n      defaultOpen\n      className=\"border border-secondary-border bg-white shadow-xs\"\n    >\n      <div className=\"flex items-center justify-between border-b border-secondary-border bg-neutral-50/75 px-3 py-2\">\n        <span className=\"text-xs font-semibold text-secondary-foreground\">\n          레이어 메타데이터\n        </span>\n        <CollapsibleTrigger\n          render={\n            <Button size=\"sm\" variant=\"outline-secondary\">\n              열기/닫기\n            </Button>\n          }\n        />\n      </div>\n      <CollapsibleContent>\n        <div className=\"flex flex-col gap-2.5 p-3\">\n          <div className=\"flex items-center justify-between gap-2\">\n            <span className=\"w-20 text-2xs text-neutral-600\">레이어명</span>\n            <TextField\n              size=\"sm\"\n              defaultValue=\"tl_scco_ctprvn\"\n              className=\"grow font-mono\"\n            />\n          </div>\n          <div className=\"flex items-center justify-between gap-2\">\n            <span className=\"w-20 text-2xs text-neutral-600\">허용 오차</span>\n            <TextField\n              size=\"sm\"\n              defaultValue=\"0.5m\"\n              className=\"grow font-mono\"\n            />\n          </div>\n        </div>\n      </CollapsibleContent>\n    </Collapsible>\n\n    <Collapsible className=\"border border-secondary-border bg-white shadow-xs\">\n      <div className=\"flex items-center justify-between border-b border-secondary-border bg-neutral-50/75 px-3 py-2\">\n        <span className=\"text-xs font-semibold text-secondary-foreground\">\n          공간 필터 (BBOX)\n        </span>\n        <CollapsibleTrigger\n          render={\n            <Button size=\"sm\" variant=\"outline-secondary\">\n              열기/닫기\n            </Button>\n          }\n        />\n      </div>\n      <CollapsibleContent>\n        <div className=\"flex flex-col gap-2 p-3 text-2xs text-neutral-600\">\n          <p>\n            현재 뷰포트 영역(Envelope) 내 피처만 렌더링되도록 쿼리가\n            제한됩니다.\n          </p>\n          <div className=\"flex justify-end pt-1\">\n            <Button size=\"sm\" variant=\"primary\">\n              필터 적용\n            </Button>\n          </div>\n        </div>\n      </CollapsibleContent>\n    </Collapsible>\n  </div>\n);"
+          ]
+        },
+        "components-collapsible--disabled": {
+          "id": "components-collapsible--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => (\n  <Collapsible\n    disabled\n    className=\"w-80 border border-secondary-border p-3 opacity-60\"\n  >\n    <div className=\"flex items-center justify-between\">\n      <span className=\"text-xs font-semibold text-secondary-foreground\">\n        잠긴 설정 패널\n      </span>\n      <CollapsibleTrigger\n        render={\n          <Button size=\"sm\" variant=\"outline-secondary\" disabled>\n            접힘 고정\n          </Button>\n        }\n      />\n    </div>\n    <CollapsibleContent>\n      <p className=\"mt-2 text-2xs text-neutral-500\">\n        비활성화되어 열 수 없습니다.\n      </p>\n    </CollapsibleContent>\n  </Collapsible>\n);",
+          "template": [
+            "const Disabled = () => (\n  <Collapsible\n    disabled\n    className=\"w-80 border border-secondary-border p-3 opacity-60\"\n  >\n    <div className=\"flex items-center justify-between\">\n      <span className=\"text-xs font-semibold text-secondary-foreground\">\n        잠긴 설정 패널\n      </span>\n      <CollapsibleTrigger\n        render={\n          <Button size=\"sm\" variant=\"outline-secondary\" disabled>\n            접힘 고정\n          </Button>\n        }\n      />\n    </div>\n    <CollapsibleContent>\n      <p className=\"mt-2 text-2xs text-neutral-500\">\n        비활성화되어 열 수 없습니다.\n      </p>\n    </CollapsibleContent>\n  </Collapsible>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,675 @@
+{
+  "components": {
+    "components-textfield": {
+      "id": "components-textfield",
+      "name": "TextField",
+      "path": "./src/components/TextField.stories.tsx",
+      "import": "import { TextField } from '@openabnr/areo-ui';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "components-textfield--default": {
+          "id": "components-textfield--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <TextField\n    variant=\"default\"\n    size=\"md\"\n    inputType=\"string\"\n    clearable={false}\n    showPasswordToggle={false}\n    disabled={false}\n    readOnly={false}\n    placeholder=\"텍스트를 입력하세요\"\n    className=\"w-64\"\n    onChange={fn()}\n    onClear={fn()}\n    onEnterKeyDown={fn()}\n    defaultValue=\"기본 텍스트\"\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <TextField",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"default\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"md\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "inputType",
+              "text": "\n    inputType=\"string\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "clearable",
+              "text": "\n    clearable={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showPasswordToggle",
+              "text": "\n    showPasswordToggle={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "readOnly",
+              "text": "\n    readOnly={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"텍스트를 입력하세요\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"w-64\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClear",
+              "text": "\n    onClear={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onEnterKeyDown",
+              "text": "\n    onEnterKeyDown={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"기본 텍스트\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "size",
+                "inputType",
+                "clearable",
+                "showPasswordToggle",
+                "disabled",
+                "readOnly",
+                "placeholder",
+                "className",
+                "onChange",
+                "onClear",
+                "onEnterKeyDown",
+                "defaultValue"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-textfield--search": {
+          "id": "components-textfield--search",
+          "name": "Search",
+          "snippet": "const Search = () => (\n  <TextField\n    variant=\"search\"\n    size=\"md\"\n    inputType=\"string\"\n    clearable\n    showPasswordToggle={false}\n    disabled={false}\n    readOnly={false}\n    placeholder=\"피처 및 레이어 검색...\"\n    className=\"w-64\"\n    onChange={fn()}\n    onClear={fn()}\n    onEnterKeyDown={fn()}\n  />\n);",
+          "template": [
+            "const Search = () => (\n  <TextField",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"search\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"md\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "inputType",
+              "text": "\n    inputType=\"string\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "clearable",
+              "text": "\n    clearable",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showPasswordToggle",
+              "text": "\n    showPasswordToggle={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "readOnly",
+              "text": "\n    readOnly={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"피처 및 레이어 검색...\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"w-64\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClear",
+              "text": "\n    onClear={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onEnterKeyDown",
+              "text": "\n    onEnterKeyDown={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "size",
+                "inputType",
+                "clearable",
+                "showPasswordToggle",
+                "disabled",
+                "readOnly",
+                "placeholder",
+                "className",
+                "onChange",
+                "onClear",
+                "onEnterKeyDown"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-textfield--password": {
+          "id": "components-textfield--password",
+          "name": "Password",
+          "snippet": "const Password = () => (\n  <TextField\n    variant=\"default\"\n    size=\"md\"\n    inputType=\"string\"\n    clearable\n    showPasswordToggle\n    disabled={false}\n    readOnly={false}\n    placeholder=\"텍스트를 입력하세요\"\n    className=\"w-64\"\n    onChange={fn()}\n    onClear={fn()}\n    onEnterKeyDown={fn()}\n    type=\"password\"\n    defaultValue=\"secretP@ssw0rd\"\n  />\n);",
+          "template": [
+            "const Password = () => (\n  <TextField",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"default\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"md\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "inputType",
+              "text": "\n    inputType=\"string\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "clearable",
+              "text": "\n    clearable",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showPasswordToggle",
+              "text": "\n    showPasswordToggle",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "readOnly",
+              "text": "\n    readOnly={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"텍스트를 입력하세요\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"w-64\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClear",
+              "text": "\n    onClear={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onEnterKeyDown",
+              "text": "\n    onEnterKeyDown={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": "\n    type=\"password\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"secretP@ssw0rd\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "size",
+                "inputType",
+                "clearable",
+                "showPasswordToggle",
+                "disabled",
+                "readOnly",
+                "placeholder",
+                "className",
+                "onChange",
+                "onClear",
+                "onEnterKeyDown",
+                "type",
+                "defaultValue"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-textfield--date-variant": {
+          "id": "components-textfield--date-variant",
+          "name": "Date Variant",
+          "snippet": "const DateVariant = () => (\n  <TextField\n    variant=\"date\"\n    size=\"md\"\n    inputType=\"string\"\n    clearable={false}\n    showPasswordToggle={false}\n    disabled={false}\n    readOnly={false}\n    placeholder=\"YYYY-MM-DD\"\n    className=\"w-64\"\n    onChange={fn()}\n    onClear={fn()}\n    onEnterKeyDown={fn()}\n    defaultValue=\"2026-11-01\"\n  />\n);",
+          "template": [
+            "const DateVariant = () => (\n  <TextField",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"date\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"md\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "inputType",
+              "text": "\n    inputType=\"string\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "clearable",
+              "text": "\n    clearable={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showPasswordToggle",
+              "text": "\n    showPasswordToggle={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "readOnly",
+              "text": "\n    readOnly={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"YYYY-MM-DD\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"w-64\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClear",
+              "text": "\n    onClear={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onEnterKeyDown",
+              "text": "\n    onEnterKeyDown={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"2026-11-01\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "size",
+                "inputType",
+                "clearable",
+                "showPasswordToggle",
+                "disabled",
+                "readOnly",
+                "placeholder",
+                "className",
+                "onChange",
+                "onClear",
+                "onEnterKeyDown",
+                "defaultValue"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-textfield--variants": {
+          "id": "components-textfield--variants",
+          "name": "Variants",
+          "snippet": "const Variants = () => (\n  <div className=\"flex w-64 flex-col gap-4\">\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Default\n      </span>\n      <TextField variant=\"default\" defaultValue=\"일반 텍스트필드\" />\n    </div>\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Search\n      </span>\n      <TextField variant=\"search\" placeholder=\"검색어 입력...\" />\n    </div>\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Date\n      </span>\n      <TextField variant=\"date\" defaultValue=\"2026-11-01\" />\n    </div>\n    <div className=\"rounded-sm bg-neutral-100 p-2\">\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Ghost\n      </span>\n      <TextField variant=\"ghost\" defaultValue=\"Ghost 텍스트필드\" />\n    </div>\n  </div>\n);",
+          "template": [
+            "const Variants = () => (\n  <div className=\"flex w-64 flex-col gap-4\">\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Default\n      </span>\n      <TextField variant=\"default\" defaultValue=\"일반 텍스트필드\" />\n    </div>\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Search\n      </span>\n      <TextField variant=\"search\" placeholder=\"검색어 입력...\" />\n    </div>\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Date\n      </span>\n      <TextField variant=\"date\" defaultValue=\"2026-11-01\" />\n    </div>\n    <div className=\"rounded-sm bg-neutral-100 p-2\">\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Ghost\n      </span>\n      <TextField variant=\"ghost\" defaultValue=\"Ghost 텍스트필드\" />\n    </div>\n  </div>\n);"
+          ]
+        },
+        "components-textfield--sizes": {
+          "id": "components-textfield--sizes",
+          "name": "Sizes",
+          "snippet": "const Sizes = () => (\n  <div className=\"flex w-64 flex-col gap-4\">\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Small (sm - 21px)\n      </span>\n      <TextField size=\"sm\" defaultValue=\"Small 텍스트\" clearable />\n    </div>\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Medium (md - 27px)\n      </span>\n      <TextField size=\"md\" defaultValue=\"Medium 텍스트\" clearable />\n    </div>\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Large (lg - 32px)\n      </span>\n      <TextField size=\"lg\" defaultValue=\"Large 텍스트\" clearable />\n    </div>\n  </div>\n);",
+          "template": [
+            "const Sizes = () => (\n  <div className=\"flex w-64 flex-col gap-4\">\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Small (sm - 21px)\n      </span>\n      <TextField size=\"sm\" defaultValue=\"Small 텍스트\" clearable />\n    </div>\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Medium (md - 27px)\n      </span>\n      <TextField size=\"md\" defaultValue=\"Medium 텍스트\" clearable />\n    </div>\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Large (lg - 32px)\n      </span>\n      <TextField size=\"lg\" defaultValue=\"Large 텍스트\" clearable />\n    </div>\n  </div>\n);"
+          ]
+        },
+        "components-textfield--number-types": {
+          "id": "components-textfield--number-types",
+          "name": "Number Types",
+          "snippet": "const NumberTypes = () => (\n  <div className=\"flex w-64 flex-col gap-4\">\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        정수 (10 ~ 100 클램핑)\n      </span>\n      <TextField\n        inputType=\"integer\"\n        minValue={10}\n        maxValue={100}\n        defaultValue=\"50\"\n        placeholder=\"10에서 100 사이\"\n      />\n    </div>\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        실수/좌표 (Double)\n      </span>\n      <TextField\n        inputType=\"double\"\n        defaultValue=\"127.0276\"\n        placeholder=\"실수 또는 음수 좌표\"\n      />\n    </div>\n  </div>\n);",
+          "template": [
+            "const NumberTypes = () => (\n  <div className=\"flex w-64 flex-col gap-4\">\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        정수 (10 ~ 100 클램핑)\n      </span>\n      <TextField\n        inputType=\"integer\"\n        minValue={10}\n        maxValue={100}\n        defaultValue=\"50\"\n        placeholder=\"10에서 100 사이\"\n      />\n    </div>\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        실수/좌표 (Double)\n      </span>\n      <TextField\n        inputType=\"double\"\n        defaultValue=\"127.0276\"\n        placeholder=\"실수 또는 음수 좌표\"\n      />\n    </div>\n  </div>\n);"
+          ]
+        },
+        "components-textfield--byte-limit": {
+          "id": "components-textfield--byte-limit",
+          "name": "Byte Limit",
+          "snippet": "const ByteLimit = () => (\n  <TextField\n    variant=\"default\"\n    size=\"md\"\n    inputType=\"string\"\n    clearable={false}\n    showPasswordToggle={false}\n    disabled={false}\n    readOnly={false}\n    placeholder=\"최대 10바이트 입력\"\n    className=\"w-64\"\n    onChange={fn()}\n    onClear={fn()}\n    onEnterKeyDown={fn()}\n    length={10}\n  />\n);",
+          "template": [
+            "const ByteLimit = () => (\n  <TextField",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"default\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"md\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "inputType",
+              "text": "\n    inputType=\"string\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "clearable",
+              "text": "\n    clearable={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showPasswordToggle",
+              "text": "\n    showPasswordToggle={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "readOnly",
+              "text": "\n    readOnly={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"최대 10바이트 입력\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"w-64\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClear",
+              "text": "\n    onClear={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onEnterKeyDown",
+              "text": "\n    onEnterKeyDown={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "length",
+              "text": "\n    length={10}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "size",
+                "inputType",
+                "clearable",
+                "showPasswordToggle",
+                "disabled",
+                "readOnly",
+                "placeholder",
+                "className",
+                "onChange",
+                "onClear",
+                "onEnterKeyDown",
+                "length"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-textfield--states": {
+          "id": "components-textfield--states",
+          "name": "States",
+          "snippet": "const States = () => (\n  <div className=\"flex w-64 flex-col gap-4\">\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        ReadOnly\n      </span>\n      <TextField readOnly defaultValue=\"읽기 전용 데이터\" />\n    </div>\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Disabled\n      </span>\n      <TextField disabled defaultValue=\"비활성화된 인풋\" />\n    </div>\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Disabled Date & Prevented Enter\n      </span>\n      <TextField variant=\"date\" disabled defaultValue=\"2026-11-01\" />\n      <TextField\n        className=\"mt-2 w-64\"\n        placeholder=\"Enter 기본 동작 차단\"\n        onKeyDown={e => {\n          if (e.key === 'Enter') {\n            e.preventDefault();\n          }\n        }}\n      />\n    </div>\n  </div>\n);",
+          "template": [
+            "const States = () => (\n  <div className=\"flex w-64 flex-col gap-4\">\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        ReadOnly\n      </span>\n      <TextField readOnly defaultValue=\"읽기 전용 데이터\" />\n    </div>\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Disabled\n      </span>\n      <TextField disabled defaultValue=\"비활성화된 인풋\" />\n    </div>\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Disabled Date & Prevented Enter\n      </span>\n      <TextField variant=\"date\" disabled defaultValue=\"2026-11-01\" />\n      <TextField\n        className=\"mt-2 w-64\"\n        placeholder=\"Enter 기본 동작 차단\"\n        onKeyDown={e => {\n          if (e.key === 'Enter') {\n            e.preventDefault();\n          }\n        }}\n      />\n    </div>\n  </div>\n);"
+          ]
+        },
+        "components-textfield--controlled": {
+          "id": "components-textfield--controlled",
+          "name": "Controlled",
+          "snippet": "const Controlled = (args) => {\n  const [text, setText] = useState('레이어 명칭');\n\n  return (\n    <div className=\"flex w-64 flex-col items-center gap-3\">\n      <div className=\"w-full rounded-sm border border-secondary-border bg-surface-muted px-3 py-1.5 text-xs\">\n        <strong>입력값:</strong> {text || '(빈 값)'}\n      </div>\n      <TextField\n        variant=\"default\" size=\"md\" inputType=\"string\" showPasswordToggle={false} disabled={false} readOnly={false} placeholder=\"텍스트를 입력하세요\" className=\"w-64\" onEnterKeyDown={fn()}\n        value={text}\n        clearable\n        onChange={e => {\n          setText(e.target.value);\n          args.onChange?.(e);\n        }}\n        onClear={() => {\n          setText('');\n          args.onClear?.();\n        }}\n      />\n    </div>\n  );\n};",
+          "template": [
+            "const Controlled = (args) => {\n  const [text, setText] = useState('레이어 명칭');\n\n  return (\n    <div className=\"flex w-64 flex-col items-center gap-3\">\n      <div className=\"w-full rounded-sm border border-secondary-border bg-surface-muted px-3 py-1.5 text-xs\">\n        <strong>입력값:</strong> {text || '(빈 값)'}\n      </div>\n      <TextField",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n        variant=\"default\"",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"md\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "inputType",
+              "text": " inputType=\"string\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "showPasswordToggle",
+              "text": " showPasswordToggle={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "readOnly",
+              "text": " readOnly={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": " placeholder=\"텍스트를 입력하세요\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": " className=\"w-64\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onEnterKeyDown",
+              "text": " onEnterKeyDown={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "clearable",
+                "onChange",
+                "onClear",
+                "variant",
+                "size",
+                "inputType",
+                "showPasswordToggle",
+                "disabled",
+                "readOnly",
+                "placeholder",
+                "className",
+                "onEnterKeyDown"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n        value={text}\n        clearable\n        onChange={e => {\n          setText(e.target.value);\n          args.onChange?.(e);\n        }}\n        onClear={() => {\n          setText('');\n          args.onClear?.();\n        }}\n      />\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

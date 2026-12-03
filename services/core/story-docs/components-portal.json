@@ -1,0 +1,37 @@
+{
+  "components": {
+    "components-portal": {
+      "id": "components-portal",
+      "name": "Portal",
+      "path": "./src/components/Portal.stories.tsx",
+      "import": "import { Portal } from '@openabnr/areo-ui';",
+      "stories": {
+        "components-portal--default-body-portal": {
+          "id": "components-portal--default-body-portal",
+          "name": "Default Body Portal",
+          "snippet": "const DefaultBodyPortal = () => (\n  <div className=\"border border-secondary-border bg-white p-3 text-xs\">\n    <span>기본 컨테이너 영역</span>\n    <Portal data-testid=\"body-portal\">\n      <div className=\"fixed right-4 bottom-4 border border-primary bg-white px-3 py-1.5 text-xs shadow-sm\">\n        document.body로 렌더링된 포털\n      </div>\n    </Portal>\n  </div>\n);",
+          "template": [
+            "const DefaultBodyPortal = () => (\n  <div className=\"border border-secondary-border bg-white p-3 text-xs\">\n    <span>기본 컨테이너 영역</span>\n    <Portal data-testid=\"body-portal\">\n      <div className=\"fixed right-4 bottom-4 border border-primary bg-white px-3 py-1.5 text-xs shadow-sm\">\n        document.body로 렌더링된 포털\n      </div>\n    </Portal>\n  </div>\n);"
+          ]
+        },
+        "components-portal--custom-container": {
+          "id": "components-portal--custom-container",
+          "name": "Custom Container",
+          "snippet": "const CustomContainer = () => <CustomContainerDemo />;",
+          "template": [
+            "const CustomContainer = () => <CustomContainerDemo />;"
+          ]
+        },
+        "components-portal--null-container": {
+          "id": "components-portal--null-container",
+          "name": "Null Container",
+          "snippet": "const NullContainer = () => <NullAndSsrPortalDemo />;",
+          "template": [
+            "const NullContainer = () => <NullAndSsrPortalDemo />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

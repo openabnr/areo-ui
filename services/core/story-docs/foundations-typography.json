@@ -1,0 +1,30 @@
+{
+  "components": {
+    "foundations-typography": {
+      "id": "foundations-typography",
+      "name": "TypographyView",
+      "path": "./src/components/Typography.stories.tsx",
+      "import": "import { TypographyView } from '@openabnr/areo-ui';",
+      "stories": {
+        "foundations-typography--default": {
+          "id": "foundations-typography--default",
+          "name": "Default",
+          "snippet": "const Default = () => <TypographyView />;",
+          "template": [
+            "const Default = () => <TypographyView",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

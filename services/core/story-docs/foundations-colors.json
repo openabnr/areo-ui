@@ -1,0 +1,30 @@
+{
+  "components": {
+    "foundations-colors": {
+      "id": "foundations-colors",
+      "name": "ColorPaletteView",
+      "path": "./src/components/Colors.stories.tsx",
+      "import": "import { ColorPaletteView } from '@openabnr/areo-ui';",
+      "stories": {
+        "foundations-colors--default": {
+          "id": "foundations-colors--default",
+          "name": "Default",
+          "snippet": "const Default = () => <ColorPaletteView />;",
+          "template": [
+            "const Default = () => <ColorPaletteView",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

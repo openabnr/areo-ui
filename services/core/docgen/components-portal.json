@@ -1,0 +1,52 @@
+{
+  "components": {
+    "components-portal": {
+      "id": "components-portal",
+      "path": "./src/components/Portal.stories.tsx",
+      "name": "Portal",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Portal",
+        "exportName": "Portal",
+        "filePath": "src/components/Portal.tsx",
+        "props": {
+          "container": {
+            "name": "container",
+            "required": false,
+            "type": {
+              "name": "HTMLElement | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PortalProps",
+              "fileName": "src/components/Portal.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PortalProps",
+                "fileName": "src/components/Portal.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "container": {
+          "name": "container",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "HTMLElement | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "HTMLElement | null | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

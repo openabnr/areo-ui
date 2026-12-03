@@ -1,0 +1,510 @@
+{
+  "components": {
+    "components-newwindow": {
+      "id": "components-newwindow",
+      "path": "./src/components/NewWindow.stories.tsx",
+      "name": "NewWindow",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "NewWindow",
+        "exportName": "NewWindow",
+        "filePath": "src/components/NewWindow.tsx",
+        "props": {
+          "url": {
+            "name": "url",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "새 브라우저 창으로 열 대상 URL",
+            "defaultValue": {
+              "value": "''"
+            },
+            "parent": {
+              "name": "NewWindowProps",
+              "fileName": "src/components/NewWindow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NewWindowProps",
+                "fileName": "src/components/NewWindow.tsx"
+              }
+            ]
+          },
+          "name": {
+            "name": "name",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "window.open()에 전달할 창 식별자 이름",
+            "defaultValue": {
+              "value": "''"
+            },
+            "parent": {
+              "name": "NewWindowProps",
+              "fileName": "src/components/NewWindow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NewWindowProps",
+                "fileName": "src/components/NewWindow.tsx"
+              }
+            ]
+          },
+          "title": {
+            "name": "title",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "새 브라우저 창의 문서 제목",
+            "defaultValue": {
+              "value": "''"
+            },
+            "parent": {
+              "name": "NewWindowProps",
+              "fileName": "src/components/NewWindow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NewWindowProps",
+                "fileName": "src/components/NewWindow.tsx"
+              }
+            ]
+          },
+          "features": {
+            "name": "features",
+            "required": false,
+            "type": {
+              "name": "Partial<WindowFeatures>"
+            },
+            "description": "새 브라우저 창의 초기 크기 및 좌표 옵션",
+            "defaultValue": null,
+            "parent": {
+              "name": "NewWindowProps",
+              "fileName": "src/components/NewWindow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NewWindowProps",
+                "fileName": "src/components/NewWindow.tsx"
+              }
+            ]
+          },
+          "center": {
+            "name": "center",
+            "required": false,
+            "type": {
+              "name": "WindowCenterMode | undefined"
+            },
+            "description": "새 창을 화면 또는 부모 창 중앙에 배치할지 여부 ('screen' | 'parent' | false)",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "NewWindowProps",
+              "fileName": "src/components/NewWindow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NewWindowProps",
+                "fileName": "src/components/NewWindow.tsx"
+              }
+            ]
+          },
+          "copyStyles": {
+            "name": "copyStyles",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "부모 문서의 스타일시트(<style>, <link>)를 새 창으로 복사할지 여부",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "NewWindowProps",
+              "fileName": "src/components/NewWindow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NewWindowProps",
+                "fileName": "src/components/NewWindow.tsx"
+              }
+            ]
+          },
+          "copyScripts": {
+            "name": "copyScripts",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "부모 문서의 스크립트를 새 창으로 복사할지 여부",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "NewWindowProps",
+              "fileName": "src/components/NewWindow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NewWindowProps",
+                "fileName": "src/components/NewWindow.tsx"
+              }
+            ]
+          },
+          "closeOnUnmount": {
+            "name": "closeOnUnmount",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "부모 컴포넌트 언마운트 시 새 창을 자동으로 닫을지 여부",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "NewWindowProps",
+              "fileName": "src/components/NewWindow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NewWindowProps",
+                "fileName": "src/components/NewWindow.tsx"
+              }
+            ]
+          },
+          "onBlock": {
+            "name": "onBlock",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "브라우저 팝업 차단으로 새 창 열기에 실패했을 때 호출되는 콜백",
+            "defaultValue": null,
+            "parent": {
+              "name": "NewWindowProps",
+              "fileName": "src/components/NewWindow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NewWindowProps",
+                "fileName": "src/components/NewWindow.tsx"
+              }
+            ]
+          },
+          "onOpen": {
+            "name": "onOpen",
+            "required": false,
+            "type": {
+              "name": "(popup: Window) => void"
+            },
+            "description": "새 브라우저 창이 정상적으로 열린 직후 WindowProxy와 함께 호출되는 콜백",
+            "defaultValue": null,
+            "parent": {
+              "name": "NewWindowProps",
+              "fileName": "src/components/NewWindow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NewWindowProps",
+                "fileName": "src/components/NewWindow.tsx"
+              }
+            ]
+          },
+          "onFeaturesChange": {
+            "name": "onFeaturesChange",
+            "required": false,
+            "type": {
+              "name": "(features: WindowFeatures) => void"
+            },
+            "description": "새 창의 이동/리사이즈로 위치·크기가 변경될 때 호출되는 콜백",
+            "defaultValue": null,
+            "parent": {
+              "name": "NewWindowProps",
+              "fileName": "src/components/NewWindow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NewWindowProps",
+                "fileName": "src/components/NewWindow.tsx"
+              }
+            ]
+          },
+          "onUnload": {
+            "name": "onUnload",
+            "required": false,
+            "type": {
+              "name": "(mainWindowUnloaded: boolean, features: WindowFeatures, reason: WindowCloseReason) => void"
+            },
+            "description": "새 창이 닫힐 때 언로드 원인 및 마지막 창 상태와 함께 호출되는 콜백",
+            "defaultValue": null,
+            "parent": {
+              "name": "NewWindowProps",
+              "fileName": "src/components/NewWindow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NewWindowProps",
+                "fileName": "src/components/NewWindow.tsx"
+              }
+            ]
+          },
+          "onMount": {
+            "name": "onMount",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "새 창 내부에 React 컴포넌트 마운트가 완료된 직후 호출되는 콜백",
+            "defaultValue": null,
+            "parent": {
+              "name": "NewWindowProps",
+              "fileName": "src/components/NewWindow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NewWindowProps",
+                "fileName": "src/components/NewWindow.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "NewWindowProps",
+              "fileName": "src/components/NewWindow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NewWindowProps",
+                "fileName": "src/components/NewWindow.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "url": {
+          "name": "url",
+          "description": "새 브라우저 창으로 열 대상 URL",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "''"
+            }
+          }
+        },
+        "name": {
+          "name": "name",
+          "description": "window.open()에 전달할 창 식별자 이름",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "''"
+            }
+          }
+        },
+        "title": {
+          "name": "title",
+          "description": "새 브라우저 창의 문서 제목",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "''"
+            }
+          }
+        },
+        "features": {
+          "name": "features",
+          "description": "새 브라우저 창의 초기 크기 및 좌표 옵션",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Partial<WindowFeatures>"
+          },
+          "table": {
+            "type": {
+              "summary": "Partial<WindowFeatures>"
+            }
+          }
+        },
+        "center": {
+          "name": "center",
+          "description": "새 창을 화면 또는 부모 창 중앙에 배치할지 여부 ('screen' | 'parent' | false)",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "WindowCenterMode | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "WindowCenterMode | undefined"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "copyStyles": {
+          "name": "copyStyles",
+          "description": "부모 문서의 스타일시트(<style>, <link>)를 새 창으로 복사할지 여부",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "copyScripts": {
+          "name": "copyScripts",
+          "description": "부모 문서의 스크립트를 새 창으로 복사할지 여부",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "closeOnUnmount": {
+          "name": "closeOnUnmount",
+          "description": "부모 컴포넌트 언마운트 시 새 창을 자동으로 닫을지 여부",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "onBlock": {
+          "name": "onBlock",
+          "description": "브라우저 팝업 차단으로 새 창 열기에 실패했을 때 호출되는 콜백",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onOpen": {
+          "name": "onOpen",
+          "description": "새 브라우저 창이 정상적으로 열린 직후 WindowProxy와 함께 호출되는 콜백",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(popup: Window) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(popup: Window) => void"
+            }
+          }
+        },
+        "onFeaturesChange": {
+          "name": "onFeaturesChange",
+          "description": "새 창의 이동/리사이즈로 위치·크기가 변경될 때 호출되는 콜백",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(features: WindowFeatures) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(features: WindowFeatures) => void"
+            }
+          }
+        },
+        "onUnload": {
+          "name": "onUnload",
+          "description": "새 창이 닫힐 때 언로드 원인 및 마지막 창 상태와 함께 호출되는 콜백",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(mainWindowUnloaded: boolean, features: WindowFeatures, reason: WindowCloseReason) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(mainWindowUnloaded: boolean, features: WindowFeatures, reason: WindowCloseReason) => void"
+            }
+          }
+        },
+        "onMount": {
+          "name": "onMount",
+          "description": "새 창 내부에 React 컴포넌트 마운트가 완료된 직후 호출되는 콜백",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

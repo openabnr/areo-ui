@@ -1,0 +1,47 @@
+{
+  "components": {
+    "components-badge": {
+      "id": "components-badge",
+      "path": "./src/components/Badge.stories.tsx",
+      "name": "Badge",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Badge",
+        "exportName": "Badge",
+        "filePath": "src/components/Badge.tsx",
+        "props": {
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "\"info\" | \"success\" | \"warning\" | \"destructive\" | \"default\" | \"secondary\" | \"outline\" | null | undefined"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'default'"
+            }
+          }
+        }
+      },
+      "argTypes": {
+        "variant": {
+          "name": "variant",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "\"info\" | \"success\" | \"warning\" | \"destructive\" | \"default\" | \"secondary\" | \"outline\" | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "\"info\" | \"success\" | \"warning\" | \"destructive\" | \"default\" | \"secondary\" | \"outline\" | null | undefined"
+            },
+            "defaultValue": {
+              "summary": "'default'"
+            }
+          }
+        }
+      }
+    }
+  }
+}

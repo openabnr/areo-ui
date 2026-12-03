@@ -1,0 +1,76 @@
+{
+  "components": {
+    "components-circularprogress": {
+      "id": "components-circularprogress",
+      "name": "CircularProgress",
+      "path": "./src/components/CircularProgress.stories.tsx",
+      "import": "import { CircularProgress } from '@openabnr/areo-ui';",
+      "stories": {
+        "components-circularprogress--default": {
+          "id": "components-circularprogress--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <CircularProgress variant=\"primary\" size=\"md\" label=\"로딩 중...\" />\n);",
+          "template": [
+            "const Default = () => (\n  <CircularProgress",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"primary\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"md\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"로딩 중...\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "size",
+                "label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "components-circularprogress--variants": {
+          "id": "components-circularprogress--variants",
+          "name": "Variants",
+          "snippet": "const Variants = () => (\n  <div className=\"flex items-center gap-6\">\n    <div className=\"flex flex-col items-center gap-2\">\n      <CircularProgress variant=\"primary\" size=\"md\" />\n      <span className=\"text-xs text-neutral-600\">Primary</span>\n    </div>\n    <div className=\"flex flex-col items-center gap-2\">\n      <CircularProgress variant=\"secondary\" size=\"md\" />\n      <span className=\"text-xs text-neutral-600\">Secondary</span>\n    </div>\n    <div className=\"flex flex-col items-center gap-2\">\n      <CircularProgress variant=\"destructive\" size=\"md\" />\n      <span className=\"text-xs text-neutral-600\">Destructive</span>\n    </div>\n  </div>\n);",
+          "template": [
+            "const Variants = () => (\n  <div className=\"flex items-center gap-6\">\n    <div className=\"flex flex-col items-center gap-2\">\n      <CircularProgress variant=\"primary\" size=\"md\" />\n      <span className=\"text-xs text-neutral-600\">Primary</span>\n    </div>\n    <div className=\"flex flex-col items-center gap-2\">\n      <CircularProgress variant=\"secondary\" size=\"md\" />\n      <span className=\"text-xs text-neutral-600\">Secondary</span>\n    </div>\n    <div className=\"flex flex-col items-center gap-2\">\n      <CircularProgress variant=\"destructive\" size=\"md\" />\n      <span className=\"text-xs text-neutral-600\">Destructive</span>\n    </div>\n  </div>\n);"
+          ]
+        },
+        "components-circularprogress--sizes": {
+          "id": "components-circularprogress--sizes",
+          "name": "Sizes",
+          "snippet": "const Sizes = () => (\n  <div className=\"flex items-end gap-6\">\n    <div className=\"flex flex-col items-center gap-2\">\n      <CircularProgress size=\"sm\" />\n      <span className=\"text-xs text-neutral-600\">Small (30px)</span>\n    </div>\n    <div className=\"flex flex-col items-center gap-2\">\n      <CircularProgress size=\"md\" />\n      <span className=\"text-xs text-neutral-600\">Medium (50px)</span>\n    </div>\n    <div className=\"flex flex-col items-center gap-2\">\n      <CircularProgress size=\"lg\" />\n      <span className=\"text-xs text-neutral-600\">Large (100px)</span>\n    </div>\n  </div>\n);",
+          "template": [
+            "const Sizes = () => (\n  <div className=\"flex items-end gap-6\">\n    <div className=\"flex flex-col items-center gap-2\">\n      <CircularProgress size=\"sm\" />\n      <span className=\"text-xs text-neutral-600\">Small (30px)</span>\n    </div>\n    <div className=\"flex flex-col items-center gap-2\">\n      <CircularProgress size=\"md\" />\n      <span className=\"text-xs text-neutral-600\">Medium (50px)</span>\n    </div>\n    <div className=\"flex flex-col items-center gap-2\">\n      <CircularProgress size=\"lg\" />\n      <span className=\"text-xs text-neutral-600\">Large (100px)</span>\n    </div>\n  </div>\n);"
+          ]
+        },
+        "components-circularprogress--in-container": {
+          "id": "components-circularprogress--in-container",
+          "name": "In Container",
+          "snippet": "const InContainer = () => (\n  <div className=\"relative flex h-48 w-80 flex-col items-center justify-center rounded-sm border border-neutral-300 bg-neutral-50 p-4 shadow-sm\">\n    <CircularProgress\n      size=\"md\"\n      variant=\"primary\"\n      label=\"데이터를 불러오는 중입니다...\"\n    />\n    <p className=\"mt-3 text-xs text-neutral-600\">\n      데이터를 불러오는 중입니다...\n    </p>\n  </div>\n);",
+          "template": [
+            "const InContainer = () => (\n  <div className=\"relative flex h-48 w-80 flex-col items-center justify-center rounded-sm border border-neutral-300 bg-neutral-50 p-4 shadow-sm\">\n    <CircularProgress\n      size=\"md\"\n      variant=\"primary\"\n      label=\"데이터를 불러오는 중입니다...\"\n    />\n    <p className=\"mt-3 text-xs text-neutral-600\">\n      데이터를 불러오는 중입니다...\n    </p>\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

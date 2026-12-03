@@ -1,0 +1,131 @@
+{
+  "components": {
+    "components-progressbar": {
+      "id": "components-progressbar",
+      "name": "ProgressBar",
+      "path": "./src/components/ProgressBar.stories.tsx",
+      "import": "import { ProgressBar } from '@openabnr/areo-ui';",
+      "stories": {
+        "components-progressbar--default": {
+          "id": "components-progressbar--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <ProgressBar\n    progress={60}\n    size=\"md\"\n    variant=\"primary\"\n    label=\"진행률\"\n    className=\"w-64\"\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <ProgressBar",
+            {
+              "kind": "attr",
+              "arg": "progress",
+              "text": "\n    progress={60}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"md\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"primary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"진행률\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"w-64\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "progress",
+                "size",
+                "variant",
+                "label",
+                "className"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-progressbar--variants": {
+          "id": "components-progressbar--variants",
+          "name": "Variants",
+          "snippet": "const Variants = () => (\n  <div className=\"flex w-64 flex-col gap-4\">\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Primary\n      </span>\n      <ProgressBar variant=\"primary\" progress={70} className=\"w-full\" />\n    </div>\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Secondary\n      </span>\n      <ProgressBar variant=\"secondary\" progress={50} className=\"w-full\" />\n    </div>\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Destructive\n      </span>\n      <ProgressBar variant=\"destructive\" progress={30} className=\"w-full\" />\n    </div>\n  </div>\n);",
+          "template": [
+            "const Variants = () => (\n  <div className=\"flex w-64 flex-col gap-4\">\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Primary\n      </span>\n      <ProgressBar variant=\"primary\" progress={70} className=\"w-full\" />\n    </div>\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Secondary\n      </span>\n      <ProgressBar variant=\"secondary\" progress={50} className=\"w-full\" />\n    </div>\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Destructive\n      </span>\n      <ProgressBar variant=\"destructive\" progress={30} className=\"w-full\" />\n    </div>\n  </div>\n);"
+          ]
+        },
+        "components-progressbar--sizes": {
+          "id": "components-progressbar--sizes",
+          "name": "Sizes",
+          "snippet": "const Sizes = () => (\n  <div className=\"flex w-64 flex-col gap-4\">\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Small (sm - 8px)\n      </span>\n      <ProgressBar size=\"sm\" progress={60} className=\"w-full\" />\n    </div>\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Medium (md - 12px)\n      </span>\n      <ProgressBar size=\"md\" progress={60} className=\"w-full\" />\n    </div>\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Large (lg - 16px)\n      </span>\n      <ProgressBar size=\"lg\" progress={60} className=\"w-full\" />\n    </div>\n  </div>\n);",
+          "template": [
+            "const Sizes = () => (\n  <div className=\"flex w-64 flex-col gap-4\">\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Small (sm - 8px)\n      </span>\n      <ProgressBar size=\"sm\" progress={60} className=\"w-full\" />\n    </div>\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Medium (md - 12px)\n      </span>\n      <ProgressBar size=\"md\" progress={60} className=\"w-full\" />\n    </div>\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Large (lg - 16px)\n      </span>\n      <ProgressBar size=\"lg\" progress={60} className=\"w-full\" />\n    </div>\n  </div>\n);"
+          ]
+        },
+        "components-progressbar--boundaries": {
+          "id": "components-progressbar--boundaries",
+          "name": "Boundaries",
+          "snippet": "const Boundaries = () => (\n  <div className=\"flex w-64 flex-col gap-4\">\n    <div>\n      <div className=\"mb-1 flex justify-between text-2xs font-semibold text-neutral-500\">\n        <span>0% (progress 생략 기본값)</span>\n        <span>미진행</span>\n      </div>\n      <ProgressBar className=\"w-full\" />\n    </div>\n    <div>\n      <div className=\"mb-1 flex justify-between text-2xs font-semibold text-neutral-500\">\n        <span>NaN 폴백 (0%)</span>\n        <span>비정상 값 방어</span>\n      </div>\n      <ProgressBar progress={Number.NaN} className=\"w-full\" />\n    </div>\n    <div>\n      <div className=\"mb-1 flex justify-between text-2xs font-semibold text-neutral-500\">\n        <span id=\"custom-progress-label\">50% (aria-labelledby 연동)</span>\n        <span>진행 중</span>\n      </div>\n      <ProgressBar\n        progress={50}\n        aria-labelledby=\"custom-progress-label\"\n        className=\"w-full\"\n      />\n    </div>\n    <div>\n      <div className=\"mb-1 flex justify-between text-2xs font-semibold text-neutral-500\">\n        <span>100%</span>\n        <span>완료</span>\n      </div>\n      <ProgressBar progress={100} className=\"w-full\" />\n    </div>\n  </div>\n);",
+          "template": [
+            "const Boundaries = () => (\n  <div className=\"flex w-64 flex-col gap-4\">\n    <div>\n      <div className=\"mb-1 flex justify-between text-2xs font-semibold text-neutral-500\">\n        <span>0% (progress 생략 기본값)</span>\n        <span>미진행</span>\n      </div>\n      <ProgressBar className=\"w-full\" />\n    </div>\n    <div>\n      <div className=\"mb-1 flex justify-between text-2xs font-semibold text-neutral-500\">\n        <span>NaN 폴백 (0%)</span>\n        <span>비정상 값 방어</span>\n      </div>\n      <ProgressBar progress={Number.NaN} className=\"w-full\" />\n    </div>\n    <div>\n      <div className=\"mb-1 flex justify-between text-2xs font-semibold text-neutral-500\">\n        <span id=\"custom-progress-label\">50% (aria-labelledby 연동)</span>\n        <span>진행 중</span>\n      </div>\n      <ProgressBar\n        progress={50}\n        aria-labelledby=\"custom-progress-label\"\n        className=\"w-full\"\n      />\n    </div>\n    <div>\n      <div className=\"mb-1 flex justify-between text-2xs font-semibold text-neutral-500\">\n        <span>100%</span>\n        <span>완료</span>\n      </div>\n      <ProgressBar progress={100} className=\"w-full\" />\n    </div>\n  </div>\n);"
+          ]
+        },
+        "components-progressbar--animated": {
+          "id": "components-progressbar--animated",
+          "name": "Animated",
+          "snippet": "const Animated = () => {\n  const [progress, setProgress] = useState(0);\n\n  useEffect(() => {\n    const timer = setInterval(() => {\n      setProgress(prev => {\n        if (prev >= 100) {\n          return 0;\n        }\n        return prev + 10;\n      });\n    }, 500);\n\n    return () => clearInterval(timer);\n  }, []);\n\n  return (\n    <div className=\"flex w-64 flex-col gap-2\">\n      <div className=\"flex justify-between text-xs text-neutral-600\">\n        <span>다운로드 중...</span>\n        <span className=\"font-semibold\">{progress}%</span>\n      </div>\n      <ProgressBar\n        size=\"md\"\n        variant=\"primary\"\n        label=\"진행률\"\n        progress={progress}\n        className=\"w-full\"\n      />\n    </div>\n  );\n};",
+          "template": [
+            "const Animated = () => {\n  const [progress, setProgress] = useState(0);\n\n  useEffect(() => {\n    const timer = setInterval(() => {\n      setProgress(prev => {\n        if (prev >= 100) {\n          return 0;\n        }\n        return prev + 10;\n      });\n    }, 500);\n\n    return () => clearInterval(timer);\n  }, []);\n\n  return (\n    <div className=\"flex w-64 flex-col gap-2\">\n      <div className=\"flex justify-between text-xs text-neutral-600\">\n        <span>다운로드 중...</span>\n        <span className=\"font-semibold\">{progress}%</span>\n      </div>\n      <ProgressBar",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n        size=\"md\"",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n        variant=\"primary\"",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n        label=\"진행률\"",
+              "space": "\n        "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "progress",
+                "className",
+                "size",
+                "variant",
+                "label"
+              ],
+              "separator": "\n        ",
+              "text": "",
+              "space": "\n        "
+            },
+            "\n        progress={progress}\n        className=\"w-full\"\n      />\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,549 @@
+{
+  "components": {
+    "components-splittoolbutton": {
+      "id": "components-splittoolbutton",
+      "path": "./src/components/SplitToolButton.stories.tsx",
+      "name": "SplitToolButton",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "SplitToolButton",
+        "exportName": "SplitToolButton",
+        "filePath": "src/components/SplitToolButton.tsx",
+        "props": {
+          "items": {
+            "name": "items",
+            "required": false,
+            "type": {
+              "name": "ToolItem<string>[]",
+              "element": {
+                "name": "ToolItem<string>"
+              }
+            },
+            "description": "드롭다운 메뉴에 표시할 도구 아이템 목록",
+            "defaultValue": null,
+            "parent": {
+              "name": "SplitToolButtonProps",
+              "fileName": "src/components/SplitToolButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SplitToolButtonProps",
+                "fileName": "src/components/SplitToolButton.tsx"
+              }
+            ]
+          },
+          "selectedId": {
+            "name": "selectedId",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "현재 선택된 도구 아이템 ID (Controlled)",
+            "defaultValue": null,
+            "parent": {
+              "name": "SplitToolButtonProps",
+              "fileName": "src/components/SplitToolButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SplitToolButtonProps",
+                "fileName": "src/components/SplitToolButton.tsx"
+              }
+            ]
+          },
+          "defaultSelectedId": {
+            "name": "defaultSelectedId",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "초기 선택될 기본 도구 아이템 ID (Uncontrolled)",
+            "defaultValue": null,
+            "parent": {
+              "name": "SplitToolButtonProps",
+              "fileName": "src/components/SplitToolButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SplitToolButtonProps",
+                "fileName": "src/components/SplitToolButton.tsx"
+              }
+            ]
+          },
+          "onSelect": {
+            "name": "onSelect",
+            "required": false,
+            "type": {
+              "name": "(item: ToolItem<string>) => void"
+            },
+            "description": "드롭다운에서 다른 도구 아이템을 선택했을 때 호출되는 콜백",
+            "defaultValue": null,
+            "parent": {
+              "name": "SplitToolButtonProps",
+              "fileName": "src/components/SplitToolButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SplitToolButtonProps",
+                "fileName": "src/components/SplitToolButton.tsx"
+              }
+            ]
+          },
+          "onAction": {
+            "name": "onAction",
+            "required": false,
+            "type": {
+              "name": "(item?: ToolItem<string> | undefined) => void"
+            },
+            "description": "메인 도구 버튼 클릭 시 현재 선택된 아이템과 함께 호출되는 실행 콜백",
+            "defaultValue": null,
+            "parent": {
+              "name": "SplitToolButtonProps",
+              "fileName": "src/components/SplitToolButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SplitToolButtonProps",
+                "fileName": "src/components/SplitToolButton.tsx"
+              }
+            ]
+          },
+          "longPressDelay": {
+            "name": "longPressDelay",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "메인 버튼을 길게 눌러(Long Press) 드롭다운을 열기까지 필요한 지연 시간 (ms)",
+            "defaultValue": {
+              "value": "450"
+            },
+            "parent": {
+              "name": "SplitToolButtonProps",
+              "fileName": "src/components/SplitToolButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SplitToolButtonProps",
+                "fileName": "src/components/SplitToolButton.tsx"
+              }
+            ]
+          },
+          "dropdownClassName": {
+            "name": "dropdownClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "도구 선택 드롭다운 팝업에 적용할 커스텀 CSS 클래스",
+            "defaultValue": null,
+            "parent": {
+              "name": "SplitToolButtonProps",
+              "fileName": "src/components/SplitToolButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SplitToolButtonProps",
+                "fileName": "src/components/SplitToolButton.tsx"
+              }
+            ]
+          },
+          "selected": {
+            "name": "selected",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "현재 도구가 활성(토글) 선택된 상태인지 여부",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "SplitToolButtonProps",
+              "fileName": "src/components/SplitToolButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SplitToolButtonProps",
+                "fileName": "src/components/SplitToolButton.tsx"
+              }
+            ]
+          },
+          "icon": {
+            "name": "icon",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "단일 버튼 모드 또는 기본 표시용 커스텀 아이콘",
+            "defaultValue": null,
+            "parent": {
+              "name": "SplitToolButtonProps",
+              "fileName": "src/components/SplitToolButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SplitToolButtonProps",
+                "fileName": "src/components/SplitToolButton.tsx"
+              }
+            ]
+          },
+          "label": {
+            "name": "label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "메인 버튼에 표시할 텍스트 라벨",
+            "defaultValue": null,
+            "parent": {
+              "name": "SplitToolButtonProps",
+              "fileName": "src/components/SplitToolButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SplitToolButtonProps",
+                "fileName": "src/components/SplitToolButton.tsx"
+              }
+            ]
+          },
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"outline\" | \"fill\" | \"ghost\"",
+              "value": [
+                {
+                  "value": "\"outline\""
+                },
+                {
+                  "value": "\"fill\""
+                },
+                {
+                  "value": "\"ghost\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'outline'"
+            },
+            "parent": {
+              "name": "SplitToolButtonProps",
+              "fileName": "src/components/SplitToolButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SplitToolButtonProps",
+                "fileName": "src/components/SplitToolButton.tsx"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "SplitToolButtonProps",
+              "fileName": "src/components/SplitToolButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SplitToolButtonProps",
+                "fileName": "src/components/SplitToolButton.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SplitToolButtonProps",
+              "fileName": "src/components/SplitToolButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SplitToolButtonProps",
+                "fileName": "src/components/SplitToolButton.tsx"
+              }
+            ]
+          },
+          "title": {
+            "name": "title",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SplitToolButtonProps",
+              "fileName": "src/components/SplitToolButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SplitToolButtonProps",
+                "fileName": "src/components/SplitToolButton.tsx"
+              }
+            ]
+          },
+          "container": {
+            "name": "container",
+            "required": false,
+            "type": {
+              "name": "HTMLElement | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SplitToolButtonProps",
+              "fileName": "src/components/SplitToolButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SplitToolButtonProps",
+                "fileName": "src/components/SplitToolButton.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "items": {
+          "name": "items",
+          "description": "드롭다운 메뉴에 표시할 도구 아이템 목록",
+          "type": {
+            "required": false,
+            "raw": "ToolItem<string>[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "ToolItem<string>"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "ToolItem<string>[]"
+            }
+          }
+        },
+        "selectedId": {
+          "name": "selectedId",
+          "description": "현재 선택된 도구 아이템 ID (Controlled)",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "defaultSelectedId": {
+          "name": "defaultSelectedId",
+          "description": "초기 선택될 기본 도구 아이템 ID (Uncontrolled)",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onSelect": {
+          "name": "onSelect",
+          "description": "드롭다운에서 다른 도구 아이템을 선택했을 때 호출되는 콜백",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(item: ToolItem<string>) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(item: ToolItem<string>) => void"
+            }
+          }
+        },
+        "onAction": {
+          "name": "onAction",
+          "description": "메인 도구 버튼 클릭 시 현재 선택된 아이템과 함께 호출되는 실행 콜백",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(item?: ToolItem<string> | undefined) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(item?: ToolItem<string> | undefined) => void"
+            }
+          }
+        },
+        "longPressDelay": {
+          "name": "longPressDelay",
+          "description": "메인 버튼을 길게 눌러(Long Press) 드롭다운을 열기까지 필요한 지연 시간 (ms)",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "450"
+            }
+          }
+        },
+        "dropdownClassName": {
+          "name": "dropdownClassName",
+          "description": "도구 선택 드롭다운 팝업에 적용할 커스텀 CSS 클래스",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "selected": {
+          "name": "selected",
+          "description": "현재 도구가 활성(토글) 선택된 상태인지 여부",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "icon": {
+          "name": "icon",
+          "description": "단일 버튼 모드 또는 기본 표시용 커스텀 아이콘",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "메인 버튼에 표시할 텍스트 라벨",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"outline\" | \"fill\" | \"ghost\"",
+            "name": "enum",
+            "value": [
+              "outline",
+              "fill",
+              "ghost"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"outline\" | \"fill\" | \"ghost\""
+            },
+            "defaultValue": {
+              "summary": "'outline'"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "title": {
+          "name": "title",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "container": {
+          "name": "container",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "HTMLElement | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "HTMLElement | null | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "components": {
+    "components-box": {
+      "id": "components-box",
+      "name": "Box",
+      "path": "./src/components/Box.stories.tsx",
+      "import": "import { Box } from '@openabnr/areo-ui';",
+      "stories": {
+        "components-box--default": {
+          "id": "components-box--default",
+          "name": "Default",
+          "snippet": "const Default = () => <Box variant=\"default\">Default 박스 영역입니다.</Box>;",
+          "template": [
+            "const Default = () => <Box",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"default\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Default 박스 영역입니다."
+            },
+            "</Box>;"
+          ]
+        },
+        "components-box--muted": {
+          "id": "components-box--muted",
+          "name": "Muted",
+          "snippet": "const Muted = () => <Box variant=\"muted\">Muted 스타일이 적용된 박스 영역입니다.</Box>;",
+          "template": [
+            "const Muted = () => <Box",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"muted\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Muted 스타일이 적용된 박스 영역입니다."
+            },
+            "</Box>;"
+          ]
+        },
+        "components-box--info": {
+          "id": "components-box--info",
+          "name": "Info",
+          "snippet": "const Info = () => <Box variant=\"info\">Info 강조 스타일이 적용된 박스 영역입니다.</Box>;",
+          "template": [
+            "const Info = () => <Box",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"info\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Info 강조 스타일이 적용된 박스 영역입니다."
+            },
+            "</Box>;"
+          ]
+        },
+        "components-box--all-variants": {
+          "id": "components-box--all-variants",
+          "name": "All Variants",
+          "snippet": "const AllVariants = () => (\n  <div className=\"flex w-96 flex-col gap-4\">\n    <Box variant=\"default\">\n      <div>\n        <strong className=\"block text-sm font-semibold\">Default</strong>\n        <span className=\"text-xs\">기본 보더 및 배경색</span>\n      </div>\n    </Box>\n    <Box variant=\"muted\">\n      <div>\n        <strong className=\"block text-sm font-semibold\">Muted</strong>\n        <span className=\"text-xs\">비활성/보조 배경색</span>\n      </div>\n    </Box>\n    <Box variant=\"info\">\n      <div>\n        <strong className=\"block text-sm font-semibold\">Info</strong>\n        <span className=\"text-xs\">정보성/강조 배경색</span>\n      </div>\n    </Box>\n  </div>\n);",
+          "template": [
+            "const AllVariants = () => (\n  <div className=\"flex w-96 flex-col gap-4\">\n    <Box variant=\"default\">\n      <div>\n        <strong className=\"block text-sm font-semibold\">Default</strong>\n        <span className=\"text-xs\">기본 보더 및 배경색</span>\n      </div>\n    </Box>\n    <Box variant=\"muted\">\n      <div>\n        <strong className=\"block text-sm font-semibold\">Muted</strong>\n        <span className=\"text-xs\">비활성/보조 배경색</span>\n      </div>\n    </Box>\n    <Box variant=\"info\">\n      <div>\n        <strong className=\"block text-sm font-semibold\">Info</strong>\n        <span className=\"text-xs\">정보성/강조 배경색</span>\n      </div>\n    </Box>\n  </div>\n);"
+          ]
+        },
+        "components-box--custom-layout": {
+          "id": "components-box--custom-layout",
+          "name": "Custom Layout",
+          "snippet": "const CustomLayout = () => (\n  <Box variant=\"default\" className=\"w-80 flex-col gap-2 rounded-md shadow-sm\">\n    <>\n      <div className=\"text-sm font-bold\">카드 형태 레이아웃</div>\n      <p className=\"text-xs text-neutral-600\">\n        className을 통해 너비, 둥글기(rounded), 그림자 등을 자유롭게 조합할 수\n        있습니다.\n      </p>\n    </>\n  </Box>\n);",
+          "template": [
+            "const CustomLayout = () => (\n  <Box",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"default\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": " className=\"w-80 flex-col gap-2 rounded-md shadow-sm\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "className",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <>\n      <div className=\"text-sm font-bold\">카드 형태 레이아웃</div>\n      <p className=\"text-xs text-neutral-600\">\n        className을 통해 너비, 둥글기(rounded), 그림자 등을 자유롭게 조합할 수\n        있습니다.\n      </p>\n    </>",
+              "space": "\n    "
+            },
+            "\n  </Box>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

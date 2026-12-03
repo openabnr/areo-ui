@@ -1,0 +1,76 @@
+{
+  "components": {
+    "components-alert": {
+      "id": "components-alert",
+      "name": "Alert",
+      "path": "./src/components/Alert.stories.tsx",
+      "import": "import { Alert, AlertAction, Button } from '@openabnr/areo-ui';",
+      "stories": {
+        "components-alert--default": {
+          "id": "components-alert--default",
+          "name": "Default",
+          "snippet": "const Default = () => <div className=\"w-96\">\n  <Alert variant=\"info\" title=\"사용승인 요청\">현재 사용 승인 요청 중입니다.</Alert>\n</div>;",
+          "template": [
+            "const Default = () => <div className=\"w-96\">\n  <Alert",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"info\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"사용승인 요청\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "title",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "현재 사용 승인 요청 중입니다."
+            },
+            "</Alert>\n</div>;"
+          ]
+        },
+        "components-alert--project-approval-statuses": {
+          "id": "components-alert--project-approval-statuses",
+          "name": "Project Approval Statuses",
+          "snippet": "const ProjectApprovalStatuses = function Render() {\n  return (\n    <div className=\"flex w-96 flex-col gap-6\">\n      {/* 1. 사용승인 요청 (Info) */}\n      <Alert variant=\"info\" title=\"사용승인 요청\">\n        <p>현재 사용 승인 요청 중입니다.</p>\n      </Alert>\n\n      {/* 2. 사용승인 (Success) */}\n      <Alert\n        variant=\"success\"\n        title={\n          <span>\n            사용승인{' '}\n            <strong className=\"font-mono font-bold\">2026.03.31</strong>\n          </span>\n        }\n      >\n        <p>사용기간 (2026.04.01~2027.03.31)</p>\n      </Alert>\n\n      {/* 3. 사용승인 거절 (Warning + Button 연동) */}\n      <Alert variant=\"warning\" title=\"사용승인 거절\">\n        <p>00000한 이유로 승인이 거절되었습니다.</p>\n        <AlertAction className=\"pl-0\">\n          <Button\n            size=\"lg\"\n            className=\"w-full rounded-md border-alert-warning-btn bg-alert-warning-btn font-semibold text-white hover:border-alert-warning-btn-hover hover:bg-alert-warning-btn-hover active:border-alert-warning-btn-hover active:bg-alert-warning-btn-hover\"\n          >\n            사용 승인 재요청하기\n          </Button>\n        </AlertAction>\n      </Alert>\n\n      {/* 4. 사용불가 (Destructive + Button 연동) */}\n      <Alert variant=\"destructive\" title=\"사용불가\">\n        <p>현재 프로젝트는 사용 승인 후 사용 가능합니다.</p>\n        <AlertAction className=\"pl-0\">\n          <Button\n            size=\"lg\"\n            className=\"w-full rounded-md border-alert-destructive-btn bg-alert-destructive-btn font-semibold text-white hover:border-alert-destructive-btn-hover hover:bg-alert-destructive-btn-hover active:border-alert-destructive-btn-hover active:bg-alert-destructive-btn-hover\"\n          >\n            사용 승인 요청하기\n          </Button>\n        </AlertAction>\n      </Alert>\n    </div>\n  );\n};",
+          "template": [
+            "const ProjectApprovalStatuses = function Render() {\n  return (\n    <div className=\"flex w-96 flex-col gap-6\">\n      {/* 1. 사용승인 요청 (Info) */}\n      <Alert variant=\"info\" title=\"사용승인 요청\">\n        <p>현재 사용 승인 요청 중입니다.</p>\n      </Alert>\n\n      {/* 2. 사용승인 (Success) */}\n      <Alert\n        variant=\"success\"\n        title={\n          <span>\n            사용승인{' '}\n            <strong className=\"font-mono font-bold\">2026.03.31</strong>\n          </span>\n        }\n      >\n        <p>사용기간 (2026.04.01~2027.03.31)</p>\n      </Alert>\n\n      {/* 3. 사용승인 거절 (Warning + Button 연동) */}\n      <Alert variant=\"warning\" title=\"사용승인 거절\">\n        <p>00000한 이유로 승인이 거절되었습니다.</p>\n        <AlertAction className=\"pl-0\">\n          <Button\n            size=\"lg\"\n            className=\"w-full rounded-md border-alert-warning-btn bg-alert-warning-btn font-semibold text-white hover:border-alert-warning-btn-hover hover:bg-alert-warning-btn-hover active:border-alert-warning-btn-hover active:bg-alert-warning-btn-hover\"\n          >\n            사용 승인 재요청하기\n          </Button>\n        </AlertAction>\n      </Alert>\n\n      {/* 4. 사용불가 (Destructive + Button 연동) */}\n      <Alert variant=\"destructive\" title=\"사용불가\">\n        <p>현재 프로젝트는 사용 승인 후 사용 가능합니다.</p>\n        <AlertAction className=\"pl-0\">\n          <Button\n            size=\"lg\"\n            className=\"w-full rounded-md border-alert-destructive-btn bg-alert-destructive-btn font-semibold text-white hover:border-alert-destructive-btn-hover hover:bg-alert-destructive-btn-hover active:border-alert-destructive-btn-hover active:bg-alert-destructive-btn-hover\"\n          >\n            사용 승인 요청하기\n          </Button>\n        </AlertAction>\n      </Alert>\n    </div>\n  );\n};"
+          ]
+        },
+        "components-alert--action-button-states": {
+          "id": "components-alert--action-button-states",
+          "name": "Action Button States",
+          "snippet": "const ActionButtonStates = function Render() {\n  return (\n    <div className=\"flex w-96 flex-col gap-4\">\n      <Alert variant=\"warning\" title=\"재요청 처리 중\">\n        <p>승인 재요청 트랜잭션을 실행하고 있습니다.</p>\n        <AlertAction className=\"pl-0\">\n          <Button\n            size=\"lg\"\n            loading\n            className=\"w-full rounded-md border-alert-warning-btn bg-alert-warning-btn text-white\"\n          >\n            처리 중...\n          </Button>\n        </AlertAction>\n      </Alert>\n\n      <Alert variant=\"destructive\" title=\"승인 불가 계정\">\n        <p>요청 횟수 제한을 초과하여 버튼이 비활성화되었습니다.</p>\n        <AlertAction className=\"pl-0\">\n          <Button\n            size=\"lg\"\n            disabled\n            className=\"w-full rounded-md border-alert-destructive-btn bg-alert-destructive-btn text-white\"\n          >\n            사용 승인 요청 불가\n          </Button>\n        </AlertAction>\n      </Alert>\n    </div>\n  );\n};",
+          "template": [
+            "const ActionButtonStates = function Render() {\n  return (\n    <div className=\"flex w-96 flex-col gap-4\">\n      <Alert variant=\"warning\" title=\"재요청 처리 중\">\n        <p>승인 재요청 트랜잭션을 실행하고 있습니다.</p>\n        <AlertAction className=\"pl-0\">\n          <Button\n            size=\"lg\"\n            loading\n            className=\"w-full rounded-md border-alert-warning-btn bg-alert-warning-btn text-white\"\n          >\n            처리 중...\n          </Button>\n        </AlertAction>\n      </Alert>\n\n      <Alert variant=\"destructive\" title=\"승인 불가 계정\">\n        <p>요청 횟수 제한을 초과하여 버튼이 비활성화되었습니다.</p>\n        <AlertAction className=\"pl-0\">\n          <Button\n            size=\"lg\"\n            disabled\n            className=\"w-full rounded-md border-alert-destructive-btn bg-alert-destructive-btn text-white\"\n          >\n            사용 승인 요청 불가\n          </Button>\n        </AlertAction>\n      </Alert>\n    </div>\n  );\n};"
+          ]
+        },
+        "components-alert--edge-cases-and-custom-icons": {
+          "id": "components-alert--edge-cases-and-custom-icons",
+          "name": "Edge Cases And Custom Icons",
+          "snippet": "const EdgeCasesAndCustomIcons = function Render() {\n  return (\n    <div className=\"flex w-96 flex-col gap-4\">\n      {/* variant, title, children 모두 생략(undefined) */}\n      <Alert />\n\n      {/* null 전달 분기 */}\n      <Alert variant={null} icon={null} title={null}>\n        {null}\n      </Alert>\n\n      {/* false 전달 및 커스텀 아이콘 노드 분기 */}\n      <Alert icon={<span aria-hidden=\"true\">!</span>} title={false}>\n        {false}\n      </Alert>\n\n      {/* 빈 문자열('') title + 본문만 있는 경우 */}\n      <Alert title=\"\">본문 설명만 표시되는 알림입니다.</Alert>\n    </div>\n  );\n};",
+          "template": [
+            "const EdgeCasesAndCustomIcons = function Render() {\n  return (\n    <div className=\"flex w-96 flex-col gap-4\">\n      {/* variant, title, children 모두 생략(undefined) */}\n      <Alert />\n\n      {/* null 전달 분기 */}\n      <Alert variant={null} icon={null} title={null}>\n        {null}\n      </Alert>\n\n      {/* false 전달 및 커스텀 아이콘 노드 분기 */}\n      <Alert icon={<span aria-hidden=\"true\">!</span>} title={false}>\n        {false}\n      </Alert>\n\n      {/* 빈 문자열('') title + 본문만 있는 경우 */}\n      <Alert title=\"\">본문 설명만 표시되는 알림입니다.</Alert>\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

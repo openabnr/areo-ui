@@ -1,0 +1,121 @@
+{
+  "components": {
+    "components-button": {
+      "id": "components-button",
+      "name": "Button",
+      "path": "./src/components/Button.stories.tsx",
+      "import": "import { Button } from '@openabnr/areo-ui';\nimport { PlusIcon, SettingsIcon, Trash2Icon } from 'lucide-react';",
+      "stories": {
+        "components-button--default": {
+          "id": "components-button--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <Button\n    variant=\"primary\"\n    size=\"md\"\n    iconOnly={false}\n    loading={false}\n    fullWidth={false}\n    disabled={false}\n  >\n    Primary 버튼\n  </Button>\n);",
+          "template": [
+            "const Default = () => (\n  <Button",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"primary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"md\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "iconOnly",
+              "text": "\n    iconOnly={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": "\n    loading={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fullWidth",
+              "text": "\n    fullWidth={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "size",
+                "iconOnly",
+                "loading",
+                "fullWidth",
+                "disabled",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Primary 버튼",
+              "space": "\n    "
+            },
+            "\n  </Button>\n);"
+          ]
+        },
+        "components-button--all-variants": {
+          "id": "components-button--all-variants",
+          "name": "All Variants",
+          "snippet": "const AllVariants = () => (\n  <div className=\"flex flex-wrap items-center gap-3\">\n    <Button variant=\"primary\">Primary</Button>\n    <Button variant=\"secondary\">Secondary</Button>\n    <Button variant=\"outline-primary\">Outline Primary</Button>\n    <Button variant=\"outline-secondary\">Outline Secondary</Button>\n    <Button variant=\"destructive\">Destructive</Button>\n    <Button variant=\"outline-destructive\">Outline Destructive</Button>\n    <Button variant=\"ghost\">Ghost</Button>\n  </div>\n);",
+          "template": [
+            "const AllVariants = () => (\n  <div className=\"flex flex-wrap items-center gap-3\">\n    <Button variant=\"primary\">Primary</Button>\n    <Button variant=\"secondary\">Secondary</Button>\n    <Button variant=\"outline-primary\">Outline Primary</Button>\n    <Button variant=\"outline-secondary\">Outline Secondary</Button>\n    <Button variant=\"destructive\">Destructive</Button>\n    <Button variant=\"outline-destructive\">Outline Destructive</Button>\n    <Button variant=\"ghost\">Ghost</Button>\n  </div>\n);"
+          ]
+        },
+        "components-button--sizes": {
+          "id": "components-button--sizes",
+          "name": "Sizes",
+          "snippet": "const Sizes = () => (\n  <div className=\"flex w-64 flex-col gap-3\">\n    <div className=\"flex items-center gap-3\">\n      <Button size=\"sm\">Small (sm)</Button>\n      <Button size=\"md\">Medium (md)</Button>\n      <Button size=\"lg\">Large (lg)</Button>\n    </div>\n    <Button fullWidth>Full Width 버튼</Button>\n  </div>\n);",
+          "template": [
+            "const Sizes = () => (\n  <div className=\"flex w-64 flex-col gap-3\">\n    <div className=\"flex items-center gap-3\">\n      <Button size=\"sm\">Small (sm)</Button>\n      <Button size=\"md\">Medium (md)</Button>\n      <Button size=\"lg\">Large (lg)</Button>\n    </div>\n    <Button fullWidth>Full Width 버튼</Button>\n  </div>\n);"
+          ]
+        },
+        "components-button--with-icon": {
+          "id": "components-button--with-icon",
+          "name": "With Icon",
+          "snippet": "const WithIcon = () => (\n  <div className=\"flex items-center gap-3\">\n    <Button variant=\"primary\">\n      <PlusIcon className=\"mr-1.5 h-3.5 w-3.5\" />\n      항목 추가\n    </Button>\n    <Button variant=\"outline-secondary\">\n      <SettingsIcon className=\"mr-1.5 h-3.5 w-3.5\" />\n      설정\n    </Button>\n    <Button variant=\"destructive\">\n      <Trash2Icon className=\"mr-1.5 h-3.5 w-3.5\" />\n      삭제\n    </Button>\n  </div>\n);",
+          "template": [
+            "const WithIcon = () => (\n  <div className=\"flex items-center gap-3\">\n    <Button variant=\"primary\">\n      <PlusIcon className=\"mr-1.5 h-3.5 w-3.5\" />\n      항목 추가\n    </Button>\n    <Button variant=\"outline-secondary\">\n      <SettingsIcon className=\"mr-1.5 h-3.5 w-3.5\" />\n      설정\n    </Button>\n    <Button variant=\"destructive\">\n      <Trash2Icon className=\"mr-1.5 h-3.5 w-3.5\" />\n      삭제\n    </Button>\n  </div>\n);"
+          ]
+        },
+        "components-button--icon-only": {
+          "id": "components-button--icon-only",
+          "name": "Icon Only",
+          "snippet": "const IconOnly = () => (\n  <div className=\"flex items-center gap-3\">\n    <Button variant=\"primary\" size=\"sm\" iconOnly title=\"추가\">\n      <PlusIcon className=\"h-3.5 w-3.5\" />\n    </Button>\n    <Button\n      variant=\"outline-secondary\"\n      size=\"md\"\n      iconOnly\n      aria-label=\"설정 열기\"\n    >\n      <SettingsIcon className=\"h-4 w-4\" />\n    </Button>\n    <Button variant=\"destructive\" size=\"lg\" iconOnly title=\"삭제\">\n      <Trash2Icon className=\"h-4.5 w-4.5\" />\n    </Button>\n    <Button variant=\"ghost\" size=\"md\" iconOnly loading title=\"로딩 중\">\n      <SettingsIcon className=\"h-4 w-4\" />\n    </Button>\n  </div>\n);",
+          "template": [
+            "const IconOnly = () => (\n  <div className=\"flex items-center gap-3\">\n    <Button variant=\"primary\" size=\"sm\" iconOnly title=\"추가\">\n      <PlusIcon className=\"h-3.5 w-3.5\" />\n    </Button>\n    <Button\n      variant=\"outline-secondary\"\n      size=\"md\"\n      iconOnly\n      aria-label=\"설정 열기\"\n    >\n      <SettingsIcon className=\"h-4 w-4\" />\n    </Button>\n    <Button variant=\"destructive\" size=\"lg\" iconOnly title=\"삭제\">\n      <Trash2Icon className=\"h-4.5 w-4.5\" />\n    </Button>\n    <Button variant=\"ghost\" size=\"md\" iconOnly loading title=\"로딩 중\">\n      <SettingsIcon className=\"h-4 w-4\" />\n    </Button>\n  </div>\n);"
+          ]
+        },
+        "components-button--states": {
+          "id": "components-button--states",
+          "name": "States",
+          "snippet": "const States = () => (\n  <div className=\"flex flex-col gap-3\">\n    <div className=\"flex items-center gap-3\">\n      <Button variant=\"primary\">기본 상태</Button>\n      <Button variant=\"primary\" size=\"sm\" loading>\n        작은 로딩\n      </Button>\n      <Button variant=\"primary\" loading>\n        로딩 중\n      </Button>\n      <Button variant=\"primary\" disabled>\n        비활성화\n      </Button>\n    </div>\n    <div className=\"flex items-center gap-3\">\n      <Button variant=\"outline-secondary\">기본 상태</Button>\n      <Button variant=\"outline-secondary\" loading>\n        로딩 중\n      </Button>\n      <Button variant=\"outline-secondary\" disabled>\n        비활성화\n      </Button>\n    </div>\n  </div>\n);",
+          "template": [
+            "const States = () => (\n  <div className=\"flex flex-col gap-3\">\n    <div className=\"flex items-center gap-3\">\n      <Button variant=\"primary\">기본 상태</Button>\n      <Button variant=\"primary\" size=\"sm\" loading>\n        작은 로딩\n      </Button>\n      <Button variant=\"primary\" loading>\n        로딩 중\n      </Button>\n      <Button variant=\"primary\" disabled>\n        비활성화\n      </Button>\n    </div>\n    <div className=\"flex items-center gap-3\">\n      <Button variant=\"outline-secondary\">기본 상태</Button>\n      <Button variant=\"outline-secondary\" loading>\n        로딩 중\n      </Button>\n      <Button variant=\"outline-secondary\" disabled>\n        비활성화\n      </Button>\n    </div>\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

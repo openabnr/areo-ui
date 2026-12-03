@@ -1,0 +1,140 @@
+{
+  "components": {
+    "components-textarea": {
+      "id": "components-textarea",
+      "path": "./src/components/TextArea.stories.tsx",
+      "name": "TextArea",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "TextArea",
+        "exportName": "TextArea",
+        "filePath": "src/components/TextArea.tsx",
+        "props": {
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "string | number | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextAreaProps",
+              "fileName": "src/components/TextArea.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TextAreaProps",
+                "fileName": "src/components/TextArea.tsx"
+              }
+            ]
+          },
+          "length": {
+            "name": "length",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "최대 입력 가능 글자 수",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextAreaProps",
+              "fileName": "src/components/TextArea.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TextAreaProps",
+                "fileName": "src/components/TextArea.tsx"
+              }
+            ]
+          },
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "\"default\" | \"ghost\" | null | undefined"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'default'"
+            }
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "\"lg\" | \"md\" | \"sm\" | null | undefined"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'md'"
+            }
+          }
+        }
+      },
+      "argTypes": {
+        "value": {
+          "name": "value",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | number | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | number | undefined"
+            }
+          }
+        },
+        "length": {
+          "name": "length",
+          "description": "최대 입력 가능 글자 수",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "\"default\" | \"ghost\" | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "\"default\" | \"ghost\" | null | undefined"
+            },
+            "defaultValue": {
+              "summary": "'default'"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "\"lg\" | \"md\" | \"sm\" | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "\"lg\" | \"md\" | \"sm\" | null | undefined"
+            },
+            "defaultValue": {
+              "summary": "'md'"
+            }
+          }
+        }
+      }
+    }
+  }
+}

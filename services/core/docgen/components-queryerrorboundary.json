@@ -1,0 +1,151 @@
+{
+  "components": {
+    "components-queryerrorboundary": {
+      "id": "components-queryerrorboundary",
+      "path": "./src/components/QueryErrorBoundary.stories.tsx",
+      "name": "QueryErrorBoundary",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "QueryErrorBoundary",
+        "exportName": "QueryErrorBoundary",
+        "filePath": "src/components/QueryErrorBoundary.tsx",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "QueryErrorBoundaryProps",
+              "fileName": "src/components/QueryErrorBoundary.tsx"
+            },
+            "declarations": [
+              {
+                "name": "QueryErrorBoundaryProps",
+                "fileName": "src/components/QueryErrorBoundary.tsx"
+              }
+            ]
+          },
+          "fallback": {
+            "name": "fallback",
+            "required": true,
+            "type": {
+              "name": "(retry: () => void, error: unknown) => ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "QueryErrorBoundaryProps",
+              "fileName": "src/components/QueryErrorBoundary.tsx"
+            },
+            "declarations": [
+              {
+                "name": "QueryErrorBoundaryProps",
+                "fileName": "src/components/QueryErrorBoundary.tsx"
+              }
+            ]
+          },
+          "onReset": {
+            "name": "onReset",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "QueryErrorBoundaryProps",
+              "fileName": "src/components/QueryErrorBoundary.tsx"
+            },
+            "declarations": [
+              {
+                "name": "QueryErrorBoundaryProps",
+                "fileName": "src/components/QueryErrorBoundary.tsx"
+              }
+            ]
+          },
+          "onError": {
+            "name": "onError",
+            "required": false,
+            "type": {
+              "name": "(error: unknown, errorInfo: ErrorInfo) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "QueryErrorBoundaryProps",
+              "fileName": "src/components/QueryErrorBoundary.tsx"
+            },
+            "declarations": [
+              {
+                "name": "QueryErrorBoundaryProps",
+                "fileName": "src/components/QueryErrorBoundary.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "fallback": {
+          "name": "fallback",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(retry: () => void, error: unknown) => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "(retry: () => void, error: unknown) => ReactNode"
+            }
+          }
+        },
+        "onReset": {
+          "name": "onReset",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onError": {
+          "name": "onError",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(error: unknown, errorInfo: ErrorInfo) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(error: unknown, errorInfo: ErrorInfo) => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

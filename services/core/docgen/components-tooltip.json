@@ -1,0 +1,385 @@
+{
+  "components": {
+    "components-tooltip": {
+      "id": "components-tooltip",
+      "path": "./src/components/Tooltip.stories.tsx",
+      "name": "TooltipContent",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "TooltipContent",
+        "exportName": "TooltipContent",
+        "filePath": "src/components/Tooltip.tsx",
+        "props": {
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TooltipContentProps",
+              "fileName": "src/components/Tooltip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TooltipContentProps",
+                "fileName": "src/components/Tooltip.tsx"
+              }
+            ]
+          },
+          "showArrow": {
+            "name": "showArrow",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "앵커 요소를 가리키는 화살표(Arrow) 꼬리 표시 여부",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "TooltipContentProps",
+              "fileName": "src/components/Tooltip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TooltipContentProps",
+                "fileName": "src/components/Tooltip.tsx"
+              }
+            ]
+          },
+          "render": {
+            "name": "render",
+            "required": false,
+            "type": {
+              "name": "ReactElement<unknown, string | JSXElementConstructor<any>> | ComponentRenderFn<HTMLProps, TooltipPopupState> | undefined"
+            },
+            "description": "Allows you to replace the component's HTML element\nwith a different tag, or compose it with another component.\n\nAccepts a `ReactElement` or a function that returns the element to render.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseUIComponentProps",
+              "fileName": "node_modules/@base-ui/react/internals/types.d.mts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/@base-ui/react/internals/types.d.mts"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties | ((state: TooltipPopupState) => CSSProperties | undefined) | undefined"
+            },
+            "description": "Style applied to the element, or a function that\nreturns a style object based on the component's state.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseUIComponentProps",
+              "fileName": "node_modules/@base-ui/react/internals/types.d.mts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/@base-ui/react/internals/types.d.mts"
+              }
+            ]
+          },
+          "container": {
+            "name": "container",
+            "required": false,
+            "type": {
+              "name": "HTMLElement | ShadowRoot | RefObject<HTMLElement | ShadowRoot | null> | null | undefined"
+            },
+            "description": "A parent element to render the portal element into.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TooltipPortalProps",
+              "fileName": "node_modules/@base-ui/react/tooltip/portal/TooltipPortal.d.mts"
+            },
+            "declarations": [
+              {
+                "name": "TooltipPortalProps",
+                "fileName": "node_modules/@base-ui/react/tooltip/portal/TooltipPortal.d.mts"
+              }
+            ]
+          },
+          "side": {
+            "name": "side",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"top\" | \"bottom\" | \"left\" | \"right\" | \"inline-end\" | \"inline-start\"",
+              "value": [
+                {
+                  "value": "\"top\""
+                },
+                {
+                  "value": "\"bottom\""
+                },
+                {
+                  "value": "\"left\""
+                },
+                {
+                  "value": "\"right\""
+                },
+                {
+                  "value": "\"inline-end\""
+                },
+                {
+                  "value": "\"inline-start\""
+                }
+              ]
+            },
+            "description": "Which side of the anchor element to align the popup against.\nMay automatically change to avoid collisions.",
+            "defaultValue": {
+              "value": "'top'"
+            },
+            "parent": {
+              "name": "TooltipPositionerProps",
+              "fileName": "node_modules/@base-ui/react/tooltip/positioner/TooltipPositioner.d.mts"
+            },
+            "declarations": [
+              {
+                "name": "TooltipPositionerProps",
+                "fileName": "node_modules/@base-ui/react/tooltip/positioner/TooltipPositioner.d.mts"
+              }
+            ]
+          },
+          "sideOffset": {
+            "name": "sideOffset",
+            "required": false,
+            "type": {
+              "name": "number | OffsetFunction | undefined"
+            },
+            "description": "Distance between the anchor and the popup in pixels.\nAlso accepts a function that returns the distance to read the dimensions of the anchor\nand positioner elements, along with its side and alignment.\n\nThe function takes a `data` object parameter with the following properties:\n- `data.anchor`: the dimensions of the anchor element with properties `width` and `height`.\n- `data.positioner`: the dimensions of the positioner element with properties `width` and `height`.\n- `data.side`: which side of the anchor element the positioner is aligned against.\n- `data.align`: how the positioner is aligned relative to the specified side.",
+            "defaultValue": {
+              "value": "6"
+            },
+            "parent": {
+              "name": "UseAnchorPositioningSharedParameters",
+              "fileName": "node_modules/@base-ui/react/internals/useAnchorPositioning.d.mts"
+            },
+            "declarations": [
+              {
+                "name": "UseAnchorPositioningSharedParameters",
+                "fileName": "node_modules/@base-ui/react/internals/useAnchorPositioning.d.mts"
+              }
+            ]
+          },
+          "align": {
+            "name": "align",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"start\" | \"center\" | \"end\"",
+              "value": [
+                {
+                  "value": "\"start\""
+                },
+                {
+                  "value": "\"center\""
+                },
+                {
+                  "value": "\"end\""
+                }
+              ]
+            },
+            "description": "How to align the popup relative to the specified side.",
+            "defaultValue": {
+              "value": "'center'"
+            },
+            "parent": {
+              "name": "UseAnchorPositioningSharedParameters",
+              "fileName": "node_modules/@base-ui/react/internals/useAnchorPositioning.d.mts"
+            },
+            "declarations": [
+              {
+                "name": "UseAnchorPositioningSharedParameters",
+                "fileName": "node_modules/@base-ui/react/internals/useAnchorPositioning.d.mts"
+              }
+            ]
+          },
+          "alignOffset": {
+            "name": "alignOffset",
+            "required": false,
+            "type": {
+              "name": "number | OffsetFunction | undefined"
+            },
+            "description": "Additional offset along the alignment axis in pixels.\nAlso accepts a function that returns the offset to read the dimensions of the anchor\nand positioner elements, along with its side and alignment.\n\nThe function takes a `data` object parameter with the following properties:\n- `data.anchor`: the dimensions of the anchor element with properties `width` and `height`.\n- `data.positioner`: the dimensions of the positioner element with properties `width` and `height`.\n- `data.side`: which side of the anchor element the positioner is aligned against.\n- `data.align`: how the positioner is aligned relative to the specified side.",
+            "defaultValue": {
+              "value": "0"
+            },
+            "parent": {
+              "name": "UseAnchorPositioningSharedParameters",
+              "fileName": "node_modules/@base-ui/react/internals/useAnchorPositioning.d.mts"
+            },
+            "declarations": [
+              {
+                "name": "UseAnchorPositioningSharedParameters",
+                "fileName": "node_modules/@base-ui/react/internals/useAnchorPositioning.d.mts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "showArrow": {
+          "name": "showArrow",
+          "description": "앵커 요소를 가리키는 화살표(Arrow) 꼬리 표시 여부",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "render": {
+          "name": "render",
+          "description": "Allows you to replace the component's HTML element\nwith a different tag, or compose it with another component.\n\nAccepts a `ReactElement` or a function that returns the element to render.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactElement<unknown, string | JSXElementConstructor<any>> | ComponentRenderFn<HTMLProps, TooltipPopupState> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactElement<unknown, string | JSXElementConstructor<any>> | ComponentRenderFn<HTMLProps, TooltipPopupState> | undefined"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Style applied to the element, or a function that\nreturns a style object based on the component's state.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties | ((state: TooltipPopupState) => CSSProperties | undefined) | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties | ((state: TooltipPopupState) => CSSProperties | undefined) | undefined"
+            }
+          }
+        },
+        "container": {
+          "name": "container",
+          "description": "A parent element to render the portal element into.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "HTMLElement | ShadowRoot | RefObject<HTMLElement | ShadowRoot | null> | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "HTMLElement | ShadowRoot | RefObject<HTMLElement | ShadowRoot | null> | null | undefined"
+            }
+          }
+        },
+        "side": {
+          "name": "side",
+          "description": "Which side of the anchor element to align the popup against.\nMay automatically change to avoid collisions.",
+          "type": {
+            "required": false,
+            "raw": "\"top\" | \"bottom\" | \"left\" | \"right\" | \"inline-end\" | \"inline-start\"",
+            "name": "enum",
+            "value": [
+              "top",
+              "bottom",
+              "left",
+              "right",
+              "inline-end",
+              "inline-start"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"top\" | \"bottom\" | \"left\" | \"right\" | \"inline-end\" | \"inline-start\""
+            },
+            "defaultValue": {
+              "summary": "'top'"
+            }
+          }
+        },
+        "sideOffset": {
+          "name": "sideOffset",
+          "description": "Distance between the anchor and the popup in pixels.\nAlso accepts a function that returns the distance to read the dimensions of the anchor\nand positioner elements, along with its side and alignment.\n\nThe function takes a `data` object parameter with the following properties:\n- `data.anchor`: the dimensions of the anchor element with properties `width` and `height`.\n- `data.positioner`: the dimensions of the positioner element with properties `width` and `height`.\n- `data.side`: which side of the anchor element the positioner is aligned against.\n- `data.align`: how the positioner is aligned relative to the specified side.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "number | OffsetFunction | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "number | OffsetFunction | undefined"
+            },
+            "defaultValue": {
+              "summary": "6"
+            }
+          }
+        },
+        "align": {
+          "name": "align",
+          "description": "How to align the popup relative to the specified side.",
+          "type": {
+            "required": false,
+            "raw": "\"start\" | \"center\" | \"end\"",
+            "name": "enum",
+            "value": [
+              "start",
+              "center",
+              "end"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"start\" | \"center\" | \"end\""
+            },
+            "defaultValue": {
+              "summary": "'center'"
+            }
+          }
+        },
+        "alignOffset": {
+          "name": "alignOffset",
+          "description": "Additional offset along the alignment axis in pixels.\nAlso accepts a function that returns the offset to read the dimensions of the anchor\nand positioner elements, along with its side and alignment.\n\nThe function takes a `data` object parameter with the following properties:\n- `data.anchor`: the dimensions of the anchor element with properties `width` and `height`.\n- `data.positioner`: the dimensions of the positioner element with properties `width` and `height`.\n- `data.side`: which side of the anchor element the positioner is aligned against.\n- `data.align`: how the positioner is aligned relative to the specified side.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "number | OffsetFunction | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "number | OffsetFunction | undefined"
+            },
+            "defaultValue": {
+              "summary": "0"
+            }
+          }
+        }
+      }
+    }
+  }
+}

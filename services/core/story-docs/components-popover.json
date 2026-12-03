@@ -1,0 +1,86 @@
+{
+  "components": {
+    "components-popover": {
+      "id": "components-popover",
+      "name": "Popover",
+      "path": "./src/components/Popover.stories.tsx",
+      "import": "import { Popover as BasePopover } from '@base-ui/react/popover';\nimport {\n  Button,\n  Popover,\n  PopoverContent,\n  PopoverDescription,\n  PopoverTitle,\n  PopoverTrigger,\n  TextField,\n} from '@openabnr/areo-ui';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "components-popover--default": {
+          "id": "components-popover--default",
+          "name": "Default",
+          "snippet": "const Default = () => <Popover onOpenChange={fn()} defaultOpen={false}>\n  <PopoverTrigger\n    render={<Button variant=\"outline-secondary\">팝오버 열기</Button>}\n  />\n  <PopoverContent showArrow side=\"bottom\" align=\"center\">\n    <PopoverTitle>알림 설정</PopoverTitle>\n    <PopoverDescription>\n      프로젝트 관련 알림을 이메일로 수신할지 설정합니다.\n    </PopoverDescription>\n  </PopoverContent>\n</Popover>;",
+          "template": [
+            "const Default = () => <Popover",
+            {
+              "kind": "attr",
+              "arg": "onOpenChange",
+              "text": " onOpenChange={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultOpen",
+              "text": " defaultOpen={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onOpenChange",
+                "defaultOpen",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n  <PopoverTrigger\n    render={<Button variant=\"outline-secondary\">팝오버 열기</Button>}\n  />\n  <PopoverContent showArrow side=\"bottom\" align=\"center\">\n    <PopoverTitle>알림 설정</PopoverTitle>\n    <PopoverDescription>\n      프로젝트 관련 알림을 이메일로 수신할지 설정합니다.\n    </PopoverDescription>\n  </PopoverContent>\n</Popover>;"
+          ]
+        },
+        "components-popover--with-trigger-ref": {
+          "id": "components-popover--with-trigger-ref",
+          "name": "With Trigger Ref",
+          "snippet": "const WithTriggerRef = () => <TriggerRefDemo />;",
+          "template": [
+            "const WithTriggerRef = () => <TriggerRefDemo />;"
+          ]
+        },
+        "components-popover--hover": {
+          "id": "components-popover--hover",
+          "name": "Hover",
+          "snippet": "const Hover = () => <HoverPopoverDemo />;",
+          "template": [
+            "const Hover = () => <HoverPopoverDemo />;"
+          ]
+        },
+        "components-popover--sides": {
+          "id": "components-popover--sides",
+          "name": "Sides",
+          "snippet": "const Sides = () => (\n  <div className=\"flex min-h-115 min-w-180 items-center justify-center p-8\">\n    <div className=\"grid grid-cols-3 grid-rows-3 items-center justify-items-center gap-8\">\n      <div className=\"col-start-2 row-start-1\">\n        <Popover>\n          <PopoverTrigger\n            render={<Button variant=\"outline-secondary\">위쪽 (Top)</Button>}\n          />\n          <PopoverContent side=\"top\" showArrow>\n            <PopoverTitle>Top 팝오버</PopoverTitle>\n            <PopoverDescription>위쪽 방향에 표시됩니다.</PopoverDescription>\n          </PopoverContent>\n        </Popover>\n      </div>\n\n      <div className=\"col-start-1 row-start-2\">\n        <Popover>\n          <PopoverTrigger\n            render={<Button variant=\"outline-secondary\">왼쪽 (Left)</Button>}\n          />\n          <PopoverContent side=\"left\" showArrow>\n            <PopoverTitle>Left 팝오버</PopoverTitle>\n            <PopoverDescription>왼쪽 방향에 표시됩니다.</PopoverDescription>\n          </PopoverContent>\n        </Popover>\n      </div>\n\n      <div className=\"col-start-3 row-start-2\">\n        <Popover>\n          <PopoverTrigger\n            render={\n              <Button variant=\"outline-secondary\">오른쪽 (Right)</Button>\n            }\n          />\n          <PopoverContent side=\"right\" showArrow>\n            <PopoverTitle>Right 팝오버</PopoverTitle>\n            <PopoverDescription>오른쪽 방향에 표시됩니다.</PopoverDescription>\n          </PopoverContent>\n        </Popover>\n      </div>\n\n      <div className=\"col-start-2 row-start-3\">\n        <Popover>\n          <PopoverTrigger\n            render={\n              <Button variant=\"outline-secondary\">아래쪽 (Bottom)</Button>\n            }\n          />\n          <PopoverContent side=\"bottom\" showArrow>\n            <PopoverTitle>Bottom 팝오버</PopoverTitle>\n            <PopoverDescription>아래쪽 방향에 표시됩니다.</PopoverDescription>\n          </PopoverContent>\n        </Popover>\n      </div>\n    </div>\n  </div>\n);",
+          "template": [
+            "const Sides = () => (\n  <div className=\"flex min-h-115 min-w-180 items-center justify-center p-8\">\n    <div className=\"grid grid-cols-3 grid-rows-3 items-center justify-items-center gap-8\">\n      <div className=\"col-start-2 row-start-1\">\n        <Popover>\n          <PopoverTrigger\n            render={<Button variant=\"outline-secondary\">위쪽 (Top)</Button>}\n          />\n          <PopoverContent side=\"top\" showArrow>\n            <PopoverTitle>Top 팝오버</PopoverTitle>\n            <PopoverDescription>위쪽 방향에 표시됩니다.</PopoverDescription>\n          </PopoverContent>\n        </Popover>\n      </div>\n\n      <div className=\"col-start-1 row-start-2\">\n        <Popover>\n          <PopoverTrigger\n            render={<Button variant=\"outline-secondary\">왼쪽 (Left)</Button>}\n          />\n          <PopoverContent side=\"left\" showArrow>\n            <PopoverTitle>Left 팝오버</PopoverTitle>\n            <PopoverDescription>왼쪽 방향에 표시됩니다.</PopoverDescription>\n          </PopoverContent>\n        </Popover>\n      </div>\n\n      <div className=\"col-start-3 row-start-2\">\n        <Popover>\n          <PopoverTrigger\n            render={\n              <Button variant=\"outline-secondary\">오른쪽 (Right)</Button>\n            }\n          />\n          <PopoverContent side=\"right\" showArrow>\n            <PopoverTitle>Right 팝오버</PopoverTitle>\n            <PopoverDescription>오른쪽 방향에 표시됩니다.</PopoverDescription>\n          </PopoverContent>\n        </Popover>\n      </div>\n\n      <div className=\"col-start-2 row-start-3\">\n        <Popover>\n          <PopoverTrigger\n            render={\n              <Button variant=\"outline-secondary\">아래쪽 (Bottom)</Button>\n            }\n          />\n          <PopoverContent side=\"bottom\" showArrow>\n            <PopoverTitle>Bottom 팝오버</PopoverTitle>\n            <PopoverDescription>아래쪽 방향에 표시됩니다.</PopoverDescription>\n          </PopoverContent>\n        </Popover>\n      </div>\n    </div>\n  </div>\n);"
+          ]
+        },
+        "components-popover--alignments": {
+          "id": "components-popover--alignments",
+          "name": "Alignments",
+          "snippet": "const Alignments = () => (\n  <div className=\"flex items-center gap-4 p-8\">\n    <Popover>\n      <PopoverTrigger\n        render={<Button variant=\"outline-secondary\">Start 정렬</Button>}\n      />\n      <PopoverContent side=\"bottom\" align=\"start\">\n        <PopoverTitle>Start 정렬</PopoverTitle>\n        <PopoverDescription>\n          트리거의 시작 모서리에 맞춥니다.\n        </PopoverDescription>\n      </PopoverContent>\n    </Popover>\n\n    <Popover>\n      <PopoverTrigger\n        render={<Button variant=\"outline-secondary\">Center 정렬</Button>}\n      />\n      <PopoverContent side=\"bottom\" align=\"center\">\n        <PopoverTitle>Center 정렬</PopoverTitle>\n        <PopoverDescription>트리거의 중앙에 맞춥니다.</PopoverDescription>\n      </PopoverContent>\n    </Popover>\n\n    <Popover>\n      <PopoverTrigger\n        render={<Button variant=\"outline-secondary\">End 정렬</Button>}\n      />\n      <PopoverContent side=\"bottom\" align=\"end\">\n        <PopoverTitle>End 정렬</PopoverTitle>\n        <PopoverDescription>\n          트리거의 끝 모서리에 맞춥니다.\n        </PopoverDescription>\n      </PopoverContent>\n    </Popover>\n  </div>\n);",
+          "template": [
+            "const Alignments = () => (\n  <div className=\"flex items-center gap-4 p-8\">\n    <Popover>\n      <PopoverTrigger\n        render={<Button variant=\"outline-secondary\">Start 정렬</Button>}\n      />\n      <PopoverContent side=\"bottom\" align=\"start\">\n        <PopoverTitle>Start 정렬</PopoverTitle>\n        <PopoverDescription>\n          트리거의 시작 모서리에 맞춥니다.\n        </PopoverDescription>\n      </PopoverContent>\n    </Popover>\n\n    <Popover>\n      <PopoverTrigger\n        render={<Button variant=\"outline-secondary\">Center 정렬</Button>}\n      />\n      <PopoverContent side=\"bottom\" align=\"center\">\n        <PopoverTitle>Center 정렬</PopoverTitle>\n        <PopoverDescription>트리거의 중앙에 맞춥니다.</PopoverDescription>\n      </PopoverContent>\n    </Popover>\n\n    <Popover>\n      <PopoverTrigger\n        render={<Button variant=\"outline-secondary\">End 정렬</Button>}\n      />\n      <PopoverContent side=\"bottom\" align=\"end\">\n        <PopoverTitle>End 정렬</PopoverTitle>\n        <PopoverDescription>\n          트리거의 끝 모서리에 맞춥니다.\n        </PopoverDescription>\n      </PopoverContent>\n    </Popover>\n  </div>\n);"
+          ]
+        },
+        "components-popover--with-form-content": {
+          "id": "components-popover--with-form-content",
+          "name": "With Form Content",
+          "snippet": "const WithFormContent = () => (\n  <Popover>\n    <PopoverTrigger render={<Button variant=\"primary\">도면 설정</Button>} />\n    <PopoverContent side=\"bottom\" align=\"start\" className=\"w-80 gap-3\">\n      <div>\n        <PopoverTitle>도면 규격</PopoverTitle>\n        <PopoverDescription>\n          레이어 뷰포트 너비와 높이를 조정합니다.\n        </PopoverDescription>\n      </div>\n\n      <div className=\"flex flex-col gap-2\">\n        <div className=\"flex items-center justify-between gap-2\">\n          <span className=\"w-14 text-2xs text-neutral-600\">너비</span>\n          <TextField defaultValue=\"100%\" size=\"sm\" className=\"grow\" />\n        </div>\n        <div className=\"flex items-center justify-between gap-2\">\n          <span className=\"w-14 text-2xs text-neutral-600\">최대 높이</span>\n          <TextField defaultValue=\"300px\" size=\"sm\" className=\"grow\" />\n        </div>\n      </div>\n\n      <div className=\"flex justify-end gap-1.5 pt-1\">\n        <Button size=\"sm\" variant=\"outline-secondary\">\n          취소\n        </Button>\n        <Button size=\"sm\" variant=\"primary\">\n          저장\n        </Button>\n      </div>\n    </PopoverContent>\n  </Popover>\n);",
+          "template": [
+            "const WithFormContent = () => (\n  <Popover>\n    <PopoverTrigger render={<Button variant=\"primary\">도면 설정</Button>} />\n    <PopoverContent side=\"bottom\" align=\"start\" className=\"w-80 gap-3\">\n      <div>\n        <PopoverTitle>도면 규격</PopoverTitle>\n        <PopoverDescription>\n          레이어 뷰포트 너비와 높이를 조정합니다.\n        </PopoverDescription>\n      </div>\n\n      <div className=\"flex flex-col gap-2\">\n        <div className=\"flex items-center justify-between gap-2\">\n          <span className=\"w-14 text-2xs text-neutral-600\">너비</span>\n          <TextField defaultValue=\"100%\" size=\"sm\" className=\"grow\" />\n        </div>\n        <div className=\"flex items-center justify-between gap-2\">\n          <span className=\"w-14 text-2xs text-neutral-600\">최대 높이</span>\n          <TextField defaultValue=\"300px\" size=\"sm\" className=\"grow\" />\n        </div>\n      </div>\n\n      <div className=\"flex justify-end gap-1.5 pt-1\">\n        <Button size=\"sm\" variant=\"outline-secondary\">\n          취소\n        </Button>\n        <Button size=\"sm\" variant=\"primary\">\n          저장\n        </Button>\n      </div>\n    </PopoverContent>\n  </Popover>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

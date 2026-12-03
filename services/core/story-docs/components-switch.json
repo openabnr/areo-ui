@@ -1,0 +1,274 @@
+{
+  "components": {
+    "components-switch": {
+      "id": "components-switch",
+      "name": "Switch",
+      "path": "./src/components/Switch.stories.tsx",
+      "import": "import { Switch } from '@openabnr/areo-ui';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "components-switch--default": {
+          "id": "components-switch--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <Switch\n    size=\"md\"\n    align=\"left\"\n    disabled={false}\n    onCheckedChange={fn()}\n    defaultChecked={false}\n  >\n    알림 수신\n  </Switch>\n);",
+          "template": [
+            "const Default = () => (\n  <Switch",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"md\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "align",
+              "text": "\n    align=\"left\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onCheckedChange",
+              "text": "\n    onCheckedChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultChecked",
+              "text": "\n    defaultChecked={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "align",
+                "disabled",
+                "onCheckedChange",
+                "defaultChecked",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    알림 수신",
+              "space": "\n    "
+            },
+            "\n  </Switch>\n);"
+          ]
+        },
+        "components-switch--without-label": {
+          "id": "components-switch--without-label",
+          "name": "Without Label",
+          "snippet": "const WithoutLabel = () => (\n  <Switch\n    size=\"md\"\n    align=\"left\"\n    disabled={false}\n    onCheckedChange={fn()}\n    aria-label=\"단독 스위치\"\n  >\n    {undefined}\n  </Switch>\n);",
+          "template": [
+            "const WithoutLabel = () => (\n  <Switch",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"md\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "align",
+              "text": "\n    align=\"left\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onCheckedChange",
+              "text": "\n    onCheckedChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"단독 스위치\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "align",
+                "disabled",
+                "onCheckedChange",
+                "aria-label",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    {undefined}",
+              "space": "\n    "
+            },
+            "\n  </Switch>\n);"
+          ]
+        },
+        "components-switch--checked": {
+          "id": "components-switch--checked",
+          "name": "Checked",
+          "snippet": "const Checked = () => (\n  <Switch\n    size=\"md\"\n    align=\"left\"\n    disabled={false}\n    onCheckedChange={fn()}\n    defaultChecked\n  >\n    활성화된 스위치\n  </Switch>\n);",
+          "template": [
+            "const Checked = () => (\n  <Switch",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"md\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "align",
+              "text": "\n    align=\"left\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onCheckedChange",
+              "text": "\n    onCheckedChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultChecked",
+              "text": "\n    defaultChecked",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "align",
+                "disabled",
+                "onCheckedChange",
+                "defaultChecked",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    활성화된 스위치",
+              "space": "\n    "
+            },
+            "\n  </Switch>\n);"
+          ]
+        },
+        "components-switch--sizes": {
+          "id": "components-switch--sizes",
+          "name": "Sizes",
+          "snippet": "const Sizes = () => (\n  <div className=\"flex flex-col gap-3\">\n    <Switch size=\"sm\" defaultChecked>\n      Small 크기 (sm - 24x14px)\n    </Switch>\n    <Switch size=\"md\" defaultChecked>\n      Medium 크기 (md - 28x16px)\n    </Switch>\n    <Switch size=\"lg\" defaultChecked>\n      Large 크기 (lg - 36x20px)\n    </Switch>\n  </div>\n);",
+          "template": [
+            "const Sizes = () => (\n  <div className=\"flex flex-col gap-3\">\n    <Switch size=\"sm\" defaultChecked>\n      Small 크기 (sm - 24x14px)\n    </Switch>\n    <Switch size=\"md\" defaultChecked>\n      Medium 크기 (md - 28x16px)\n    </Switch>\n    <Switch size=\"lg\" defaultChecked>\n      Large 크기 (lg - 36x20px)\n    </Switch>\n  </div>\n);"
+          ]
+        },
+        "components-switch--alignments": {
+          "id": "components-switch--alignments",
+          "name": "Alignments",
+          "snippet": "const Alignments = () => (\n  <div className=\"flex w-60 flex-col gap-4 rounded-sm border border-secondary-border p-3\">\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Left 정렬 (스위치 + 라벨)\n      </span>\n      <Switch align=\"left\" defaultChecked>\n        자동 저장\n      </Switch>\n    </div>\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Right 정렬 (라벨 + 스위치)\n      </span>\n      <Switch align=\"right\" defaultChecked>\n        다크 모드\n      </Switch>\n    </div>\n  </div>\n);",
+          "template": [
+            "const Alignments = () => (\n  <div className=\"flex w-60 flex-col gap-4 rounded-sm border border-secondary-border p-3\">\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Left 정렬 (스위치 + 라벨)\n      </span>\n      <Switch align=\"left\" defaultChecked>\n        자동 저장\n      </Switch>\n    </div>\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Right 정렬 (라벨 + 스위치)\n      </span>\n      <Switch align=\"right\" defaultChecked>\n        다크 모드\n      </Switch>\n    </div>\n  </div>\n);"
+          ]
+        },
+        "components-switch--disabled-states": {
+          "id": "components-switch--disabled-states",
+          "name": "Disabled States",
+          "snippet": "const DisabledStates = () => (\n  <div className=\"flex flex-col gap-3\">\n    <Switch disabled>비활성화 (Unchecked)</Switch>\n    <Switch disabled defaultChecked>\n      비활성화 (Checked)\n    </Switch>\n  </div>\n);",
+          "template": [
+            "const DisabledStates = () => (\n  <div className=\"flex flex-col gap-3\">\n    <Switch disabled>비활성화 (Unchecked)</Switch>\n    <Switch disabled defaultChecked>\n      비활성화 (Checked)\n    </Switch>\n  </div>\n);"
+          ]
+        },
+        "components-switch--controlled": {
+          "id": "components-switch--controlled",
+          "name": "Controlled",
+          "snippet": "const Controlled = () => <ControlledSwitchDemo\n  size=\"md\"\n  align=\"left\"\n  disabled={false}\n  onCheckedChange={fn()}\n>\n  알림 수신\n</ControlledSwitchDemo>;",
+          "template": [
+            "const Controlled = () => <ControlledSwitchDemo",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n  size=\"md\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "align",
+              "text": "\n  align=\"left\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n  disabled={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onCheckedChange",
+              "text": "\n  onCheckedChange={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "align",
+                "disabled",
+                "onCheckedChange",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n  알림 수신",
+              "space": "\n  "
+            },
+            "\n</ControlledSwitchDemo>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,447 @@
+{
+  "components": {
+    "components-calendar": {
+      "id": "components-calendar",
+      "name": "Calendar",
+      "path": "./src/components/Calendar.stories.tsx",
+      "import": "import { Calendar } from '@openabnr/areo-ui';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "components-calendar--default": {
+          "id": "components-calendar--default",
+          "name": "Default",
+          "snippet": "const Default = () => <DefaultCalendarDemo\n  mode=\"single\"\n  showOutsideDays\n  yearRangeOffset={10}\n  required={false}\n  today\n  clear\n  ok={false}\n  onChange={fn()}\n  onClose={fn()}\n/>;",
+          "template": [
+            "const Default = () => <DefaultCalendarDemo",
+            {
+              "kind": "attr",
+              "arg": "mode",
+              "text": "\n  mode=\"single\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "showOutsideDays",
+              "text": "\n  showOutsideDays",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "yearRangeOffset",
+              "text": "\n  yearRangeOffset={10}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "required",
+              "text": "\n  required={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "today",
+              "text": "\n  today",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "clear",
+              "text": "\n  clear",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "ok",
+              "text": "\n  ok={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n  onChange={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": "\n  onClose={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "mode",
+                "showOutsideDays",
+                "yearRangeOffset",
+                "required",
+                "today",
+                "clear",
+                "ok",
+                "onChange",
+                "onClose"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-calendar--multiple": {
+          "id": "components-calendar--multiple",
+          "name": "Multiple",
+          "snippet": "const Multiple = () => <MultipleCalendarDemo\n  mode=\"multiple\"\n  showOutsideDays\n  yearRangeOffset={10}\n  required={false}\n  today\n  clear\n  ok={false}\n  onChange={fn()}\n  onClose={fn()}\n/>;",
+          "template": [
+            "const Multiple = () => <MultipleCalendarDemo",
+            {
+              "kind": "attr",
+              "arg": "mode",
+              "text": "\n  mode=\"multiple\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "showOutsideDays",
+              "text": "\n  showOutsideDays",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "yearRangeOffset",
+              "text": "\n  yearRangeOffset={10}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "required",
+              "text": "\n  required={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "today",
+              "text": "\n  today",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "clear",
+              "text": "\n  clear",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "ok",
+              "text": "\n  ok={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n  onChange={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": "\n  onClose={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "mode",
+                "showOutsideDays",
+                "yearRangeOffset",
+                "required",
+                "today",
+                "clear",
+                "ok",
+                "onChange",
+                "onClose"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-calendar--with-ok-action": {
+          "id": "components-calendar--with-ok-action",
+          "name": "With Ok Action",
+          "snippet": "const WithOkAction = () => <WithOkActionDemo\n  mode=\"single\"\n  showOutsideDays\n  yearRangeOffset={10}\n  required={false}\n  today\n  clear\n  ok\n  onChange={fn()}\n  onClose={fn()}\n/>;",
+          "template": [
+            "const WithOkAction = () => <WithOkActionDemo",
+            {
+              "kind": "attr",
+              "arg": "mode",
+              "text": "\n  mode=\"single\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "showOutsideDays",
+              "text": "\n  showOutsideDays",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "yearRangeOffset",
+              "text": "\n  yearRangeOffset={10}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "required",
+              "text": "\n  required={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "today",
+              "text": "\n  today",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "clear",
+              "text": "\n  clear",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "ok",
+              "text": "\n  ok",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n  onChange={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": "\n  onClose={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "mode",
+                "showOutsideDays",
+                "yearRangeOffset",
+                "required",
+                "today",
+                "clear",
+                "ok",
+                "onChange",
+                "onClose"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-calendar--uncontrolled-and-no-footer": {
+          "id": "components-calendar--uncontrolled-and-no-footer",
+          "name": "Uncontrolled And No Footer",
+          "snippet": "const UncontrolledAndNoFooter = () => <div className=\"flex flex-wrap items-start gap-4\">\n  {/* 푸터 없음 */}\n  <Calendar\n    mode=\"single\"\n    defaultValue={new Date(2026, 10, 12)}\n    today={false}\n    clear={false}\n    ok={false}\n    onChange={fn()}\n  />\n\n  {/* 비제어 단일 모드: 선택 해제(day === undefined, Line 337) 및 오늘 버튼(Line 361) */}\n  <Calendar\n    mode=\"single\"\n    defaultValue={new Date(2026, 10, 12)}\n    today\n    clear\n    onChange={fn()}\n  />\n\n  {/* 비제어 다중 모드: 초기값 없이 오늘 버튼 클릭(Lines 369, 372) */}\n  <Calendar mode=\"multiple\" today clear onChange={fn()} />\n</div>;",
+          "template": [
+            "const UncontrolledAndNoFooter = () => <div className=\"flex flex-wrap items-start gap-4\">\n  {/* 푸터 없음 */}\n  <Calendar\n    mode=\"single\"\n    defaultValue={new Date(2026, 10, 12)}\n    today={false}\n    clear={false}\n    ok={false}",
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={fn()}",
+              "space": "\n    "
+            },
+            "\n  />\n\n  {/* 비제어 단일 모드: 선택 해제(day === undefined, Line 337) 및 오늘 버튼(Line 361) */}\n  <Calendar\n    mode=\"single\"\n    defaultValue={new Date(2026, 10, 12)}\n    today\n    clear",
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={fn()}",
+              "space": "\n    "
+            },
+            "\n  />\n\n  {/* 비제어 다중 모드: 초기값 없이 오늘 버튼 클릭(Lines 369, 372) */}\n  <Calendar mode=\"multiple\" today clear",
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": " onChange={fn()}",
+              "space": " "
+            },
+            " />\n</div>;"
+          ]
+        },
+        "components-calendar--custom-button-labels": {
+          "id": "components-calendar--custom-button-labels",
+          "name": "Custom Button Labels",
+          "snippet": "const CustomButtonLabels = () => <CustomButtonLabelsDemo\n  mode=\"single\"\n  showOutsideDays\n  yearRangeOffset={10}\n  required={false}\n  today={{ text: '현재일' }}\n  clear={{ text: '초기화' }}\n  ok={{ text: '적용하기' }}\n  onChange={fn()}\n  onClose={fn()}\n/>;",
+          "template": [
+            "const CustomButtonLabels = () => <CustomButtonLabelsDemo",
+            {
+              "kind": "attr",
+              "arg": "mode",
+              "text": "\n  mode=\"single\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "showOutsideDays",
+              "text": "\n  showOutsideDays",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "yearRangeOffset",
+              "text": "\n  yearRangeOffset={10}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "required",
+              "text": "\n  required={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "today",
+              "text": "\n  today={{ text: '현재일' }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "clear",
+              "text": "\n  clear={{ text: '초기화' }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "ok",
+              "text": "\n  ok={{ text: '적용하기' }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n  onChange={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": "\n  onClose={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "mode",
+                "showOutsideDays",
+                "yearRangeOffset",
+                "required",
+                "today",
+                "clear",
+                "ok",
+                "onChange",
+                "onClose"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-calendar--disabled-dates": {
+          "id": "components-calendar--disabled-dates",
+          "name": "Disabled Dates",
+          "snippet": "const DisabledDates = () => <DisabledDatesDemo\n  mode=\"single\"\n  showOutsideDays\n  yearRangeOffset={10}\n  required={false}\n  today\n  clear\n  ok={false}\n  onChange={fn()}\n  onClose={fn()}\n/>;",
+          "template": [
+            "const DisabledDates = () => <DisabledDatesDemo",
+            {
+              "kind": "attr",
+              "arg": "mode",
+              "text": "\n  mode=\"single\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "showOutsideDays",
+              "text": "\n  showOutsideDays",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "yearRangeOffset",
+              "text": "\n  yearRangeOffset={10}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "required",
+              "text": "\n  required={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "today",
+              "text": "\n  today",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "clear",
+              "text": "\n  clear",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "ok",
+              "text": "\n  ok={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n  onChange={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": "\n  onClose={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "mode",
+                "showOutsideDays",
+                "yearRangeOffset",
+                "required",
+                "today",
+                "clear",
+                "ok",
+                "onChange",
+                "onClose"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

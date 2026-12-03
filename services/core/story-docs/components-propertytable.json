@@ -1,0 +1,357 @@
+{
+  "components": {
+    "components-propertytable": {
+      "id": "components-propertytable",
+      "name": "PropertyTable",
+      "path": "./src/components/PropertyTable.stories.tsx",
+      "import": "import { Checkbox, PropertyTable, TextField } from '@openabnr/areo-ui';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "components-propertytable--default": {
+          "id": "components-propertytable--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <PropertyTable\n    onItemClick={fn()}\n    headers={[\n      { key: 'prop', title: '속성명', width: 160 },\n      { key: 'type', title: '타입', width: 120, align: 'center' },\n      { key: 'value', title: '값' },\n    ]}\n    variant=\"default\"\n    visibleHeaders\n    resizableColumn\n    tableWidthFixed\n    noScroll={false}\n    style={{ height: 180 }}\n    content={<tbody>\n      {SAMPLE_PROPERTIES.map(item => (\n        <tr key={item.id}>\n          <td>\n            <span>{item.name}</span>\n          </td>\n          <td className=\"justify-center text-muted-foreground\">\n            <span>{item.type}</span>\n          </td>\n          <td>\n            <span>{item.value}</span>\n          </td>\n        </tr>\n      ))}\n    </tbody>}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <PropertyTable",
+            {
+              "kind": "attr",
+              "arg": "onItemClick",
+              "text": "\n    onItemClick={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "headers",
+              "text": "\n    headers={[\n      { key: 'prop', title: '속성명', width: 160 },\n      { key: 'type', title: '타입', width: 120, align: 'center' },\n      { key: 'value', title: '값' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"default\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "visibleHeaders",
+              "text": "\n    visibleHeaders",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "resizableColumn",
+              "text": "\n    resizableColumn",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tableWidthFixed",
+              "text": "\n    tableWidthFixed",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "noScroll",
+              "text": "\n    noScroll={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "style",
+              "text": "\n    style={{ height: 180 }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "content",
+              "text": "\n    content={<tbody>\n      {SAMPLE_PROPERTIES.map(item => (\n        <tr key={item.id}>\n          <td>\n            <span>{item.name}</span>\n          </td>\n          <td className=\"justify-center text-muted-foreground\">\n            <span>{item.type}</span>\n          </td>\n          <td>\n            <span>{item.value}</span>\n          </td>\n        </tr>\n      ))}\n    </tbody>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onItemClick",
+                "headers",
+                "variant",
+                "visibleHeaders",
+                "resizableColumn",
+                "tableWidthFixed",
+                "noScroll",
+                "style",
+                "content"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `SAMPLE_PROPERTIES` could not be resolved statically."
+        },
+        "components-propertytable--unfixed-width-and-function-content": {
+          "id": "components-propertytable--unfixed-width-and-function-content",
+          "name": "Unfixed Width And Function Content",
+          "snippet": "const UnfixedWidthAndFunctionContent = () => (\n  <PropertyTable\n    onItemClick={fn()}\n    headers={[\n      { key: 'prop', title: '속성명', width: 220 },\n      { key: 'type', title: '타입', width: 220, align: 'right' },\n      { key: 'value', title: '값', width: 260 },\n    ]}\n    tableWidthFixed={false}\n    style={{ height: 150 }}\n    content={() => (\n      <tbody>\n        {SAMPLE_PROPERTIES.slice(0, 4).map(item => (\n          <tr key={item.id}>\n            <td>\n              <span>{item.name}</span>\n            </td>\n            <td>\n              <span>{item.type}</span>\n            </td>\n            <td>\n              <span>{item.value}</span>\n            </td>\n          </tr>\n        ))}\n      </tbody>\n    )}\n  />\n);",
+          "template": [
+            "const UnfixedWidthAndFunctionContent = () => (\n  <PropertyTable",
+            {
+              "kind": "attr",
+              "arg": "onItemClick",
+              "text": "\n    onItemClick={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "headers",
+              "text": "\n    headers={[\n      { key: 'prop', title: '속성명', width: 220 },\n      { key: 'type', title: '타입', width: 220, align: 'right' },\n      { key: 'value', title: '값', width: 260 },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tableWidthFixed",
+              "text": "\n    tableWidthFixed={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "style",
+              "text": "\n    style={{ height: 150 }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "content",
+              "text": "\n    content={() => (\n      <tbody>\n        {SAMPLE_PROPERTIES.slice(0, 4).map(item => (\n          <tr key={item.id}>\n            <td>\n              <span>{item.name}</span>\n            </td>\n            <td>\n              <span>{item.type}</span>\n            </td>\n            <td>\n              <span>{item.value}</span>\n            </td>\n          </tr>\n        ))}\n      </tbody>\n    )}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onItemClick",
+                "headers",
+                "tableWidthFixed",
+                "style",
+                "content"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `SAMPLE_PROPERTIES` could not be resolved statically."
+        },
+        "components-propertytable--body-row-header": {
+          "id": "components-propertytable--body-row-header",
+          "name": "Body Row Header",
+          "snippet": "const BodyRowHeader = () => (\n  <PropertyTable\n    onItemClick={fn()}\n    headers={[\n      { key: 'header', title: '', width: 160 },\n      { key: 'col2', title: '', width: 200 },\n      { key: 'col3', title: '' },\n    ]}\n    visibleHeaders={false}\n    resizableColumn\n    tableWidthFixed\n    noScroll={false}\n    style={{ height: 180 }}\n    content={<tbody>\n      {SAMPLE_PROPERTIES.map(item => (\n        <tr key={item.id}>\n          <th scope=\"row\">\n            <span>{item.name}</span>\n          </th>\n          <td>\n            <span>{item.type}</span>\n          </td>\n          <td>\n            <span>{item.value}</span>\n          </td>\n        </tr>\n      ))}\n    </tbody>}\n  />\n);",
+          "template": [
+            "const BodyRowHeader = () => (\n  <PropertyTable",
+            {
+              "kind": "attr",
+              "arg": "onItemClick",
+              "text": "\n    onItemClick={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "headers",
+              "text": "\n    headers={[\n      { key: 'header', title: '', width: 160 },\n      { key: 'col2', title: '', width: 200 },\n      { key: 'col3', title: '' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "visibleHeaders",
+              "text": "\n    visibleHeaders={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "resizableColumn",
+              "text": "\n    resizableColumn",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tableWidthFixed",
+              "text": "\n    tableWidthFixed",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "noScroll",
+              "text": "\n    noScroll={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "style",
+              "text": "\n    style={{ height: 180 }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "content",
+              "text": "\n    content={<tbody>\n      {SAMPLE_PROPERTIES.map(item => (\n        <tr key={item.id}>\n          <th scope=\"row\">\n            <span>{item.name}</span>\n          </th>\n          <td>\n            <span>{item.type}</span>\n          </td>\n          <td>\n            <span>{item.value}</span>\n          </td>\n        </tr>\n      ))}\n    </tbody>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onItemClick",
+                "headers",
+                "visibleHeaders",
+                "resizableColumn",
+                "tableWidthFixed",
+                "noScroll",
+                "style",
+                "content"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `SAMPLE_PROPERTIES` could not be resolved statically."
+        },
+        "components-propertytable--selectable": {
+          "id": "components-propertytable--selectable",
+          "name": "Selectable",
+          "snippet": "const Selectable = () => <SelectableTableDemo onItemClick={fn()} />;",
+          "template": [
+            "const Selectable = () => <SelectableTableDemo",
+            {
+              "kind": "attr",
+              "arg": "onItemClick",
+              "text": " onItemClick={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onItemClick"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-propertytable--with-checkbox-header": {
+          "id": "components-propertytable--with-checkbox-header",
+          "name": "With Checkbox Header",
+          "snippet": "const WithCheckboxHeader = () => <CheckboxHeaderTableDemo />;",
+          "template": [
+            "const WithCheckboxHeader = () => <CheckboxHeaderTableDemo />;"
+          ]
+        },
+        "components-propertytable--virtualized-rows": {
+          "id": "components-propertytable--virtualized-rows",
+          "name": "Virtualized Rows",
+          "snippet": "const VirtualizedRows = () => {\n  const rowCount = 200;\n  const headers: PropTableHeader[] = [\n    { key: 'seq', title: 'FID', width: 80, align: 'right' },\n    { key: 'code', title: '행정구역코드', width: 140, align: 'center' },\n    { key: 'name', title: '명칭' },\n  ];\n\n  return (\n    <div className=\"flex flex-col gap-2 font-sans text-xs\">\n      <span className=\"text-muted-foreground\">\n        가상 스크롤 렌더링 (28px 고정 행 높이)\n      </span>\n      <PropertyTable\n        headers={headers}\n        variant=\"selectable\"\n        style={{ height: 220 }}\n        virtualize={{\n          rowCount,\n          rowHeight: 28,\n          renderRow: (rowIdx, rowStyle) => (\n            <tr key={rowIdx} style={rowStyle}>\n              <td\n                className=\"justify-end font-mono text-muted-foreground\"\n                style={rowStyle}\n              >\n                <span>{rowIdx + 1}</span>\n              </td>\n              <td className=\"justify-center font-mono\" style={rowStyle}>\n                <span>{`41135${String(rowIdx % 999).padStart(3, '0')}`}</span>\n              </td>\n              <td style={rowStyle}>\n                <span>{`성남시 분당구 공간객체 #${rowIdx + 1}`}</span>\n              </td>\n            </tr>\n          ),\n        }}\n      />\n    </div>\n  );\n};",
+          "template": [
+            "const VirtualizedRows = () => {\n  const rowCount = 200;\n  const headers: PropTableHeader[] = [\n    { key: 'seq', title: 'FID', width: 80, align: 'right' },\n    { key: 'code', title: '행정구역코드', width: 140, align: 'center' },\n    { key: 'name', title: '명칭' },\n  ];\n\n  return (\n    <div className=\"flex flex-col gap-2 font-sans text-xs\">\n      <span className=\"text-muted-foreground\">\n        가상 스크롤 렌더링 (28px 고정 행 높이)\n      </span>\n      <PropertyTable\n        headers={headers}\n        variant=\"selectable\"\n        style={{ height: 220 }}\n        virtualize={{\n          rowCount,\n          rowHeight: 28,\n          renderRow: (rowIdx, rowStyle) => (\n            <tr key={rowIdx} style={rowStyle}>\n              <td\n                className=\"justify-end font-mono text-muted-foreground\"\n                style={rowStyle}\n              >\n                <span>{rowIdx + 1}</span>\n              </td>\n              <td className=\"justify-center font-mono\" style={rowStyle}>\n                <span>{`41135${String(rowIdx % 999).padStart(3, '0')}`}</span>\n              </td>\n              <td style={rowStyle}>\n                <span>{`성남시 분당구 공간객체 #${rowIdx + 1}`}</span>\n              </td>\n            </tr>\n          ),\n        }}\n      />\n    </div>\n  );\n};"
+          ]
+        },
+        "components-propertytable--empty-no-data": {
+          "id": "components-propertytable--empty-no-data",
+          "name": "Empty No Data",
+          "snippet": "const EmptyNoData = () => (\n  <div className=\"flex flex-col gap-4\">\n    <PropertyTable\n      headers={BASIC_HEADERS}\n      noScroll\n      virtualize={{\n        rowCount: 0,\n        rowHeight: 28,\n        renderRow: () => null,\n        noData: <p style={NoDataStyle}>표시할 속성 데이터가 없습니다.</p>,\n      }}\n    />\n    <PropertyTable\n      headers={BASIC_HEADERS}\n      noScroll\n      virtualize={{\n        rowCount: 0,\n        rowHeight: 28,\n        renderRow: () => null,\n      }}\n    />\n  </div>\n);",
+          "template": [
+            "const EmptyNoData = () => (\n  <div className=\"flex flex-col gap-4\">\n    <PropertyTable\n      headers={BASIC_HEADERS}\n      noScroll\n      virtualize={{\n        rowCount: 0,\n        rowHeight: 28,\n        renderRow: () => null,\n        noData: <p style={NoDataStyle}>표시할 속성 데이터가 없습니다.</p>,\n      }}\n    />\n    <PropertyTable\n      headers={BASIC_HEADERS}\n      noScroll\n      virtualize={{\n        rowCount: 0,\n        rowHeight: 28,\n        renderRow: () => null,\n      }}\n    />\n  </div>\n);"
+          ]
+        },
+        "components-propertytable--inline-editable-cells": {
+          "id": "components-propertytable--inline-editable-cells",
+          "name": "Inline Editable Cells",
+          "snippet": "const InlineEditableCells = () => <InlineEditableCellsDemo />;",
+          "template": [
+            "const InlineEditableCells = () => <InlineEditableCellsDemo />;"
+          ]
+        },
+        "components-propertytable--non-resizable-and-header-options": {
+          "id": "components-propertytable--non-resizable-and-header-options",
+          "name": "Non Resizable And Header Options",
+          "snippet": "const NonResizableAndHeaderOptions = () => (\n  <PropertyTable\n    onItemClick={fn()}\n    headers={[\n      { title: '선택', checkbox: true, width: 48, align: 'center' },\n      { title: '키 없음(0)', width: 0 },\n      { title: '값' },\n    ]}\n    resizableColumn={false}\n    headerStyle={{ backgroundColor: '#f8fafc' }}\n    checkProps={{\n      checked: false,\n      disabled: true,\n    }}\n    style={{ height: 150 }}\n    content={<tbody>\n      {SAMPLE_PROPERTIES.slice(0, 4).map(item => (\n        <tr key={item.id}>\n          <td />\n          <td>\n            <span>{item.name}</span>\n          </td>\n          <td>\n            <span>{item.value}</span>\n          </td>\n        </tr>\n      ))}\n    </tbody>}\n  />\n);",
+          "template": [
+            "const NonResizableAndHeaderOptions = () => (\n  <PropertyTable",
+            {
+              "kind": "attr",
+              "arg": "onItemClick",
+              "text": "\n    onItemClick={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "headers",
+              "text": "\n    headers={[\n      { title: '선택', checkbox: true, width: 48, align: 'center' },\n      { title: '키 없음(0)', width: 0 },\n      { title: '값' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "resizableColumn",
+              "text": "\n    resizableColumn={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "headerStyle",
+              "text": "\n    headerStyle={{ backgroundColor: '#f8fafc' }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "checkProps",
+              "text": "\n    checkProps={{\n      checked: false,\n      disabled: true,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "style",
+              "text": "\n    style={{ height: 150 }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "content",
+              "text": "\n    content={<tbody>\n      {SAMPLE_PROPERTIES.slice(0, 4).map(item => (\n        <tr key={item.id}>\n          <td />\n          <td>\n            <span>{item.name}</span>\n          </td>\n          <td>\n            <span>{item.value}</span>\n          </td>\n        </tr>\n      ))}\n    </tbody>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onItemClick",
+                "headers",
+                "resizableColumn",
+                "headerStyle",
+                "checkProps",
+                "style",
+                "content"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `SAMPLE_PROPERTIES` could not be resolved statically."
+        },
+        "components-propertytable--selectable-edge-branches": {
+          "id": "components-propertytable--selectable-edge-branches",
+          "name": "Selectable Edge Branches",
+          "snippet": "const SelectableEdgeBranches = () => (\n  <div className=\"flex flex-col gap-4\">\n    <PropertyTable\n      headers={BASIC_HEADERS}\n      variant=\"selectable\"\n      style={{ height: 140 }}\n      virtualize={{\n        rowCount: 0,\n        rowHeight: 28,\n        renderRow: () => null,\n        noData: <p style={NoDataStyle}>빈 행 클릭 테스트</p>,\n      }}\n    />\n    <PropertyTable\n      headers={BASIC_HEADERS}\n      variant=\"selectable\"\n      style={{ height: 140 }}\n      content={\n        <>\n          <tbody>\n            <tr data-row-index=\"invalid\">\n              <td>\n                <span>잘못된 인덱스 행</span>\n              </td>\n              <td>\n                <span>String</span>\n              </td>\n              <td>\n                <span>val</span>\n              </td>\n            </tr>\n          </tbody>\n          <tfoot>\n            <tr>\n              <td>\n                <span>푸터 행</span>\n              </td>\n              <td>\n                <span>-</span>\n              </td>\n              <td>\n                <span>-</span>\n              </td>\n            </tr>\n          </tfoot>\n        </>\n      }\n    />\n  </div>\n);",
+          "template": [
+            "const SelectableEdgeBranches = () => (\n  <div className=\"flex flex-col gap-4\">\n    <PropertyTable\n      headers={BASIC_HEADERS}\n      variant=\"selectable\"\n      style={{ height: 140 }}\n      virtualize={{\n        rowCount: 0,\n        rowHeight: 28,\n        renderRow: () => null,\n        noData: <p style={NoDataStyle}>빈 행 클릭 테스트</p>,\n      }}\n    />\n    <PropertyTable\n      headers={BASIC_HEADERS}\n      variant=\"selectable\"\n      style={{ height: 140 }}\n      content={\n        <>\n          <tbody>\n            <tr data-row-index=\"invalid\">\n              <td>\n                <span>잘못된 인덱스 행</span>\n              </td>\n              <td>\n                <span>String</span>\n              </td>\n              <td>\n                <span>val</span>\n              </td>\n            </tr>\n          </tbody>\n          <tfoot>\n            <tr>\n              <td>\n                <span>푸터 행</span>\n              </td>\n              <td>\n                <span>-</span>\n              </td>\n              <td>\n                <span>-</span>\n              </td>\n            </tr>\n          </tfoot>\n        </>\n      }\n    />\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

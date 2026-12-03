@@ -1,0 +1,731 @@
+{
+  "components": {
+    "layout-dockpanel": {
+      "id": "layout-dockpanel",
+      "name": "DockPanel",
+      "path": "./src/components/DockPanel.stories.tsx",
+      "import": "import { DockPanel } from '@openabnr/areo-ui';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "layout-dockpanel--default": {
+          "id": "layout-dockpanel--default",
+          "name": "Default",
+          "snippet": "const Default = () => <div className={HORIZONTAL_LAYOUT_CLASS}>\n  <DockPanel\n    className=\"border-r\"\n    onResizeStart={fn()}\n    onResize={fn()}\n    onResizeStop={fn()}\n    onPopoutChange={fn()}\n    onWindowClose={fn()}\n    onPopoutFeaturesChange={fn()}\n    defaultWidth={320}\n    defaultHeight=\"100%\"\n    minWidth={200}\n    maxWidth={600}\n    resizable\n    allowPopout\n    showPlaceholderOnPopout={false}\n    windowTitle=\"레이어 속성 - 새 창\"\n  >\n    <SamplePanelContent title=\"레이어 속성\" />\n  </DockPanel>\n\n  <main className=\"flex flex-1 items-center justify-center p-6 text-center text-muted-foreground\">\n    <div className=\"max-w-md\">\n      <h2 className=\"text-lg font-bold text-areo-foreground\">\n        메인 뷰포트 (Map Canvas)\n      </h2>\n    </div>\n  </main>\n</div>;",
+          "template": [
+            "const Default = () => <div className={HORIZONTAL_LAYOUT_CLASS}>\n  <DockPanel",
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"border-r\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onResizeStart",
+              "text": "\n    onResizeStart={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onResize",
+              "text": "\n    onResize={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onResizeStop",
+              "text": "\n    onResizeStop={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPopoutChange",
+              "text": "\n    onPopoutChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onWindowClose",
+              "text": "\n    onWindowClose={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPopoutFeaturesChange",
+              "text": "\n    onPopoutFeaturesChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultWidth",
+              "text": "\n    defaultWidth={320}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultHeight",
+              "text": "\n    defaultHeight=\"100%\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "minWidth",
+              "text": "\n    minWidth={200}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxWidth",
+              "text": "\n    maxWidth={600}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "resizable",
+              "text": "\n    resizable",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "allowPopout",
+              "text": "\n    allowPopout",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showPlaceholderOnPopout",
+              "text": "\n    showPlaceholderOnPopout={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "windowTitle",
+              "text": "\n    windowTitle=\"레이어 속성 - 새 창\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "className",
+                "onResizeStart",
+                "onResize",
+                "onResizeStop",
+                "onPopoutChange",
+                "onWindowClose",
+                "onPopoutFeaturesChange",
+                "defaultWidth",
+                "defaultHeight",
+                "minWidth",
+                "maxWidth",
+                "resizable",
+                "allowPopout",
+                "showPlaceholderOnPopout",
+                "windowTitle",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >\n    <SamplePanelContent title=\"레이어 속성\" />\n  </DockPanel>\n\n  <main className=\"flex flex-1 items-center justify-center p-6 text-center text-muted-foreground\">\n    <div className=\"max-w-md\">\n      <h2 className=\"text-lg font-bold text-areo-foreground\">\n        메인 뷰포트 (Map Canvas)\n      </h2>\n    </div>\n  </main>\n</div>;"
+          ]
+        },
+        "layout-dockpanel--non-resizable": {
+          "id": "layout-dockpanel--non-resizable",
+          "name": "Non Resizable",
+          "snippet": "const NonResizable = () => (\n  <div className={HORIZONTAL_LAYOUT_CLASS}>\n    <DockPanel resizable={false} defaultWidth=\"50%\" className=\"border-r\">\n      <SamplePanelContent title=\"고정 너비 패널\" />\n    </DockPanel>\n    <main className=\"flex flex-1 items-center justify-center p-6 text-muted-foreground\">\n      고정 너비 레이아웃\n    </main>\n  </div>\n);",
+          "template": [
+            "const NonResizable = () => (\n  <div className={HORIZONTAL_LAYOUT_CLASS}>\n    <DockPanel resizable={false} defaultWidth=\"50%\" className=\"border-r\">\n      <SamplePanelContent title=\"고정 너비 패널\" />\n    </DockPanel>\n    <main className=\"flex flex-1 items-center justify-center p-6 text-muted-foreground\">\n      고정 너비 레이아웃\n    </main>\n  </div>\n);"
+          ]
+        },
+        "layout-dockpanel--right-side-dock": {
+          "id": "layout-dockpanel--right-side-dock",
+          "name": "Right Side Dock",
+          "snippet": "const RightSideDock = () => <div className={HORIZONTAL_LAYOUT_CLASS}>\n  <main className=\"flex flex-1 items-center justify-center p-6 text-center text-muted-foreground\">\n    <div className=\"max-w-md\">\n      <h2 className=\"text-lg font-bold text-areo-foreground\">\n        메인 작업 영역\n      </h2>\n    </div>\n  </main>\n\n  <DockPanel\n    onResizeStart={fn()} onResize={fn()} onResizeStop={fn()} onPopoutChange={fn()} onWindowClose={fn()} onPopoutFeaturesChange={fn()} defaultWidth={360} defaultHeight=\"100%\" minWidth={240} maxWidth={640} resizable allowPopout windowTitle=\"스타일러 - 독립 창\"\n    className=\"border-l\"\n    resizeDirections={{ left: true }}\n  >\n    <SamplePanelContent\n      title=\"스타일러 설정\"\n      items={[\n        '단일 심볼 렌더러',\n        '분류값 사용 심볼 (Categorized)',\n        '단계 구분 심볼 (Graduated)',\n      ]}\n    />\n  </DockPanel>\n</div>;",
+          "template": [
+            "const RightSideDock = () => <div className={HORIZONTAL_LAYOUT_CLASS}>\n  <main className=\"flex flex-1 items-center justify-center p-6 text-center text-muted-foreground\">\n    <div className=\"max-w-md\">\n      <h2 className=\"text-lg font-bold text-areo-foreground\">\n        메인 작업 영역\n      </h2>\n    </div>\n  </main>\n\n  <DockPanel",
+            {
+              "kind": "attr",
+              "arg": "onResizeStart",
+              "text": "\n    onResizeStart={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onResize",
+              "text": " onResize={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onResizeStop",
+              "text": " onResizeStop={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPopoutChange",
+              "text": " onPopoutChange={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onWindowClose",
+              "text": " onWindowClose={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPopoutFeaturesChange",
+              "text": " onPopoutFeaturesChange={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultWidth",
+              "text": " defaultWidth={360}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultHeight",
+              "text": " defaultHeight=\"100%\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "minWidth",
+              "text": " minWidth={240}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxWidth",
+              "text": " maxWidth={640}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "resizable",
+              "text": " resizable",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "allowPopout",
+              "text": " allowPopout",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "windowTitle",
+              "text": " windowTitle=\"스타일러 - 독립 창\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "className",
+                "resizeDirections",
+                "onResizeStart",
+                "onResize",
+                "onResizeStop",
+                "onPopoutChange",
+                "onWindowClose",
+                "onPopoutFeaturesChange",
+                "defaultWidth",
+                "defaultHeight",
+                "minWidth",
+                "maxWidth",
+                "resizable",
+                "allowPopout",
+                "windowTitle",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n    className=\"border-l\"\n    resizeDirections={{ left: true }}\n  >\n    <SamplePanelContent\n      title=\"스타일러 설정\"\n      items={[\n        '단일 심볼 렌더러',\n        '분류값 사용 심볼 (Categorized)',\n        '단계 구분 심볼 (Graduated)',\n      ]}\n    />\n  </DockPanel>\n</div>;"
+          ]
+        },
+        "layout-dockpanel--dual-dock-panels": {
+          "id": "layout-dockpanel--dual-dock-panels",
+          "name": "Dual Dock Panels",
+          "snippet": "const DualDockPanels = () => (\n  <div className=\"flex h-screen w-full flex-col overflow-hidden bg-areo-background\">\n    <header className=\"flex h-11 shrink-0 items-center justify-between border-b bg-surface-muted/30 px-4 select-none\">\n      <span className=\"text-xs font-semibold tracking-tight text-areo-foreground\">\n        GIS Map Workspace (Dual Dock Layout)\n      </span>\n    </header>\n\n    <div className=\"relative flex w-full flex-1 overflow-hidden\">\n      <DockPanel\n        className=\"border-r\"\n        defaultWidth={300}\n        defaultHeight=\"100%\"\n        minWidth={200}\n        maxWidth={500}\n        resizable={true}\n        resizeDirections={{ right: true }}\n        allowPopout={true}\n        windowTitle=\"좌측 레이어 트리 - 독립 창\"\n      >\n        <SamplePanelContent title=\"레이어 트리\" />\n      </DockPanel>\n\n      <main className=\"relative flex flex-1 flex-col items-center justify-center overflow-hidden bg-surface-muted/20 p-6 text-center\">\n        <span className=\"text-xs text-muted-foreground\">\n          Map Viewport Area\n        </span>\n      </main>\n\n      <DockPanel\n        defaultWidth={340}\n        defaultHeight=\"100%\"\n        minWidth={220}\n        maxWidth={550}\n        resizable={true}\n        className=\"border-l\"\n        resizeDirections={{ left: true }}\n        allowPopout={true}\n        windowTitle=\"우측 속성 관리자 - 독립 창\"\n      >\n        <SamplePanelContent title=\"속성 & 심볼러\" />\n      </DockPanel>\n    </div>\n  </div>\n);",
+          "template": [
+            "const DualDockPanels = () => (\n  <div className=\"flex h-screen w-full flex-col overflow-hidden bg-areo-background\">\n    <header className=\"flex h-11 shrink-0 items-center justify-between border-b bg-surface-muted/30 px-4 select-none\">\n      <span className=\"text-xs font-semibold tracking-tight text-areo-foreground\">\n        GIS Map Workspace (Dual Dock Layout)\n      </span>\n    </header>\n\n    <div className=\"relative flex w-full flex-1 overflow-hidden\">\n      <DockPanel\n        className=\"border-r\"\n        defaultWidth={300}\n        defaultHeight=\"100%\"\n        minWidth={200}\n        maxWidth={500}\n        resizable={true}\n        resizeDirections={{ right: true }}\n        allowPopout={true}\n        windowTitle=\"좌측 레이어 트리 - 독립 창\"\n      >\n        <SamplePanelContent title=\"레이어 트리\" />\n      </DockPanel>\n\n      <main className=\"relative flex flex-1 flex-col items-center justify-center overflow-hidden bg-surface-muted/20 p-6 text-center\">\n        <span className=\"text-xs text-muted-foreground\">\n          Map Viewport Area\n        </span>\n      </main>\n\n      <DockPanel\n        defaultWidth={340}\n        defaultHeight=\"100%\"\n        minWidth={220}\n        maxWidth={550}\n        resizable={true}\n        className=\"border-l\"\n        resizeDirections={{ left: true }}\n        allowPopout={true}\n        windowTitle=\"우측 속성 관리자 - 독립 창\"\n      >\n        <SamplePanelContent title=\"속성 & 심볼러\" />\n      </DockPanel>\n    </div>\n  </div>\n);"
+          ]
+        },
+        "layout-dockpanel--top-side-dock": {
+          "id": "layout-dockpanel--top-side-dock",
+          "name": "Top Side Dock",
+          "snippet": "const TopSideDock = () => <div className={VERTICAL_LAYOUT_CLASS}>\n  <DockPanel\n    onResizeStart={fn()} onResize={fn()} onResizeStop={fn()} onPopoutChange={fn()} onWindowClose={fn()} onPopoutFeaturesChange={fn()} defaultWidth=\"100%\" defaultHeight={220} minHeight={140} maxHeight={500} resizable allowPopout showPlaceholderOnPopout={false} windowTitle=\"공간 분석 툴바 - 새 창\"\n    className=\"border-b\"\n    resizeDirections={{ bottom: true }}\n  >\n    <SamplePanelContent title=\"공간 필터 & 통계 분석 툴바\" />\n  </DockPanel>\n\n  <main className=\"flex flex-1 items-center justify-center p-6 text-center text-muted-foreground\">\n    <div className=\"max-w-md\">\n      <h2 className=\"text-lg font-bold text-areo-foreground\">\n        메인 지도 영역 (Viewport)\n      </h2>\n    </div>\n  </main>\n</div>;",
+          "template": [
+            "const TopSideDock = () => <div className={VERTICAL_LAYOUT_CLASS}>\n  <DockPanel",
+            {
+              "kind": "attr",
+              "arg": "onResizeStart",
+              "text": "\n    onResizeStart={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onResize",
+              "text": " onResize={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onResizeStop",
+              "text": " onResizeStop={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPopoutChange",
+              "text": " onPopoutChange={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onWindowClose",
+              "text": " onWindowClose={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPopoutFeaturesChange",
+              "text": " onPopoutFeaturesChange={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultWidth",
+              "text": " defaultWidth=\"100%\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultHeight",
+              "text": " defaultHeight={220}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "minHeight",
+              "text": " minHeight={140}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxHeight",
+              "text": " maxHeight={500}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "resizable",
+              "text": " resizable",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "allowPopout",
+              "text": " allowPopout",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "showPlaceholderOnPopout",
+              "text": " showPlaceholderOnPopout={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "windowTitle",
+              "text": " windowTitle=\"공간 분석 툴바 - 새 창\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "className",
+                "resizeDirections",
+                "onResizeStart",
+                "onResize",
+                "onResizeStop",
+                "onPopoutChange",
+                "onWindowClose",
+                "onPopoutFeaturesChange",
+                "defaultWidth",
+                "defaultHeight",
+                "minHeight",
+                "maxHeight",
+                "resizable",
+                "allowPopout",
+                "showPlaceholderOnPopout",
+                "windowTitle",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n    className=\"border-b\"\n    resizeDirections={{ bottom: true }}\n  >\n    <SamplePanelContent title=\"공간 필터 & 통계 분석 툴바\" />\n  </DockPanel>\n\n  <main className=\"flex flex-1 items-center justify-center p-6 text-center text-muted-foreground\">\n    <div className=\"max-w-md\">\n      <h2 className=\"text-lg font-bold text-areo-foreground\">\n        메인 지도 영역 (Viewport)\n      </h2>\n    </div>\n  </main>\n</div>;"
+          ]
+        },
+        "layout-dockpanel--bottom-side-dock": {
+          "id": "layout-dockpanel--bottom-side-dock",
+          "name": "Bottom Side Dock",
+          "snippet": "const BottomSideDock = () => <div className={VERTICAL_LAYOUT_CLASS}>\n  <main className=\"flex flex-1 items-center justify-center p-6 text-center text-muted-foreground\">\n    <h2 className=\"text-lg font-bold text-areo-foreground\">\n      지도 메인 캔버스\n    </h2>\n  </main>\n\n  <DockPanel\n    onResizeStart={fn()} onResize={fn()} onResizeStop={fn()} onPopoutChange={fn()} onWindowClose={fn()} onPopoutFeaturesChange={fn()} defaultWidth=\"100%\" defaultHeight={260} minHeight=\"15vh\" maxHeight=\"60vh\" resizable allowPopout showPlaceholderOnPopout={false} windowTitle=\"속성 테이블 - 새 창\"\n    className=\"border-t\"\n    resizeDirections={{ top: true }}\n  >\n    <SamplePanelContent title=\"속성 테이블 (Feature Attribute Table)\" />\n  </DockPanel>\n</div>;",
+          "template": [
+            "const BottomSideDock = () => <div className={VERTICAL_LAYOUT_CLASS}>\n  <main className=\"flex flex-1 items-center justify-center p-6 text-center text-muted-foreground\">\n    <h2 className=\"text-lg font-bold text-areo-foreground\">\n      지도 메인 캔버스\n    </h2>\n  </main>\n\n  <DockPanel",
+            {
+              "kind": "attr",
+              "arg": "onResizeStart",
+              "text": "\n    onResizeStart={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onResize",
+              "text": " onResize={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onResizeStop",
+              "text": " onResizeStop={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPopoutChange",
+              "text": " onPopoutChange={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onWindowClose",
+              "text": " onWindowClose={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPopoutFeaturesChange",
+              "text": " onPopoutFeaturesChange={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultWidth",
+              "text": " defaultWidth=\"100%\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultHeight",
+              "text": " defaultHeight={260}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "minHeight",
+              "text": " minHeight=\"15vh\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxHeight",
+              "text": " maxHeight=\"60vh\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "resizable",
+              "text": " resizable",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "allowPopout",
+              "text": " allowPopout",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "showPlaceholderOnPopout",
+              "text": " showPlaceholderOnPopout={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "windowTitle",
+              "text": " windowTitle=\"속성 테이블 - 새 창\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "className",
+                "resizeDirections",
+                "onResizeStart",
+                "onResize",
+                "onResizeStop",
+                "onPopoutChange",
+                "onWindowClose",
+                "onPopoutFeaturesChange",
+                "defaultWidth",
+                "defaultHeight",
+                "minHeight",
+                "maxHeight",
+                "resizable",
+                "allowPopout",
+                "showPlaceholderOnPopout",
+                "windowTitle",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n    className=\"border-t\"\n    resizeDirections={{ top: true }}\n  >\n    <SamplePanelContent title=\"속성 테이블 (Feature Attribute Table)\" />\n  </DockPanel>\n</div>;"
+          ]
+        },
+        "layout-dockpanel--with-popout-placeholder": {
+          "id": "layout-dockpanel--with-popout-placeholder",
+          "name": "With Popout Placeholder",
+          "snippet": "const WithPopoutPlaceholder = () => <div className={HORIZONTAL_LAYOUT_CLASS}>\n  <DockPanel\n    onResizeStart={fn()}\n    onResize={fn()}\n    onResizeStop={fn()}\n    onPopoutChange={fn()}\n    onWindowClose={fn()}\n    onPopoutFeaturesChange={fn()}\n    defaultWidth={340}\n    defaultHeight=\"100%\"\n    minWidth=\"15vw\"\n    maxWidth=\"50vw\"\n    resizable\n    allowPopout\n    showPlaceholderOnPopout\n    windowTitle=\"플레이스홀더 검증 창\"\n    className=\"border-r\"\n  >\n    <SamplePanelContent title=\"독립 분리 가능 패널\" />\n  </DockPanel>\n\n  <main className=\"flex flex-1 items-center justify-center p-6 text-center text-muted-foreground\">\n    <p className=\"text-sm\">플레이스홀더 복귀 검증</p>\n  </main>\n</div>;",
+          "template": [
+            "const WithPopoutPlaceholder = () => <div className={HORIZONTAL_LAYOUT_CLASS}>\n  <DockPanel",
+            {
+              "kind": "attr",
+              "arg": "onResizeStart",
+              "text": "\n    onResizeStart={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onResize",
+              "text": "\n    onResize={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onResizeStop",
+              "text": "\n    onResizeStop={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPopoutChange",
+              "text": "\n    onPopoutChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onWindowClose",
+              "text": "\n    onWindowClose={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPopoutFeaturesChange",
+              "text": "\n    onPopoutFeaturesChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultWidth",
+              "text": "\n    defaultWidth={340}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultHeight",
+              "text": "\n    defaultHeight=\"100%\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "minWidth",
+              "text": "\n    minWidth=\"15vw\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxWidth",
+              "text": "\n    maxWidth=\"50vw\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "resizable",
+              "text": "\n    resizable",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "allowPopout",
+              "text": "\n    allowPopout",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showPlaceholderOnPopout",
+              "text": "\n    showPlaceholderOnPopout",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "windowTitle",
+              "text": "\n    windowTitle=\"플레이스홀더 검증 창\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "className",
+                "onResizeStart",
+                "onResize",
+                "onResizeStop",
+                "onPopoutChange",
+                "onWindowClose",
+                "onPopoutFeaturesChange",
+                "defaultWidth",
+                "defaultHeight",
+                "minWidth",
+                "maxWidth",
+                "resizable",
+                "allowPopout",
+                "showPlaceholderOnPopout",
+                "windowTitle",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n    className=\"border-r\"\n  >\n    <SamplePanelContent title=\"독립 분리 가능 패널\" />\n  </DockPanel>\n\n  <main className=\"flex flex-1 items-center justify-center p-6 text-center text-muted-foreground\">\n    <p className=\"text-sm\">플레이스홀더 복귀 검증</p>\n  </main>\n</div>;"
+          ]
+        },
+        "layout-dockpanel--controlled-popout": {
+          "id": "layout-dockpanel--controlled-popout",
+          "name": "Controlled Popout",
+          "snippet": "const ControlledPopout = () => <ControlledPopoutDockDemo\n  onResizeStart={fn()}\n  onResize={fn()}\n  onResizeStop={fn()}\n  onPopoutChange={fn()}\n  onWindowClose={fn()}\n  onPopoutFeaturesChange={fn()}\n  defaultWidth={320}\n  defaultHeight=\"100%\"\n  resizable\n  allowPopout\n  showPlaceholderOnPopout={false}\n  windowTitle=\"외부 제어 팝아웃 패널\"\n/>;",
+          "template": [
+            "const ControlledPopout = () => <ControlledPopoutDockDemo",
+            {
+              "kind": "attr",
+              "arg": "onResizeStart",
+              "text": "\n  onResizeStart={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onResize",
+              "text": "\n  onResize={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onResizeStop",
+              "text": "\n  onResizeStop={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPopoutChange",
+              "text": "\n  onPopoutChange={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onWindowClose",
+              "text": "\n  onWindowClose={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPopoutFeaturesChange",
+              "text": "\n  onPopoutFeaturesChange={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultWidth",
+              "text": "\n  defaultWidth={320}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultHeight",
+              "text": "\n  defaultHeight=\"100%\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "resizable",
+              "text": "\n  resizable",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "allowPopout",
+              "text": "\n  allowPopout",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "showPlaceholderOnPopout",
+              "text": "\n  showPlaceholderOnPopout={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "windowTitle",
+              "text": "\n  windowTitle=\"외부 제어 팝아웃 패널\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onResizeStart",
+                "onResize",
+                "onResizeStop",
+                "onPopoutChange",
+                "onWindowClose",
+                "onPopoutFeaturesChange",
+                "defaultWidth",
+                "defaultHeight",
+                "resizable",
+                "allowPopout",
+                "showPlaceholderOnPopout",
+                "windowTitle"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "layout-dockpanel--edge-cases": {
+          "id": "layout-dockpanel--edge-cases",
+          "name": "Edge Cases",
+          "snippet": "const EdgeCases = function Render() {\n  const [triggerError, setTriggerError] = useState(false);\n  const [mountFallbackPopout, setMountFallbackPopout] = useState(false);\n  const [mountInitialFeaturesPopout, setMountInitialFeaturesPopout] =\n    useState(false);\n  const [mountBoundEdgePanel, setMountBoundEdgePanel] = useState(false);\n\n  return (\n    <div className=\"flex flex-col gap-3 p-4\">\n      <div className=\"flex flex-wrap gap-2\">\n        <button\n          type=\"button\"\n          onClick={() => setTriggerError(true)}\n          className=\"border px-2 py-1 text-xs\"\n        >\n          훅 에러 트리거\n        </button>\n        <button\n          type=\"button\"\n          onClick={() => setMountFallbackPopout(true)}\n          className=\"border px-2 py-1 text-xs\"\n        >\n          초기 팝아웃(fallback) 마운트\n        </button>\n        <button\n          type=\"button\"\n          onClick={() => setMountInitialFeaturesPopout(true)}\n          className=\"border px-2 py-1 text-xs\"\n        >\n          초기 팝아웃(features) 마운트\n        </button>\n        <button\n          type=\"button\"\n          onClick={() => setMountBoundEdgePanel(true)}\n          className=\"border px-2 py-1 text-xs\"\n        >\n          parseBound 경계값 마운트\n        </button>\n      </div>\n\n      {triggerError && (\n        <DockCatchBoundary label=\"dock-hook-error\">\n          <OutsideDockHookTrigger />\n        </DockCatchBoundary>\n      )}\n\n      <div className=\"h-40 w-80 border\">\n        <DockPanel allowPopout={false} defaultWidth={260}>\n          <SamplePanelContent title=\"팝아웃 금지 패널\" />\n        </DockPanel>\n      </div>\n\n      {mountFallbackPopout && (\n        <DockPanel\n          isPoppedOut={true}\n          defaultWidth=\"50%\"\n          defaultHeight=\"100%\"\n          showPlaceholderOnPopout={true}\n        >\n          <div>Fallback Popout</div>\n        </DockPanel>\n      )}\n\n      {mountInitialFeaturesPopout && (\n        <DockPanel\n          isPoppedOut={true}\n          initialPopoutFeatures={{\n            left: 40,\n            top: 40,\n            width: 320,\n            height: 420,\n          }}\n          showPlaceholderOnPopout={true}\n        >\n          <div>Initial Features Popout</div>\n        </DockPanel>\n      )}\n\n      {mountBoundEdgePanel && (\n        <div className=\"h-40 w-80 border\">\n          <DockPanel\n            defaultWidth=\"auto\"\n            minWidth={Number.NaN}\n            maxWidth=\"300px\"\n            minHeight=\"NaNvh\"\n            maxHeight=\"NaNvw\"\n            isPoppedOut={true}\n          >\n            <div>Bound Edge Panel</div>\n          </DockPanel>\n        </div>\n      )}\n    </div>\n  );\n};",
+          "template": [
+            "const EdgeCases = function Render() {\n  const [triggerError, setTriggerError] = useState(false);\n  const [mountFallbackPopout, setMountFallbackPopout] = useState(false);\n  const [mountInitialFeaturesPopout, setMountInitialFeaturesPopout] =\n    useState(false);\n  const [mountBoundEdgePanel, setMountBoundEdgePanel] = useState(false);\n\n  return (\n    <div className=\"flex flex-col gap-3 p-4\">\n      <div className=\"flex flex-wrap gap-2\">\n        <button\n          type=\"button\"\n          onClick={() => setTriggerError(true)}\n          className=\"border px-2 py-1 text-xs\"\n        >\n          훅 에러 트리거\n        </button>\n        <button\n          type=\"button\"\n          onClick={() => setMountFallbackPopout(true)}\n          className=\"border px-2 py-1 text-xs\"\n        >\n          초기 팝아웃(fallback) 마운트\n        </button>\n        <button\n          type=\"button\"\n          onClick={() => setMountInitialFeaturesPopout(true)}\n          className=\"border px-2 py-1 text-xs\"\n        >\n          초기 팝아웃(features) 마운트\n        </button>\n        <button\n          type=\"button\"\n          onClick={() => setMountBoundEdgePanel(true)}\n          className=\"border px-2 py-1 text-xs\"\n        >\n          parseBound 경계값 마운트\n        </button>\n      </div>\n\n      {triggerError && (\n        <DockCatchBoundary label=\"dock-hook-error\">\n          <OutsideDockHookTrigger />\n        </DockCatchBoundary>\n      )}\n\n      <div className=\"h-40 w-80 border\">\n        <DockPanel allowPopout={false} defaultWidth={260}>\n          <SamplePanelContent title=\"팝아웃 금지 패널\" />\n        </DockPanel>\n      </div>\n\n      {mountFallbackPopout && (\n        <DockPanel\n          isPoppedOut={true}\n          defaultWidth=\"50%\"\n          defaultHeight=\"100%\"\n          showPlaceholderOnPopout={true}\n        >\n          <div>Fallback Popout</div>\n        </DockPanel>\n      )}\n\n      {mountInitialFeaturesPopout && (\n        <DockPanel\n          isPoppedOut={true}\n          initialPopoutFeatures={{\n            left: 40,\n            top: 40,\n            width: 320,\n            height: 420,\n          }}\n          showPlaceholderOnPopout={true}\n        >\n          <div>Initial Features Popout</div>\n        </DockPanel>\n      )}\n\n      {mountBoundEdgePanel && (\n        <div className=\"h-40 w-80 border\">\n          <DockPanel\n            defaultWidth=\"auto\"\n            minWidth={Number.NaN}\n            maxWidth=\"300px\"\n            minHeight=\"NaNvh\"\n            maxHeight=\"NaNvw\"\n            isPoppedOut={true}\n          >\n            <div>Bound Edge Panel</div>\n          </DockPanel>\n        </div>\n      )}\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

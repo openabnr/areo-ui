@@ -1,0 +1,124 @@
+{
+  "components": {
+    "feedback-deferredcomponent": {
+      "id": "feedback-deferredcomponent",
+      "name": "DeferredComponent",
+      "path": "./src/components/DeferredComponent.stories.tsx",
+      "import": "import { Button, DeferredComponent } from '@openabnr/areo-ui';\nimport { Loader2 } from 'lucide-react';",
+      "stories": {
+        "feedback-deferredcomponent--default": {
+          "id": "feedback-deferredcomponent--default",
+          "name": "Default",
+          "snippet": "const Default = () => {\n  return (\n    <div className=\"flex flex-col items-center gap-3 p-6 text-center\">\n      <p className=\"text-xs text-muted-foreground\">\n        {50}ms가 경과하면 아래 영역이 나타납니다.\n      </p>\n\n      <DeferredComponent timeout={50}>\n        <div className=\"animate-in rounded-md border border-primary/20 bg-primary/10 px-4 py-3 text-xs font-semibold text-primary fade-in\">\n          {50}ms 지연 후 렌더링된 컴포넌트입니다.\n        </div>\n      </DeferredComponent>\n    </div>\n  );\n};",
+          "template": [
+            "const Default = () => {\n  return (\n    <div className=\"flex flex-col items-center gap-3 p-6 text-center\">\n      <p className=\"text-xs text-muted-foreground\">\n        ",
+            {
+              "kind": "text",
+              "arg": "timeout",
+              "text": "{50}"
+            },
+            "ms가 경과하면 아래 영역이 나타납니다.\n      </p>\n\n      <DeferredComponent",
+            {
+              "kind": "attr",
+              "arg": "timeout",
+              "text": " timeout={50}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "timeout",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n        <div className=\"animate-in rounded-md border border-primary/20 bg-primary/10 px-4 py-3 text-xs font-semibold text-primary fade-in\">\n          ",
+            {
+              "kind": "text",
+              "arg": "timeout",
+              "text": "{50}"
+            },
+            "ms 지연 후 렌더링된 컴포넌트입니다.\n        </div>\n      </DeferredComponent>\n    </div>\n  );\n};"
+          ]
+        },
+        "feedback-deferredcomponent--reset-interactive": {
+          "id": "feedback-deferredcomponent--reset-interactive",
+          "name": "Reset Interactive",
+          "snippet": "const ResetInteractive = () => {\n  const [renderKey, setRenderKey] = useState(0);\n\n  return (\n    <div className=\"flex flex-col items-center gap-4 p-6 text-center\">\n      <Button\n        variant=\"secondary\"\n        size=\"sm\"\n        onClick={() => setRenderKey(prev => prev + 1)}\n      >\n        타이머 재시작 (Remount)\n      </Button>\n\n      <div className=\"flex h-16 w-80 items-center justify-center rounded-lg border border-dashed border-secondary-border p-4\">\n        <DeferredComponent key={renderKey} timeout={200}>\n          <span className=\"animate-in text-xs font-semibold text-areo-foreground fade-in\">\n            마운트 완료 ({200}ms 경과)\n          </span>\n        </DeferredComponent>\n      </div>\n    </div>\n  );\n};",
+          "template": [
+            "const ResetInteractive = () => {\n  const [renderKey, setRenderKey] = useState(0);\n\n  return (\n    <div className=\"flex flex-col items-center gap-4 p-6 text-center\">\n      <Button\n        variant=\"secondary\"\n        size=\"sm\"\n        onClick={() => setRenderKey(prev => prev + 1)}\n      >\n        타이머 재시작 (Remount)\n      </Button>\n\n      <div className=\"flex h-16 w-80 items-center justify-center rounded-lg border border-dashed border-secondary-border p-4\">\n        <DeferredComponent",
+            {
+              "kind": "attr",
+              "arg": "key",
+              "text": " key={renderKey}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "timeout",
+              "text": " timeout={200}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "key",
+                "timeout",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n          <span className=\"animate-in text-xs font-semibold text-areo-foreground fade-in\">\n            마운트 완료 (",
+            {
+              "kind": "text",
+              "arg": "timeout",
+              "text": "{200}"
+            },
+            "ms 경과)\n          </span>\n        </DeferredComponent>\n      </div>\n    </div>\n  );\n};"
+          ]
+        },
+        "feedback-deferredcomponent--loading-spinner-prevention": {
+          "id": "feedback-deferredcomponent--loading-spinner-prevention",
+          "name": "Loading Spinner Prevention",
+          "snippet": "const LoadingSpinnerPrevention = () => {\n  const [loading, setLoading] = useState(false);\n  const [result, setResult] = useState<string | null>(null);\n\n  const triggerRequest = (durationMs: number) => {\n    setLoading(true);\n    setResult(null);\n\n    setTimeout(() => {\n      setLoading(false);\n      setResult(`요청 완료 (${durationMs}ms 소요)`);\n    }, durationMs);\n  };\n\n  return (\n    <div className=\"flex flex-col items-center gap-4 p-6\">\n      <div className=\"flex gap-2\">\n        <Button\n          size=\"sm\"\n          variant=\"outline-primary\"\n          disabled={loading}\n          onClick={() => triggerRequest(150)}\n        >\n          빠른 API (150ms) - 스피너 안 뜸\n        </Button>\n        <Button\n          size=\"sm\"\n          variant=\"outline-primary\"\n          disabled={loading}\n          onClick={() => triggerRequest(1200)}\n        >\n          느린 API (1200ms) - 300ms 후 스피너 노출\n        </Button>\n      </div>\n\n      <div className=\"flex h-20 w-80 flex-col items-center justify-center rounded-lg border bg-surface-muted/10 p-4\">\n        {loading && (\n          <DeferredComponent timeout={300}>\n            <div className=\"flex animate-in items-center gap-2 text-xs text-muted-foreground fade-in\">\n              <Loader2 className=\"size-4 animate-spin text-primary\" />\n              <span>데이터를 불러오는 중입니다...</span>\n            </div>\n          </DeferredComponent>\n        )}\n\n        {!loading && result && (\n          <span className=\"text-xs font-semibold text-primary\">{result}</span>\n        )}\n\n        {!loading && !result && (\n          <span className=\"text-xs text-muted-foreground\">\n            버튼을 클릭하여 테스트하세요.\n          </span>\n        )}\n      </div>\n    </div>\n  );\n};",
+          "template": [
+            "const LoadingSpinnerPrevention = () => {\n  const [loading, setLoading] = useState(false);\n  const [result, setResult] = useState<string | null>(null);\n\n  const triggerRequest = (durationMs: number) => {\n    setLoading(true);\n    setResult(null);\n\n    setTimeout(() => {\n      setLoading(false);\n      setResult(`요청 완료 (${durationMs}ms 소요)`);\n    }, durationMs);\n  };\n\n  return (\n    <div className=\"flex flex-col items-center gap-4 p-6\">\n      <div className=\"flex gap-2\">\n        <Button\n          size=\"sm\"\n          variant=\"outline-primary\"\n          disabled={loading}\n          onClick={() => triggerRequest(150)}\n        >\n          빠른 API (150ms) - 스피너 안 뜸\n        </Button>\n        <Button\n          size=\"sm\"\n          variant=\"outline-primary\"\n          disabled={loading}\n          onClick={() => triggerRequest(1200)}\n        >\n          느린 API (1200ms) - 300ms 후 스피너 노출\n        </Button>\n      </div>\n\n      <div className=\"flex h-20 w-80 flex-col items-center justify-center rounded-lg border bg-surface-muted/10 p-4\">\n        {loading && (\n          <DeferredComponent timeout={300}>\n            <div className=\"flex animate-in items-center gap-2 text-xs text-muted-foreground fade-in\">\n              <Loader2 className=\"size-4 animate-spin text-primary\" />\n              <span>데이터를 불러오는 중입니다...</span>\n            </div>\n          </DeferredComponent>\n        )}\n\n        {!loading && result && (\n          <span className=\"text-xs font-semibold text-primary\">{result}</span>\n        )}\n\n        {!loading && !result && (\n          <span className=\"text-xs text-muted-foreground\">\n            버튼을 클릭하여 테스트하세요.\n          </span>\n        )}\n      </div>\n    </div>\n  );\n};"
+          ]
+        },
+        "feedback-deferredcomponent--immediate-render": {
+          "id": "feedback-deferredcomponent--immediate-render",
+          "name": "Immediate Render",
+          "snippet": "const ImmediateRender = () => {\n  return (\n    <div className=\"p-6 text-center\">\n      <DeferredComponent timeout={0}>\n        <div className=\"rounded-sm border border-secondary-border bg-areo-background p-3 text-xs text-areo-foreground\">\n          timeout이 0 이하이므로 지연 없이 즉시 마운트됩니다.\n        </div>\n      </DeferredComponent>\n      {/* children 생략(Line 39 null 반환) 및 timeout 생략(기본값 300ms) 커버 */}\n      <DeferredComponent timeout={0} />\n      <DeferredComponent>\n        <span className=\"sr-only\">기본 지연 마운트</span>\n      </DeferredComponent>\n    </div>\n  );\n};",
+          "template": [
+            "const ImmediateRender = () => {\n  return (\n    <div className=\"p-6 text-center\">\n      <DeferredComponent",
+            {
+              "kind": "attr",
+              "arg": "timeout",
+              "text": " timeout={0}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "timeout",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n        <div className=\"rounded-sm border border-secondary-border bg-areo-background p-3 text-xs text-areo-foreground\">\n          timeout이 0 이하이므로 지연 없이 즉시 마운트됩니다.\n        </div>\n      </DeferredComponent>\n      {/* children 생략(Line 39 null 반환) 및 timeout 생략(기본값 300ms) 커버 */}\n      <DeferredComponent timeout={0} />\n      <DeferredComponent>\n        <span className=\"sr-only\">기본 지연 마운트</span>\n      </DeferredComponent>\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

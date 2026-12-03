@@ -1,0 +1,490 @@
+{
+  "v": 1,
+  "components": {
+    "components-alert": {
+      "id": "components-alert",
+      "name": "Alert",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-alert.json#/components/components-alert"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-alert.json#/components/components-alert"
+      }
+    },
+    "components-badge": {
+      "id": "components-badge",
+      "name": "Badge",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-badge.json#/components/components-badge"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-badge.json#/components/components-badge"
+      }
+    },
+    "components-box": {
+      "id": "components-box",
+      "name": "Box",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-box.json#/components/components-box"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-box.json#/components/components-box"
+      }
+    },
+    "components-button": {
+      "id": "components-button",
+      "name": "Button",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-button.json#/components/components-button"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-button.json#/components/components-button"
+      }
+    },
+    "components-calendar": {
+      "id": "components-calendar",
+      "name": "Calendar",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-calendar.json#/components/components-calendar"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-calendar.json#/components/components-calendar"
+      }
+    },
+    "components-checkbox": {
+      "id": "components-checkbox",
+      "name": "Checkbox",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-checkbox.json#/components/components-checkbox"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-checkbox.json#/components/components-checkbox"
+      }
+    },
+    "components-circularprogress": {
+      "id": "components-circularprogress",
+      "name": "CircularProgress",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-circularprogress.json#/components/components-circularprogress"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-circularprogress.json#/components/components-circularprogress"
+      }
+    },
+    "components-collapsible": {
+      "id": "components-collapsible",
+      "name": "Collapsible",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-collapsible.json#/components/components-collapsible"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-collapsible.json#/components/components-collapsible"
+      }
+    },
+    "components-colorpicker": {
+      "id": "components-colorpicker",
+      "name": "ColorPicker",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-colorpicker.json#/components/components-colorpicker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-colorpicker.json#/components/components-colorpicker"
+      }
+    },
+    "foundations-colors": {
+      "id": "foundations-colors",
+      "name": "ColorPaletteView",
+      "docgen": {
+        "$ref": "../services/core/docgen/foundations-colors.json#/components/foundations-colors"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/foundations-colors.json#/components/foundations-colors"
+      }
+    },
+    "components-combobox": {
+      "id": "components-combobox",
+      "name": "Combobox",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-combobox.json#/components/components-combobox"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-combobox.json#/components/components-combobox"
+      }
+    },
+    "components-contextmenu": {
+      "id": "components-contextmenu",
+      "name": "ContextMenu",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-contextmenu.json#/components/components-contextmenu"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-contextmenu.json#/components/components-contextmenu"
+      }
+    },
+    "components-datagrid": {
+      "id": "components-datagrid",
+      "name": "DataGrid as ComponentType<DataGridProps<LayerRecord>>",
+      "description": "대용량 데이터 렌더링 및 행 선택·정렬을 지원하는 데이터 그리드 컴포넌트",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-datagrid.json#/components/components-datagrid"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-datagrid.json#/components/components-datagrid"
+      }
+    },
+    "components-dateinput": {
+      "id": "components-dateinput",
+      "name": "DateInput",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-dateinput.json#/components/components-dateinput"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-dateinput.json#/components/components-dateinput"
+      }
+    },
+    "feedback-deferredcomponent": {
+      "id": "feedback-deferredcomponent",
+      "name": "DeferredComponent",
+      "docgen": {
+        "$ref": "../services/core/docgen/feedback-deferredcomponent.json#/components/feedback-deferredcomponent"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/feedback-deferredcomponent.json#/components/feedback-deferredcomponent"
+      }
+    },
+    "components-dialog": {
+      "id": "components-dialog",
+      "name": "Dialog",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-dialog.json#/components/components-dialog"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-dialog.json#/components/components-dialog"
+      }
+    },
+    "layout-dockpanel": {
+      "id": "layout-dockpanel",
+      "name": "DockPanel",
+      "docgen": {
+        "$ref": "../services/core/docgen/layout-dockpanel.json#/components/layout-dockpanel"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/layout-dockpanel.json#/components/layout-dockpanel"
+      }
+    },
+    "components-dropdownmenu": {
+      "id": "components-dropdownmenu",
+      "name": "DropdownMenu",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-dropdownmenu.json#/components/components-dropdownmenu"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-dropdownmenu.json#/components/components-dropdownmenu"
+      }
+    },
+    "components-fetchinginitializer": {
+      "id": "components-fetchinginitializer",
+      "name": "FetchingInitializer",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-fetchinginitializer.json#/components/components-fetchinginitializer"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-fetchinginitializer.json#/components/components-fetchinginitializer"
+      }
+    },
+    "components-fileinput": {
+      "id": "components-fileinput",
+      "name": "FileInput",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-fileinput.json#/components/components-fileinput"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-fileinput.json#/components/components-fileinput"
+      }
+    },
+    "overview-formcontrols-sizes": {
+      "id": "overview-formcontrols-sizes",
+      "name": "FormControlsSizes",
+      "docgen": {
+        "$ref": "../services/core/docgen/overview-formcontrols-sizes.json#/components/overview-formcontrols-sizes"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/overview-formcontrols-sizes.json#/components/overview-formcontrols-sizes"
+      }
+    },
+    "components-loadingarea": {
+      "id": "components-loadingarea",
+      "name": "LoadingArea",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-loadingarea.json#/components/components-loadingarea"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-loadingarea.json#/components/components-loadingarea"
+      }
+    },
+    "components-newwindow": {
+      "id": "components-newwindow",
+      "name": "NewWindow",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-newwindow.json#/components/components-newwindow"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-newwindow.json#/components/components-newwindow"
+      }
+    },
+    "components-pagination": {
+      "id": "components-pagination",
+      "name": "Pagination",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-pagination.json#/components/components-pagination"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-pagination.json#/components/components-pagination"
+      }
+    },
+    "components-popover": {
+      "id": "components-popover",
+      "name": "Popover",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-popover.json#/components/components-popover"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-popover.json#/components/components-popover"
+      }
+    },
+    "components-portal": {
+      "id": "components-portal",
+      "name": "Portal",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-portal.json#/components/components-portal"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-portal.json#/components/components-portal"
+      }
+    },
+    "components-preventautoscroll": {
+      "id": "components-preventautoscroll",
+      "name": "PreventAutoScroll",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-preventautoscroll.json#/components/components-preventautoscroll"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-preventautoscroll.json#/components/components-preventautoscroll"
+      }
+    },
+    "components-progressbar": {
+      "id": "components-progressbar",
+      "name": "ProgressBar",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-progressbar.json#/components/components-progressbar"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-progressbar.json#/components/components-progressbar"
+      }
+    },
+    "components-propertytable": {
+      "id": "components-propertytable",
+      "name": "PropertyTable",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-propertytable.json#/components/components-propertytable"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-propertytable.json#/components/components-propertytable"
+      }
+    },
+    "components-queryerrorboundary": {
+      "id": "components-queryerrorboundary",
+      "name": "QueryErrorBoundary",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-queryerrorboundary.json#/components/components-queryerrorboundary"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-queryerrorboundary.json#/components/components-queryerrorboundary"
+      }
+    },
+    "components-radio": {
+      "id": "components-radio",
+      "name": "RadioGroup",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-radio.json#/components/components-radio"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-radio.json#/components/components-radio"
+      }
+    },
+    "layout-resizablepanel": {
+      "id": "layout-resizablepanel",
+      "name": "ResizablePanel",
+      "docgen": {
+        "$ref": "../services/core/docgen/layout-resizablepanel.json#/components/layout-resizablepanel"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/layout-resizablepanel.json#/components/layout-resizablepanel"
+      }
+    },
+    "components-select": {
+      "id": "components-select",
+      "name": "SimpleSelect",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-select.json#/components/components-select"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-select.json#/components/components-select"
+      }
+    },
+    "components-shortcutinput": {
+      "id": "components-shortcutinput",
+      "name": "ShortcutInput",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-shortcutinput.json#/components/components-shortcutinput"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-shortcutinput.json#/components/components-shortcutinput"
+      }
+    },
+    "layout-sidebar": {
+      "id": "layout-sidebar",
+      "name": "SidebarContent",
+      "docgen": {
+        "$ref": "../services/core/docgen/layout-sidebar.json#/components/layout-sidebar"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/layout-sidebar.json#/components/layout-sidebar"
+      }
+    },
+    "components-slider": {
+      "id": "components-slider",
+      "name": "Slider",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-slider.json#/components/components-slider"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-slider.json#/components/components-slider"
+      }
+    },
+    "components-splittoolbutton": {
+      "id": "components-splittoolbutton",
+      "name": "SplitToolButton",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-splittoolbutton.json#/components/components-splittoolbutton"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-splittoolbutton.json#/components/components-splittoolbutton"
+      }
+    },
+    "components-switch": {
+      "id": "components-switch",
+      "name": "Switch",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-switch.json#/components/components-switch"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-switch.json#/components/components-switch"
+      }
+    },
+    "components-tabs": {
+      "id": "components-tabs",
+      "name": "Tabs",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-tabs.json#/components/components-tabs"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-tabs.json#/components/components-tabs"
+      }
+    },
+    "components-textarea": {
+      "id": "components-textarea",
+      "name": "TextArea",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-textarea.json#/components/components-textarea"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-textarea.json#/components/components-textarea"
+      }
+    },
+    "components-textfield": {
+      "id": "components-textfield",
+      "name": "TextField",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-textfield.json#/components/components-textfield"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-textfield.json#/components/components-textfield"
+      }
+    },
+    "components-title": {
+      "id": "components-title",
+      "name": "Title",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-title.json#/components/components-title"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-title.json#/components/components-title"
+      }
+    },
+    "components-toast": {
+      "id": "components-toast",
+      "name": "Toaster",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-toast.json#/components/components-toast"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-toast.json#/components/components-toast"
+      }
+    },
+    "components-tooltip": {
+      "id": "components-tooltip",
+      "name": "TooltipContent",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-tooltip.json#/components/components-tooltip"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-tooltip.json#/components/components-tooltip"
+      }
+    },
+    "components-tree": {
+      "id": "components-tree",
+      "name": "Tree",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-tree.json#/components/components-tree"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-tree.json#/components/components-tree"
+      }
+    },
+    "foundations-typography": {
+      "id": "foundations-typography",
+      "name": "TypographyView",
+      "docgen": {
+        "$ref": "../services/core/docgen/foundations-typography.json#/components/foundations-typography"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/foundations-typography.json#/components/foundations-typography"
+      }
+    },
+    "components-urleditor": {
+      "id": "components-urleditor",
+      "name": "UrlEditor",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-urleditor.json#/components/components-urleditor"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-urleditor.json#/components/components-urleditor"
+      }
+    },
+    "internal-resizer": {
+      "id": "internal-resizer",
+      "name": "Resizer",
+      "docgen": {
+        "$ref": "../services/core/docgen/internal-resizer.json#/components/internal-resizer"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/internal-resizer.json#/components/internal-resizer"
+      }
+    }
+  },
+  "meta": {
+    "docgen": "react-component-meta",
+    "durationMs": 0
+  }
+}

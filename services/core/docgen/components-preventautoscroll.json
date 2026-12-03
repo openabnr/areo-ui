@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-preventautoscroll": {
+      "id": "components-preventautoscroll",
+      "path": "./src/components/PreventAutoScroll.stories.tsx",
+      "name": "PreventAutoScroll",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "PreventAutoScroll",
+        "exportName": "PreventAutoScroll",
+        "filePath": "src/components/PreventAutoScroll.tsx",
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}

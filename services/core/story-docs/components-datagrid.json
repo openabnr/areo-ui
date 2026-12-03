@@ -1,0 +1,457 @@
+{
+  "components": {
+    "components-datagrid": {
+      "id": "components-datagrid",
+      "name": "DataGrid as ComponentType<DataGridProps<LayerRecord>>",
+      "path": "./src/components/DataGrid.stories.tsx",
+      "import": "import { Button, DataGrid } from '@openabnr/areo-ui';\nimport {\n  textFormatter,\n  rateFormatter,\n  dateFormatter,\n  dateTimeFormatter,\n  userIdFormatter,\n} from './DataGrid';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "components-datagrid--default": {
+          "id": "components-datagrid--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <DataGrid\n    selectable\n    multiSelect={false}\n    striped={false}\n    virtualize={false}\n    columns={[\n      {\n        key: 'id',\n        name: 'ID',\n        width: 60,\n        sortable: true,\n      },\n      {\n        key: 'layerName',\n        name: '레이어명',\n        width: 180,\n        sortable: true,\n      },\n      {\n        key: 'epsg',\n        name: '좌표계',\n        width: 110,\n        sortable: true,\n      },\n      {\n        key: 'featureCount',\n        name: '피처 수',\n        width: 100,\n        sortable: true,\n        renderCell: textFormatter,\n      },\n      {\n        key: 'completionRate',\n        name: '진척률',\n        width: 90,\n        sortable: true,\n        renderCell: rateFormatter,\n      },\n      {\n        key: 'createdDate',\n        name: '생성일자',\n        width: 110,\n        sortable: true,\n        renderCell: dateFormatter,\n      },\n      {\n        key: 'updatedDateTime',\n        name: '최근 수정일시',\n        width: 160,\n        sortable: true,\n        renderCell: dateTimeFormatter,\n      },\n      {\n        key: 'creatorId',\n        name: '작성자',\n        width: 130,\n        renderCell: userIdFormatter('creatorName'),\n      },\n    ]}\n    rows={[\n      {\n        id: 1,\n        layerName: '건물 폴리곤 (Building)',\n        epsg: EPSG_5179,\n        featureCount: 142500,\n        completionRate: 0.985,\n        createdDate: '2026-03-15',\n        updatedDateTime: '2026-10-12T14:32:00',\n        creatorId: 'gis_admin',\n        creatorName: '홍길동',\n      },\n      {\n        id: 2,\n        layerName: '도로 중심선 (Road)',\n        epsg: EPSG_5179,\n        featureCount: 89400,\n        completionRate: 0.85,\n        createdDate: '2026-04-20',\n        updatedDateTime: '2026-10-18T09:15:20',\n        creatorId: 'osm_mapper',\n        creatorName: '이순신',\n      },\n      {\n        id: 3,\n        layerName: '지하시설물 관로 (Pipe)',\n        epsg: EPSG_4326,\n        featureCount: 23100,\n        completionRate: 0.423,\n        createdDate: '2026-06-01',\n        updatedDateTime: '2026-10-25T18:40:11',\n        creatorId: 'geo_dev',\n        creatorName: '강감찬',\n      },\n      {\n        id: 4,\n        layerName: '등고선 (Contour)',\n        epsg: 'EPSG:54032',\n        featureCount: 512000,\n        completionRate: 1.0,\n        createdDate: '2026-01-10',\n        updatedDateTime: '2026-09-30T11:05:00',\n        creatorId: '',\n        creatorName: '',\n      },\n    ]}\n    className=\"h-64 w-full\"\n    onRowClick={fn()}\n    onSelectedRowChange={fn()}\n    onSelectedRowsChange={fn()}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <DataGrid",
+            {
+              "kind": "attr",
+              "arg": "selectable",
+              "text": "\n    selectable",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "multiSelect",
+              "text": "\n    multiSelect={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "striped",
+              "text": "\n    striped={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "virtualize",
+              "text": "\n    virtualize={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "columns",
+              "text": "\n    columns={[\n      {\n        key: 'id',\n        name: 'ID',\n        width: 60,\n        sortable: true,\n      },\n      {\n        key: 'layerName',\n        name: '레이어명',\n        width: 180,\n        sortable: true,\n      },\n      {\n        key: 'epsg',\n        name: '좌표계',\n        width: 110,\n        sortable: true,\n      },\n      {\n        key: 'featureCount',\n        name: '피처 수',\n        width: 100,\n        sortable: true,\n        renderCell: textFormatter,\n      },\n      {\n        key: 'completionRate',\n        name: '진척률',\n        width: 90,\n        sortable: true,\n        renderCell: rateFormatter,\n      },\n      {\n        key: 'createdDate',\n        name: '생성일자',\n        width: 110,\n        sortable: true,\n        renderCell: dateFormatter,\n      },\n      {\n        key: 'updatedDateTime',\n        name: '최근 수정일시',\n        width: 160,\n        sortable: true,\n        renderCell: dateTimeFormatter,\n      },\n      {\n        key: 'creatorId',\n        name: '작성자',\n        width: 130,\n        renderCell: userIdFormatter('creatorName'),\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rows",
+              "text": "\n    rows={[\n      {\n        id: 1,\n        layerName: '건물 폴리곤 (Building)',\n        epsg: EPSG_5179,\n        featureCount: 142500,\n        completionRate: 0.985,\n        createdDate: '2026-03-15',\n        updatedDateTime: '2026-10-12T14:32:00',\n        creatorId: 'gis_admin',\n        creatorName: '홍길동',\n      },\n      {\n        id: 2,\n        layerName: '도로 중심선 (Road)',\n        epsg: EPSG_5179,\n        featureCount: 89400,\n        completionRate: 0.85,\n        createdDate: '2026-04-20',\n        updatedDateTime: '2026-10-18T09:15:20',\n        creatorId: 'osm_mapper',\n        creatorName: '이순신',\n      },\n      {\n        id: 3,\n        layerName: '지하시설물 관로 (Pipe)',\n        epsg: EPSG_4326,\n        featureCount: 23100,\n        completionRate: 0.423,\n        createdDate: '2026-06-01',\n        updatedDateTime: '2026-10-25T18:40:11',\n        creatorId: 'geo_dev',\n        creatorName: '강감찬',\n      },\n      {\n        id: 4,\n        layerName: '등고선 (Contour)',\n        epsg: 'EPSG:54032',\n        featureCount: 512000,\n        completionRate: 1.0,\n        createdDate: '2026-01-10',\n        updatedDateTime: '2026-09-30T11:05:00',\n        creatorId: '',\n        creatorName: '',\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"h-64 w-full\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onRowClick",
+              "text": "\n    onRowClick={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onSelectedRowChange",
+              "text": "\n    onSelectedRowChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onSelectedRowsChange",
+              "text": "\n    onSelectedRowsChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "selectable",
+                "multiSelect",
+                "striped",
+                "virtualize",
+                "columns",
+                "rows",
+                "className",
+                "onRowClick",
+                "onSelectedRowChange",
+                "onSelectedRowsChange"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `EPSG_5179`, `EPSG_4326` could not be resolved statically."
+        },
+        "components-datagrid--multi-selection": {
+          "id": "components-datagrid--multi-selection",
+          "name": "Multi Selection",
+          "snippet": "const MultiSelection = () => <MultiSelectionDemo\n  selectable={false}\n  multiSelect={false}\n  striped={false}\n  virtualize\n  columns={[\n    {\n      key: 'id',\n      name: 'ID',\n      width: 60,\n      sortable: true,\n    },\n    {\n      key: 'layerName',\n      name: '레이어명',\n      width: 180,\n      sortable: true,\n    },\n    {\n      key: 'epsg',\n      name: '좌표계',\n      width: 110,\n      sortable: true,\n    },\n    {\n      key: 'featureCount',\n      name: '피처 수',\n      width: 100,\n      sortable: true,\n      renderCell: textFormatter,\n    },\n    {\n      key: 'completionRate',\n      name: '진척률',\n      width: 90,\n      sortable: true,\n      renderCell: rateFormatter,\n    },\n    {\n      key: 'createdDate',\n      name: '생성일자',\n      width: 110,\n      sortable: true,\n      renderCell: dateFormatter,\n    },\n    {\n      key: 'updatedDateTime',\n      name: '최근 수정일시',\n      width: 160,\n      sortable: true,\n      renderCell: dateTimeFormatter,\n    },\n    {\n      key: 'creatorId',\n      name: '작성자',\n      width: 130,\n      renderCell: userIdFormatter('creatorName'),\n    },\n  ]}\n  rows={[\n    {\n      id: 1,\n      layerName: '건물 폴리곤 (Building)',\n      epsg: EPSG_5179,\n      featureCount: 142500,\n      completionRate: 0.985,\n      createdDate: '2026-03-15',\n      updatedDateTime: '2026-10-12T14:32:00',\n      creatorId: 'gis_admin',\n      creatorName: '홍길동',\n    },\n    {\n      id: 2,\n      layerName: '도로 중심선 (Road)',\n      epsg: EPSG_5179,\n      featureCount: 89400,\n      completionRate: 0.85,\n      createdDate: '2026-04-20',\n      updatedDateTime: '2026-10-18T09:15:20',\n      creatorId: 'osm_mapper',\n      creatorName: '이순신',\n    },\n    {\n      id: 3,\n      layerName: '지하시설물 관로 (Pipe)',\n      epsg: EPSG_4326,\n      featureCount: 23100,\n      completionRate: 0.423,\n      createdDate: '2026-06-01',\n      updatedDateTime: '2026-10-25T18:40:11',\n      creatorId: 'geo_dev',\n      creatorName: '강감찬',\n    },\n    {\n      id: 4,\n      layerName: '등고선 (Contour)',\n      epsg: 'EPSG:54032',\n      featureCount: 512000,\n      completionRate: 1.0,\n      createdDate: '2026-01-10',\n      updatedDateTime: '2026-09-30T11:05:00',\n      creatorId: '',\n      creatorName: '',\n    },\n  ]}\n  className=\"h-64 w-full\"\n  onRowClick={fn()}\n  onSelectedRowChange={fn()}\n  onSelectedRowsChange={fn()}\n/>;",
+          "template": [
+            "const MultiSelection = () => <MultiSelectionDemo",
+            {
+              "kind": "attr",
+              "arg": "selectable",
+              "text": "\n  selectable={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "multiSelect",
+              "text": "\n  multiSelect={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "striped",
+              "text": "\n  striped={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "virtualize",
+              "text": "\n  virtualize",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "columns",
+              "text": "\n  columns={[\n    {\n      key: 'id',\n      name: 'ID',\n      width: 60,\n      sortable: true,\n    },\n    {\n      key: 'layerName',\n      name: '레이어명',\n      width: 180,\n      sortable: true,\n    },\n    {\n      key: 'epsg',\n      name: '좌표계',\n      width: 110,\n      sortable: true,\n    },\n    {\n      key: 'featureCount',\n      name: '피처 수',\n      width: 100,\n      sortable: true,\n      renderCell: textFormatter,\n    },\n    {\n      key: 'completionRate',\n      name: '진척률',\n      width: 90,\n      sortable: true,\n      renderCell: rateFormatter,\n    },\n    {\n      key: 'createdDate',\n      name: '생성일자',\n      width: 110,\n      sortable: true,\n      renderCell: dateFormatter,\n    },\n    {\n      key: 'updatedDateTime',\n      name: '최근 수정일시',\n      width: 160,\n      sortable: true,\n      renderCell: dateTimeFormatter,\n    },\n    {\n      key: 'creatorId',\n      name: '작성자',\n      width: 130,\n      renderCell: userIdFormatter('creatorName'),\n    },\n  ]}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "rows",
+              "text": "\n  rows={[\n    {\n      id: 1,\n      layerName: '건물 폴리곤 (Building)',\n      epsg: EPSG_5179,\n      featureCount: 142500,\n      completionRate: 0.985,\n      createdDate: '2026-03-15',\n      updatedDateTime: '2026-10-12T14:32:00',\n      creatorId: 'gis_admin',\n      creatorName: '홍길동',\n    },\n    {\n      id: 2,\n      layerName: '도로 중심선 (Road)',\n      epsg: EPSG_5179,\n      featureCount: 89400,\n      completionRate: 0.85,\n      createdDate: '2026-04-20',\n      updatedDateTime: '2026-10-18T09:15:20',\n      creatorId: 'osm_mapper',\n      creatorName: '이순신',\n    },\n    {\n      id: 3,\n      layerName: '지하시설물 관로 (Pipe)',\n      epsg: EPSG_4326,\n      featureCount: 23100,\n      completionRate: 0.423,\n      createdDate: '2026-06-01',\n      updatedDateTime: '2026-10-25T18:40:11',\n      creatorId: 'geo_dev',\n      creatorName: '강감찬',\n    },\n    {\n      id: 4,\n      layerName: '등고선 (Contour)',\n      epsg: 'EPSG:54032',\n      featureCount: 512000,\n      completionRate: 1.0,\n      createdDate: '2026-01-10',\n      updatedDateTime: '2026-09-30T11:05:00',\n      creatorId: '',\n      creatorName: '',\n    },\n  ]}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n  className=\"h-64 w-full\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onRowClick",
+              "text": "\n  onRowClick={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onSelectedRowChange",
+              "text": "\n  onSelectedRowChange={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onSelectedRowsChange",
+              "text": "\n  onSelectedRowsChange={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "selectable",
+                "multiSelect",
+                "striped",
+                "virtualize",
+                "columns",
+                "rows",
+                "className",
+                "onRowClick",
+                "onSelectedRowChange",
+                "onSelectedRowsChange"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ],
+          "warning": "Incomplete snippet: `EPSG_5179`, `EPSG_4326` could not be resolved statically."
+        },
+        "components-datagrid--sorting": {
+          "id": "components-datagrid--sorting",
+          "name": "Sorting",
+          "snippet": "const Sorting = () => <SortingDemo\n  selectable={false}\n  multiSelect={false}\n  striped={false}\n  virtualize\n  columns={[\n    {\n      key: 'id',\n      name: 'ID',\n      width: 60,\n      sortable: true,\n    },\n    {\n      key: 'layerName',\n      name: '레이어명',\n      width: 180,\n      sortable: true,\n    },\n    {\n      key: 'epsg',\n      name: '좌표계',\n      width: 110,\n      sortable: true,\n    },\n    {\n      key: 'featureCount',\n      name: '피처 수',\n      width: 100,\n      sortable: true,\n      renderCell: textFormatter,\n    },\n    {\n      key: 'completionRate',\n      name: '진척률',\n      width: 90,\n      sortable: true,\n      renderCell: rateFormatter,\n    },\n    {\n      key: 'createdDate',\n      name: '생성일자',\n      width: 110,\n      sortable: true,\n      renderCell: dateFormatter,\n    },\n    {\n      key: 'updatedDateTime',\n      name: '최근 수정일시',\n      width: 160,\n      sortable: true,\n      renderCell: dateTimeFormatter,\n    },\n    {\n      key: 'creatorId',\n      name: '작성자',\n      width: 130,\n      renderCell: userIdFormatter('creatorName'),\n    },\n  ]}\n  rows={[\n    {\n      id: 1,\n      layerName: '건물 폴리곤 (Building)',\n      epsg: EPSG_5179,\n      featureCount: 142500,\n      completionRate: 0.985,\n      createdDate: '2026-03-15',\n      updatedDateTime: '2026-10-12T14:32:00',\n      creatorId: 'gis_admin',\n      creatorName: '홍길동',\n    },\n    {\n      id: 2,\n      layerName: '도로 중심선 (Road)',\n      epsg: EPSG_5179,\n      featureCount: 89400,\n      completionRate: 0.85,\n      createdDate: '2026-04-20',\n      updatedDateTime: '2026-10-18T09:15:20',\n      creatorId: 'osm_mapper',\n      creatorName: '이순신',\n    },\n    {\n      id: 3,\n      layerName: '지하시설물 관로 (Pipe)',\n      epsg: EPSG_4326,\n      featureCount: 23100,\n      completionRate: 0.423,\n      createdDate: '2026-06-01',\n      updatedDateTime: '2026-10-25T18:40:11',\n      creatorId: 'geo_dev',\n      creatorName: '강감찬',\n    },\n    {\n      id: 4,\n      layerName: '등고선 (Contour)',\n      epsg: 'EPSG:54032',\n      featureCount: 512000,\n      completionRate: 1.0,\n      createdDate: '2026-01-10',\n      updatedDateTime: '2026-09-30T11:05:00',\n      creatorId: '',\n      creatorName: '',\n    },\n  ]}\n  className=\"h-64 w-full\"\n  onRowClick={fn()}\n  onSelectedRowChange={fn()}\n  onSelectedRowsChange={fn()}\n/>;",
+          "template": [
+            "const Sorting = () => <SortingDemo",
+            {
+              "kind": "attr",
+              "arg": "selectable",
+              "text": "\n  selectable={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "multiSelect",
+              "text": "\n  multiSelect={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "striped",
+              "text": "\n  striped={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "virtualize",
+              "text": "\n  virtualize",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "columns",
+              "text": "\n  columns={[\n    {\n      key: 'id',\n      name: 'ID',\n      width: 60,\n      sortable: true,\n    },\n    {\n      key: 'layerName',\n      name: '레이어명',\n      width: 180,\n      sortable: true,\n    },\n    {\n      key: 'epsg',\n      name: '좌표계',\n      width: 110,\n      sortable: true,\n    },\n    {\n      key: 'featureCount',\n      name: '피처 수',\n      width: 100,\n      sortable: true,\n      renderCell: textFormatter,\n    },\n    {\n      key: 'completionRate',\n      name: '진척률',\n      width: 90,\n      sortable: true,\n      renderCell: rateFormatter,\n    },\n    {\n      key: 'createdDate',\n      name: '생성일자',\n      width: 110,\n      sortable: true,\n      renderCell: dateFormatter,\n    },\n    {\n      key: 'updatedDateTime',\n      name: '최근 수정일시',\n      width: 160,\n      sortable: true,\n      renderCell: dateTimeFormatter,\n    },\n    {\n      key: 'creatorId',\n      name: '작성자',\n      width: 130,\n      renderCell: userIdFormatter('creatorName'),\n    },\n  ]}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "rows",
+              "text": "\n  rows={[\n    {\n      id: 1,\n      layerName: '건물 폴리곤 (Building)',\n      epsg: EPSG_5179,\n      featureCount: 142500,\n      completionRate: 0.985,\n      createdDate: '2026-03-15',\n      updatedDateTime: '2026-10-12T14:32:00',\n      creatorId: 'gis_admin',\n      creatorName: '홍길동',\n    },\n    {\n      id: 2,\n      layerName: '도로 중심선 (Road)',\n      epsg: EPSG_5179,\n      featureCount: 89400,\n      completionRate: 0.85,\n      createdDate: '2026-04-20',\n      updatedDateTime: '2026-10-18T09:15:20',\n      creatorId: 'osm_mapper',\n      creatorName: '이순신',\n    },\n    {\n      id: 3,\n      layerName: '지하시설물 관로 (Pipe)',\n      epsg: EPSG_4326,\n      featureCount: 23100,\n      completionRate: 0.423,\n      createdDate: '2026-06-01',\n      updatedDateTime: '2026-10-25T18:40:11',\n      creatorId: 'geo_dev',\n      creatorName: '강감찬',\n    },\n    {\n      id: 4,\n      layerName: '등고선 (Contour)',\n      epsg: 'EPSG:54032',\n      featureCount: 512000,\n      completionRate: 1.0,\n      createdDate: '2026-01-10',\n      updatedDateTime: '2026-09-30T11:05:00',\n      creatorId: '',\n      creatorName: '',\n    },\n  ]}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n  className=\"h-64 w-full\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onRowClick",
+              "text": "\n  onRowClick={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onSelectedRowChange",
+              "text": "\n  onSelectedRowChange={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onSelectedRowsChange",
+              "text": "\n  onSelectedRowsChange={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "selectable",
+                "multiSelect",
+                "striped",
+                "virtualize",
+                "columns",
+                "rows",
+                "className",
+                "onRowClick",
+                "onSelectedRowChange",
+                "onSelectedRowsChange"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ],
+          "warning": "Incomplete snippet: `EPSG_5179`, `EPSG_4326` could not be resolved statically."
+        },
+        "components-datagrid--controlled-selection": {
+          "id": "components-datagrid--controlled-selection",
+          "name": "Controlled Selection",
+          "snippet": "const ControlledSelection = () => <ControlledSelectionDemo\n  selectable={false}\n  multiSelect={false}\n  striped={false}\n  virtualize\n  columns={[\n    {\n      key: 'id',\n      name: 'ID',\n      width: 60,\n      sortable: true,\n    },\n    {\n      key: 'layerName',\n      name: '레이어명',\n      width: 180,\n      sortable: true,\n    },\n    {\n      key: 'epsg',\n      name: '좌표계',\n      width: 110,\n      sortable: true,\n    },\n    {\n      key: 'featureCount',\n      name: '피처 수',\n      width: 100,\n      sortable: true,\n      renderCell: textFormatter,\n    },\n    {\n      key: 'completionRate',\n      name: '진척률',\n      width: 90,\n      sortable: true,\n      renderCell: rateFormatter,\n    },\n    {\n      key: 'createdDate',\n      name: '생성일자',\n      width: 110,\n      sortable: true,\n      renderCell: dateFormatter,\n    },\n    {\n      key: 'updatedDateTime',\n      name: '최근 수정일시',\n      width: 160,\n      sortable: true,\n      renderCell: dateTimeFormatter,\n    },\n    {\n      key: 'creatorId',\n      name: '작성자',\n      width: 130,\n      renderCell: userIdFormatter('creatorName'),\n    },\n  ]}\n  rows={[\n    {\n      id: 1,\n      layerName: '건물 폴리곤 (Building)',\n      epsg: EPSG_5179,\n      featureCount: 142500,\n      completionRate: 0.985,\n      createdDate: '2026-03-15',\n      updatedDateTime: '2026-10-12T14:32:00',\n      creatorId: 'gis_admin',\n      creatorName: '홍길동',\n    },\n    {\n      id: 2,\n      layerName: '도로 중심선 (Road)',\n      epsg: EPSG_5179,\n      featureCount: 89400,\n      completionRate: 0.85,\n      createdDate: '2026-04-20',\n      updatedDateTime: '2026-10-18T09:15:20',\n      creatorId: 'osm_mapper',\n      creatorName: '이순신',\n    },\n    {\n      id: 3,\n      layerName: '지하시설물 관로 (Pipe)',\n      epsg: EPSG_4326,\n      featureCount: 23100,\n      completionRate: 0.423,\n      createdDate: '2026-06-01',\n      updatedDateTime: '2026-10-25T18:40:11',\n      creatorId: 'geo_dev',\n      creatorName: '강감찬',\n    },\n    {\n      id: 4,\n      layerName: '등고선 (Contour)',\n      epsg: 'EPSG:54032',\n      featureCount: 512000,\n      completionRate: 1.0,\n      createdDate: '2026-01-10',\n      updatedDateTime: '2026-09-30T11:05:00',\n      creatorId: '',\n      creatorName: '',\n    },\n  ]}\n  className=\"h-64 w-full\"\n  onRowClick={fn()}\n  onSelectedRowChange={fn()}\n  onSelectedRowsChange={fn()}\n/>;",
+          "template": [
+            "const ControlledSelection = () => <ControlledSelectionDemo",
+            {
+              "kind": "attr",
+              "arg": "selectable",
+              "text": "\n  selectable={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "multiSelect",
+              "text": "\n  multiSelect={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "striped",
+              "text": "\n  striped={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "virtualize",
+              "text": "\n  virtualize",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "columns",
+              "text": "\n  columns={[\n    {\n      key: 'id',\n      name: 'ID',\n      width: 60,\n      sortable: true,\n    },\n    {\n      key: 'layerName',\n      name: '레이어명',\n      width: 180,\n      sortable: true,\n    },\n    {\n      key: 'epsg',\n      name: '좌표계',\n      width: 110,\n      sortable: true,\n    },\n    {\n      key: 'featureCount',\n      name: '피처 수',\n      width: 100,\n      sortable: true,\n      renderCell: textFormatter,\n    },\n    {\n      key: 'completionRate',\n      name: '진척률',\n      width: 90,\n      sortable: true,\n      renderCell: rateFormatter,\n    },\n    {\n      key: 'createdDate',\n      name: '생성일자',\n      width: 110,\n      sortable: true,\n      renderCell: dateFormatter,\n    },\n    {\n      key: 'updatedDateTime',\n      name: '최근 수정일시',\n      width: 160,\n      sortable: true,\n      renderCell: dateTimeFormatter,\n    },\n    {\n      key: 'creatorId',\n      name: '작성자',\n      width: 130,\n      renderCell: userIdFormatter('creatorName'),\n    },\n  ]}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "rows",
+              "text": "\n  rows={[\n    {\n      id: 1,\n      layerName: '건물 폴리곤 (Building)',\n      epsg: EPSG_5179,\n      featureCount: 142500,\n      completionRate: 0.985,\n      createdDate: '2026-03-15',\n      updatedDateTime: '2026-10-12T14:32:00',\n      creatorId: 'gis_admin',\n      creatorName: '홍길동',\n    },\n    {\n      id: 2,\n      layerName: '도로 중심선 (Road)',\n      epsg: EPSG_5179,\n      featureCount: 89400,\n      completionRate: 0.85,\n      createdDate: '2026-04-20',\n      updatedDateTime: '2026-10-18T09:15:20',\n      creatorId: 'osm_mapper',\n      creatorName: '이순신',\n    },\n    {\n      id: 3,\n      layerName: '지하시설물 관로 (Pipe)',\n      epsg: EPSG_4326,\n      featureCount: 23100,\n      completionRate: 0.423,\n      createdDate: '2026-06-01',\n      updatedDateTime: '2026-10-25T18:40:11',\n      creatorId: 'geo_dev',\n      creatorName: '강감찬',\n    },\n    {\n      id: 4,\n      layerName: '등고선 (Contour)',\n      epsg: 'EPSG:54032',\n      featureCount: 512000,\n      completionRate: 1.0,\n      createdDate: '2026-01-10',\n      updatedDateTime: '2026-09-30T11:05:00',\n      creatorId: '',\n      creatorName: '',\n    },\n  ]}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n  className=\"h-64 w-full\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onRowClick",
+              "text": "\n  onRowClick={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onSelectedRowChange",
+              "text": "\n  onSelectedRowChange={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onSelectedRowsChange",
+              "text": "\n  onSelectedRowsChange={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "selectable",
+                "multiSelect",
+                "striped",
+                "virtualize",
+                "columns",
+                "rows",
+                "className",
+                "onRowClick",
+                "onSelectedRowChange",
+                "onSelectedRowsChange"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ],
+          "warning": "Incomplete snippet: `EPSG_5179`, `EPSG_4326` could not be resolved statically."
+        },
+        "components-datagrid--empty-rows": {
+          "id": "components-datagrid--empty-rows",
+          "name": "Empty Rows",
+          "snippet": "const EmptyRows = () => <DataGrid<LayerRecord>\n  selectable={false} multiSelect={false} striped={false} virtualize className=\"h-64 w-full\" onRowClick={fn()} onSelectedRowChange={fn()} onSelectedRowsChange={fn()}\n  columns={sampleColumns}\n  rows={[]}\n  onRowsChange={undefined}\n  emptyRows={\n    <div className=\"col-span-full flex h-36 flex-col items-center justify-center gap-1 place-self-center text-neutral-400\">\n      <span className=\"text-sm font-semibold\">데이터가 없습니다.</span>\n    </div>\n  }\n/>;",
+          "template": [
+            "const EmptyRows = () => <DataGrid<LayerRecord>",
+            {
+              "kind": "attr",
+              "arg": "selectable",
+              "text": "\n  selectable={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "multiSelect",
+              "text": " multiSelect={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "striped",
+              "text": " striped={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "virtualize",
+              "text": " virtualize",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": " className=\"h-64 w-full\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onRowClick",
+              "text": " onRowClick={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onSelectedRowChange",
+              "text": " onSelectedRowChange={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onSelectedRowsChange",
+              "text": " onSelectedRowsChange={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "columns",
+                "rows",
+                "onRowsChange",
+                "emptyRows",
+                "selectable",
+                "multiSelect",
+                "striped",
+                "virtualize",
+                "className",
+                "onRowClick",
+                "onSelectedRowChange",
+                "onSelectedRowsChange"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n  columns={sampleColumns}\n  rows={[]}\n  onRowsChange={undefined}\n  emptyRows={\n    <div className=\"col-span-full flex h-36 flex-col items-center justify-center gap-1 place-self-center text-neutral-400\">\n      <span className=\"text-sm font-semibold\">데이터가 없습니다.</span>\n    </div>\n  }\n/>;"
+          ],
+          "warning": "Incomplete snippet: `EPSG_5179`, `EPSG_4326` could not be resolved statically."
+        },
+        "components-datagrid--edge-branches-and-select-column": {
+          "id": "components-datagrid--edge-branches-and-select-column",
+          "name": "Edge Branches And Select Column",
+          "snippet": "const EdgeBranchesAndSelectColumn = () => <EdgeBranchesDemo />;",
+          "template": [
+            "const EdgeBranchesAndSelectColumn = () => <EdgeBranchesDemo />;"
+          ],
+          "warning": "Incomplete snippet: `EPSG_5179`, `EPSG_4326` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

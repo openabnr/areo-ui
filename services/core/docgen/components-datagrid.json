@@ -1,0 +1,764 @@
+{
+  "components": {
+    "components-datagrid": {
+      "id": "components-datagrid",
+      "path": "./src/components/DataGrid.stories.tsx",
+      "name": "DataGrid as ComponentType<DataGridProps<LayerRecord>>",
+      "description": "대용량 데이터 렌더링 및 행 선택·정렬을 지원하는 데이터 그리드 컴포넌트",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "DataGrid",
+        "exportName": "DataGrid",
+        "filePath": "src/components/DataGrid.tsx",
+        "props": {
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DataGridProps",
+              "fileName": "src/components/DataGrid.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DataGridProps",
+                "fileName": "src/components/DataGrid.tsx"
+              }
+            ]
+          },
+          "columns": {
+            "name": "columns",
+            "required": true,
+            "type": {
+              "name": "DataGridColumn<LayerRecord>[]",
+              "element": {
+                "name": "DataGridColumn<LayerRecord>"
+              }
+            },
+            "description": "그리드 컬럼 정의 배열",
+            "defaultValue": null,
+            "parent": {
+              "name": "DataGridProps",
+              "fileName": "src/components/DataGrid.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DataGridProps",
+                "fileName": "src/components/DataGrid.tsx"
+              }
+            ]
+          },
+          "rows": {
+            "name": "rows",
+            "required": true,
+            "type": {
+              "name": "LayerRecord[]",
+              "element": {
+                "name": "LayerRecord"
+              }
+            },
+            "description": "렌더링할 행 데이터 배열",
+            "defaultValue": null,
+            "parent": {
+              "name": "DataGridProps",
+              "fileName": "src/components/DataGrid.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DataGridProps",
+                "fileName": "src/components/DataGrid.tsx"
+              }
+            ]
+          },
+          "rowKeyGetter": {
+            "name": "rowKeyGetter",
+            "required": false,
+            "type": {
+              "name": "(row: LayerRecord) => Key"
+            },
+            "description": "각 행의 고유 식별자(Key)를 반환하는 함수 (기본값: row.fid ?? row.id)",
+            "defaultValue": {
+              "value": "defaultRowKeyGetter"
+            },
+            "parent": {
+              "name": "DataGridProps",
+              "fileName": "src/components/DataGrid.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DataGridProps",
+                "fileName": "src/components/DataGrid.tsx"
+              }
+            ]
+          },
+          "selectable": {
+            "name": "selectable",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "행 선택 기능(체크박스/클릭 선택) 활성화 여부 (기본값: true)",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "DataGridProps",
+              "fileName": "src/components/DataGrid.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DataGridProps",
+                "fileName": "src/components/DataGrid.tsx"
+              }
+            ]
+          },
+          "multiSelect": {
+            "name": "multiSelect",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Ctrl/Shift 키 조합 다중 행 선택 허용 여부 (selectable이 true일 때 유효)",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "DataGridProps",
+              "fileName": "src/components/DataGrid.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DataGridProps",
+                "fileName": "src/components/DataGrid.tsx"
+              }
+            ]
+          },
+          "striped": {
+            "name": "striped",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "짝수/홀수 행 배경색 교차(줄무늬) 표시 여부",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "DataGridProps",
+              "fileName": "src/components/DataGrid.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DataGridProps",
+                "fileName": "src/components/DataGrid.tsx"
+              }
+            ]
+          },
+          "selectedRows": {
+            "name": "selectedRows",
+            "required": false,
+            "type": {
+              "name": "ReadonlySet<Key>"
+            },
+            "description": "외부에서 선택된 행 키 집합을 제어할 때 사용 (Controlled)",
+            "defaultValue": null,
+            "parent": {
+              "name": "DataGridProps",
+              "fileName": "src/components/DataGrid.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DataGridProps",
+                "fileName": "src/components/DataGrid.tsx"
+              }
+            ]
+          },
+          "onSelectedRowsChange": {
+            "name": "onSelectedRowsChange",
+            "required": false,
+            "type": {
+              "name": "(selectedRows: Set<Key>) => void"
+            },
+            "description": "선택된 행 키 집합 변경 시 호출되는 콜백",
+            "defaultValue": null,
+            "parent": {
+              "name": "DataGridProps",
+              "fileName": "src/components/DataGrid.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DataGridProps",
+                "fileName": "src/components/DataGrid.tsx"
+              }
+            ]
+          },
+          "onRowClick": {
+            "name": "onRowClick",
+            "required": false,
+            "type": {
+              "name": "(key: Key, row?: LayerRecord | undefined) => void"
+            },
+            "description": "행 클릭 시 호출되는 콜백",
+            "defaultValue": null,
+            "parent": {
+              "name": "DataGridProps",
+              "fileName": "src/components/DataGrid.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DataGridProps",
+                "fileName": "src/components/DataGrid.tsx"
+              }
+            ]
+          },
+          "onSelectedRowChange": {
+            "name": "onSelectedRowChange",
+            "required": false,
+            "type": {
+              "name": "(key: Key, row?: LayerRecord | undefined) => void"
+            },
+            "description": "단일 선택 행 변경 시 호출되는 콜백",
+            "defaultValue": null,
+            "parent": {
+              "name": "DataGridProps",
+              "fileName": "src/components/DataGrid.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DataGridProps",
+                "fileName": "src/components/DataGrid.tsx"
+              }
+            ]
+          },
+          "emptyRows": {
+            "name": "emptyRows",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "데이터가 없을 때 표시할 빈 상태 UI",
+            "defaultValue": null,
+            "parent": {
+              "name": "DataGridProps",
+              "fileName": "src/components/DataGrid.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DataGridProps",
+                "fileName": "src/components/DataGrid.tsx"
+              }
+            ]
+          },
+          "virtualize": {
+            "name": "virtualize",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "대용량 데이터 가상 스크롤(Virtualization) 활성화 여부 (기본값: true)",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "DataGridProps",
+              "fileName": "src/components/DataGrid.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DataGridProps",
+                "fileName": "src/components/DataGrid.tsx"
+              }
+            ]
+          },
+          "onSortColumnsChange": {
+            "name": "onSortColumnsChange",
+            "required": false,
+            "type": {
+              "name": "(sortColumns: SortColumn[]) => void"
+            },
+            "description": "컬럼 정렬 상태 변경 시 호출되는 콜백",
+            "defaultValue": null,
+            "parent": {
+              "name": "DataGridProps",
+              "fileName": "src/components/DataGrid.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DataGridProps",
+                "fileName": "src/components/DataGrid.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Maybe<Ref<DataGridHandle>>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DataGridProps",
+              "fileName": "node_modules/react-data-grid/lib/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "DataGridProps",
+                "fileName": "node_modules/react-data-grid/lib/index.d.ts"
+              }
+            ]
+          },
+          "onRowsChange": {
+            "name": "onRowsChange",
+            "required": false,
+            "type": {
+              "name": "Maybe<(rows: NoInfer<LayerRecord>[], data: RowsChangeData<NoInfer<LayerRecord>, unknown>) => void>"
+            },
+            "description": "Callback triggered when rows are changed",
+            "defaultValue": null,
+            "parent": {
+              "name": "DataGridProps",
+              "fileName": "node_modules/react-data-grid/lib/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "DataGridProps",
+                "fileName": "node_modules/react-data-grid/lib/index.d.ts"
+              }
+            ]
+          },
+          "rowHeight": {
+            "name": "rowHeight",
+            "required": false,
+            "type": {
+              "name": "Maybe<number | ((row: NoInfer<LayerRecord>) => number)>"
+            },
+            "description": "Height of each row in pixels",
+            "defaultValue": {
+              "value": "35"
+            },
+            "parent": {
+              "name": "DataGridProps",
+              "fileName": "node_modules/react-data-grid/lib/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "DataGridProps",
+                "fileName": "node_modules/react-data-grid/lib/index.d.ts"
+              }
+            ]
+          },
+          "headerRowHeight": {
+            "name": "headerRowHeight",
+            "required": false,
+            "type": {
+              "name": "Maybe<number>"
+            },
+            "description": "Height of the header row in pixels",
+            "defaultValue": {
+              "value": "35"
+            },
+            "parent": {
+              "name": "DataGridProps",
+              "fileName": "node_modules/react-data-grid/lib/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "DataGridProps",
+                "fileName": "node_modules/react-data-grid/lib/index.d.ts"
+              }
+            ]
+          },
+          "sortColumns": {
+            "name": "sortColumns",
+            "required": false,
+            "type": {
+              "name": "Maybe<readonly SortColumn[]>",
+              "element": {
+                "name": "SortColumn"
+              }
+            },
+            "description": "An array of sorted columns",
+            "defaultValue": null,
+            "parent": {
+              "name": "DataGridProps",
+              "fileName": "node_modules/react-data-grid/lib/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "DataGridProps",
+                "fileName": "node_modules/react-data-grid/lib/index.d.ts"
+              }
+            ]
+          },
+          "onCellKeyDown": {
+            "name": "onCellKeyDown",
+            "required": false,
+            "type": {
+              "name": "Maybe<(args: CellKeyDownArgs<NoInfer<LayerRecord>, unknown>, event: CellKeyboardEvent) => void>"
+            },
+            "description": "Callback triggered when a key is pressed in a cell",
+            "defaultValue": null,
+            "parent": {
+              "name": "DataGridProps",
+              "fileName": "node_modules/react-data-grid/lib/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "DataGridProps",
+                "fileName": "node_modules/react-data-grid/lib/index.d.ts"
+              }
+            ]
+          },
+          "rowClass": {
+            "name": "rowClass",
+            "required": false,
+            "type": {
+              "name": "Maybe<(row: NoInfer<LayerRecord>, rowIdx: number) => Maybe<string>>"
+            },
+            "description": "Function to apply custom class names to rows",
+            "defaultValue": null,
+            "parent": {
+              "name": "DataGridProps",
+              "fileName": "node_modules/react-data-grid/lib/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "DataGridProps",
+                "fileName": "node_modules/react-data-grid/lib/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "columns": {
+          "name": "columns",
+          "description": "그리드 컬럼 정의 배열",
+          "type": {
+            "required": true,
+            "raw": "DataGridColumn<LayerRecord>[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "DataGridColumn<LayerRecord>"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "DataGridColumn<LayerRecord>[]"
+            }
+          }
+        },
+        "rows": {
+          "name": "rows",
+          "description": "렌더링할 행 데이터 배열",
+          "type": {
+            "required": true,
+            "raw": "LayerRecord[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "LayerRecord"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "LayerRecord[]"
+            }
+          }
+        },
+        "rowKeyGetter": {
+          "name": "rowKeyGetter",
+          "description": "각 행의 고유 식별자(Key)를 반환하는 함수 (기본값: row.fid ?? row.id)",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(row: LayerRecord) => Key"
+          },
+          "table": {
+            "type": {
+              "summary": "(row: LayerRecord) => Key"
+            },
+            "defaultValue": {
+              "summary": "defaultRowKeyGetter"
+            }
+          }
+        },
+        "selectable": {
+          "name": "selectable",
+          "description": "행 선택 기능(체크박스/클릭 선택) 활성화 여부 (기본값: true)",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "multiSelect": {
+          "name": "multiSelect",
+          "description": "Ctrl/Shift 키 조합 다중 행 선택 허용 여부 (selectable이 true일 때 유효)",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "striped": {
+          "name": "striped",
+          "description": "짝수/홀수 행 배경색 교차(줄무늬) 표시 여부",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "selectedRows": {
+          "name": "selectedRows",
+          "description": "외부에서 선택된 행 키 집합을 제어할 때 사용 (Controlled)",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReadonlySet<Key>"
+          },
+          "table": {
+            "type": {
+              "summary": "ReadonlySet<Key>"
+            }
+          }
+        },
+        "onSelectedRowsChange": {
+          "name": "onSelectedRowsChange",
+          "description": "선택된 행 키 집합 변경 시 호출되는 콜백",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(selectedRows: Set<Key>) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(selectedRows: Set<Key>) => void"
+            }
+          }
+        },
+        "onRowClick": {
+          "name": "onRowClick",
+          "description": "행 클릭 시 호출되는 콜백",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(key: Key, row?: LayerRecord | undefined) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(key: Key, row?: LayerRecord | undefined) => void"
+            }
+          }
+        },
+        "onSelectedRowChange": {
+          "name": "onSelectedRowChange",
+          "description": "단일 선택 행 변경 시 호출되는 콜백",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(key: Key, row?: LayerRecord | undefined) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(key: Key, row?: LayerRecord | undefined) => void"
+            }
+          }
+        },
+        "emptyRows": {
+          "name": "emptyRows",
+          "description": "데이터가 없을 때 표시할 빈 상태 UI",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "virtualize": {
+          "name": "virtualize",
+          "description": "대용량 데이터 가상 스크롤(Virtualization) 활성화 여부 (기본값: true)",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "onSortColumnsChange": {
+          "name": "onSortColumnsChange",
+          "description": "컬럼 정렬 상태 변경 시 호출되는 콜백",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(sortColumns: SortColumn[]) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(sortColumns: SortColumn[]) => void"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Maybe<Ref<DataGridHandle>>"
+          },
+          "table": {
+            "type": {
+              "summary": "Maybe<Ref<DataGridHandle>>"
+            }
+          }
+        },
+        "onRowsChange": {
+          "name": "onRowsChange",
+          "description": "Callback triggered when rows are changed",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Maybe<(rows: NoInfer<LayerRecord>[], data: RowsChangeData<NoInfer<LayerRecord>, unknown>) => void>"
+          },
+          "table": {
+            "type": {
+              "summary": "Maybe<(rows: NoInfer<LayerRecord>[], data: RowsChangeData<NoInfer<LayerRecord>, unknown>) => void>"
+            }
+          }
+        },
+        "rowHeight": {
+          "name": "rowHeight",
+          "description": "Height of each row in pixels",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Maybe<number | ((row: NoInfer<LayerRecord>) => number)>"
+          },
+          "table": {
+            "type": {
+              "summary": "Maybe<number | ((row: NoInfer<LayerRecord>) => number)>"
+            },
+            "defaultValue": {
+              "summary": "35"
+            }
+          }
+        },
+        "headerRowHeight": {
+          "name": "headerRowHeight",
+          "description": "Height of the header row in pixels",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Maybe<number>"
+          },
+          "table": {
+            "type": {
+              "summary": "Maybe<number>"
+            },
+            "defaultValue": {
+              "summary": "35"
+            }
+          }
+        },
+        "sortColumns": {
+          "name": "sortColumns",
+          "description": "An array of sorted columns",
+          "type": {
+            "required": false,
+            "raw": "Maybe<readonly SortColumn[]>",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "SortColumn"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "Maybe<readonly SortColumn[]>"
+            }
+          }
+        },
+        "onCellKeyDown": {
+          "name": "onCellKeyDown",
+          "description": "Callback triggered when a key is pressed in a cell",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Maybe<(args: CellKeyDownArgs<NoInfer<LayerRecord>, unknown>, event: CellKeyboardEvent) => void>"
+          },
+          "table": {
+            "type": {
+              "summary": "Maybe<(args: CellKeyDownArgs<NoInfer<LayerRecord>, unknown>, event: CellKeyboardEvent) => void>"
+            }
+          }
+        },
+        "rowClass": {
+          "name": "rowClass",
+          "description": "Function to apply custom class names to rows",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Maybe<(row: NoInfer<LayerRecord>, rowIdx: number) => Maybe<string>>"
+          },
+          "table": {
+            "type": {
+              "summary": "Maybe<(row: NoInfer<LayerRecord>, rowIdx: number) => Maybe<string>>"
+            }
+          }
+        }
+      }
+    }
+  }
+}

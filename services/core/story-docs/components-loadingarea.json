@@ -1,0 +1,33 @@
+{
+  "components": {
+    "components-loadingarea": {
+      "id": "components-loadingarea",
+      "name": "LoadingArea",
+      "path": "./src/components/LoadingArea.stories.tsx",
+      "import": "import { CircularProgress, LoadingArea } from '@openabnr/areo-ui';",
+      "stories": {
+        "components-loadingarea--default": {
+          "id": "components-loadingarea--default",
+          "name": "Default",
+          "snippet": "const Default = () => <div className=\"relative h-40 w-64 border border-secondary-border bg-white p-4\">\n  <p className=\"text-xs text-muted-foreground\">배경 콘텐츠 영역</p>\n  <LoadingArea data-testid=\"loading-area\">\n    <CircularProgress />\n    <span className=\"mt-2 text-xs font-medium text-secondary-foreground\">\n      데이터 불러오는 중...\n    </span>\n  </LoadingArea>\n</div>;",
+          "template": [
+            "const Default = () => <div className=\"relative h-40 w-64 border border-secondary-border bg-white p-4\">\n  <p className=\"text-xs text-muted-foreground\">배경 콘텐츠 영역</p>\n  <LoadingArea",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data-testid",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " data-testid=\"loading-area\">\n    <CircularProgress />\n    <span className=\"mt-2 text-xs font-medium text-secondary-foreground\">\n      데이터 불러오는 중...\n    </span>\n  </LoadingArea>\n</div>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

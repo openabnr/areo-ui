@@ -1,0 +1,929 @@
+{
+  "components": {
+    "layout-dockpanel": {
+      "id": "layout-dockpanel",
+      "path": "./src/components/DockPanel.stories.tsx",
+      "name": "DockPanel",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "DockPanel",
+        "exportName": "DockPanel",
+        "filePath": "src/components/DockPanel.tsx",
+        "props": {
+          "allowPopout": {
+            "name": "allowPopout",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "패널 헤더에 새 브라우저 창 분리(Popout) 버튼 허용 여부",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "DockPanelProps",
+              "fileName": "src/components/DockPanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DockPanelProps",
+                "fileName": "src/components/DockPanel.tsx"
+              }
+            ]
+          },
+          "windowTitle": {
+            "name": "windowTitle",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "팝아웃 분리 시 새 브라우저 창의 제목",
+            "defaultValue": {
+              "value": "'Dock Window'"
+            },
+            "parent": {
+              "name": "DockPanelProps",
+              "fileName": "src/components/DockPanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DockPanelProps",
+                "fileName": "src/components/DockPanel.tsx"
+              }
+            ]
+          },
+          "isPoppedOut": {
+            "name": "isPoppedOut",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "현재 별도 창으로 분리(Popout)되어 있는지 여부 (Controlled)",
+            "defaultValue": null,
+            "parent": {
+              "name": "DockPanelProps",
+              "fileName": "src/components/DockPanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DockPanelProps",
+                "fileName": "src/components/DockPanel.tsx"
+              }
+            ]
+          },
+          "initialPopoutFeatures": {
+            "name": "initialPopoutFeatures",
+            "required": false,
+            "type": {
+              "name": "WindowFeatures | null | undefined"
+            },
+            "description": "팝아웃 창 생성 시 적용할 초기 창 크기/위치 옵션",
+            "defaultValue": null,
+            "parent": {
+              "name": "DockPanelProps",
+              "fileName": "src/components/DockPanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DockPanelProps",
+                "fileName": "src/components/DockPanel.tsx"
+              }
+            ]
+          },
+          "onPopoutFeaturesChange": {
+            "name": "onPopoutFeaturesChange",
+            "required": false,
+            "type": {
+              "name": "(features: WindowFeatures) => void"
+            },
+            "description": "팝아웃 창 이동/리사이즈로 위치·크기가 변경될 때 호출되는 콜백",
+            "defaultValue": null,
+            "parent": {
+              "name": "DockPanelProps",
+              "fileName": "src/components/DockPanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DockPanelProps",
+                "fileName": "src/components/DockPanel.tsx"
+              }
+            ]
+          },
+          "onPopoutChange": {
+            "name": "onPopoutChange",
+            "required": false,
+            "type": {
+              "name": "(popped: boolean) => void"
+            },
+            "description": "팝아웃 분리/복귀 상태 변경 시 호출되는 콜백",
+            "defaultValue": null,
+            "parent": {
+              "name": "DockPanelProps",
+              "fileName": "src/components/DockPanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DockPanelProps",
+                "fileName": "src/components/DockPanel.tsx"
+              }
+            ]
+          },
+          "onPopoutBlock": {
+            "name": "onPopoutBlock",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "브라우저 팝업 차단으로 새 창 열기에 실패했을 때 호출되는 콜백",
+            "defaultValue": null,
+            "parent": {
+              "name": "DockPanelProps",
+              "fileName": "src/components/DockPanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DockPanelProps",
+                "fileName": "src/components/DockPanel.tsx"
+              }
+            ]
+          },
+          "onWindowClose": {
+            "name": "onWindowClose",
+            "required": false,
+            "type": {
+              "name": "(features: WindowFeatures) => void"
+            },
+            "description": "분리된 팝아웃 창이 닫힐 때 마지막 창 위치·크기와 함께 호출되는 콜백",
+            "defaultValue": null,
+            "parent": {
+              "name": "DockPanelProps",
+              "fileName": "src/components/DockPanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DockPanelProps",
+                "fileName": "src/components/DockPanel.tsx"
+              }
+            ]
+          },
+          "registerPopoutTrigger": {
+            "name": "registerPopoutTrigger",
+            "required": false,
+            "type": {
+              "name": "(triggerFn: () => void) => void"
+            },
+            "description": "외부 버튼 등에서 프로그래밍 방식으로 팝아웃을 실행할 트리거 함수를 등록하는 콜백",
+            "defaultValue": null,
+            "parent": {
+              "name": "DockPanelProps",
+              "fileName": "src/components/DockPanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DockPanelProps",
+                "fileName": "src/components/DockPanel.tsx"
+              }
+            ]
+          },
+          "popoutPlaceholder": {
+            "name": "popoutPlaceholder",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "팝아웃 상태일 때 기존 도킹 영역에 대신 표시할 안내 UI",
+            "defaultValue": null,
+            "parent": {
+              "name": "DockPanelProps",
+              "fileName": "src/components/DockPanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DockPanelProps",
+                "fileName": "src/components/DockPanel.tsx"
+              }
+            ]
+          },
+          "showPlaceholderOnPopout": {
+            "name": "showPlaceholderOnPopout",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "팝아웃 상태일 때 기존 도킹 영역에 플레이스홀더를 유지할지 여부 (false면 영역 축소)",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "DockPanelProps",
+              "fileName": "src/components/DockPanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DockPanelProps",
+                "fileName": "src/components/DockPanel.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ResizablePanelProps",
+              "fileName": "src/components/ResizablePanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ResizablePanelProps",
+                "fileName": "src/components/ResizablePanel.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ResizablePanelProps",
+              "fileName": "src/components/ResizablePanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ResizablePanelProps",
+                "fileName": "src/components/ResizablePanel.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ResizablePanelProps",
+              "fileName": "src/components/ResizablePanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ResizablePanelProps",
+                "fileName": "src/components/ResizablePanel.tsx"
+              }
+            ]
+          },
+          "defaultWidth": {
+            "name": "defaultWidth",
+            "required": false,
+            "type": {
+              "name": "SizeValue | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ResizablePanelProps",
+              "fileName": "src/components/ResizablePanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ResizablePanelProps",
+                "fileName": "src/components/ResizablePanel.tsx"
+              }
+            ]
+          },
+          "defaultHeight": {
+            "name": "defaultHeight",
+            "required": false,
+            "type": {
+              "name": "SizeValue | undefined"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'100%'"
+            },
+            "parent": {
+              "name": "ResizablePanelProps",
+              "fileName": "src/components/ResizablePanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ResizablePanelProps",
+                "fileName": "src/components/ResizablePanel.tsx"
+              }
+            ]
+          },
+          "minWidth": {
+            "name": "minWidth",
+            "required": false,
+            "type": {
+              "name": "SizeValue | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ResizablePanelProps",
+              "fileName": "src/components/ResizablePanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ResizablePanelProps",
+                "fileName": "src/components/ResizablePanel.tsx"
+              }
+            ]
+          },
+          "maxWidth": {
+            "name": "maxWidth",
+            "required": false,
+            "type": {
+              "name": "SizeValue | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ResizablePanelProps",
+              "fileName": "src/components/ResizablePanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ResizablePanelProps",
+                "fileName": "src/components/ResizablePanel.tsx"
+              }
+            ]
+          },
+          "minHeight": {
+            "name": "minHeight",
+            "required": false,
+            "type": {
+              "name": "SizeValue | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ResizablePanelProps",
+              "fileName": "src/components/ResizablePanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ResizablePanelProps",
+                "fileName": "src/components/ResizablePanel.tsx"
+              }
+            ]
+          },
+          "maxHeight": {
+            "name": "maxHeight",
+            "required": false,
+            "type": {
+              "name": "SizeValue | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ResizablePanelProps",
+              "fileName": "src/components/ResizablePanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ResizablePanelProps",
+                "fileName": "src/components/ResizablePanel.tsx"
+              }
+            ]
+          },
+          "resizable": {
+            "name": "resizable",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "패널 경계선 드래그 리사이즈 활성화 여부",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "ResizablePanelProps",
+              "fileName": "src/components/ResizablePanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ResizablePanelProps",
+                "fileName": "src/components/ResizablePanel.tsx"
+              }
+            ]
+          },
+          "resizeDirections": {
+            "name": "resizeDirections",
+            "required": false,
+            "type": {
+              "name": "Enable"
+            },
+            "description": "리사이즈를 허용할 방향(top, right, bottom, left 등) 설정",
+            "defaultValue": null,
+            "parent": {
+              "name": "ResizablePanelProps",
+              "fileName": "src/components/ResizablePanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ResizablePanelProps",
+                "fileName": "src/components/ResizablePanel.tsx"
+              }
+            ]
+          },
+          "resizeHandleClasses": {
+            "name": "resizeHandleClasses",
+            "required": false,
+            "type": {
+              "name": "HandleClassName"
+            },
+            "description": "리사이즈 핸들 방향별 커스텀 CSS 클래스 맵",
+            "defaultValue": null,
+            "parent": {
+              "name": "ResizablePanelProps",
+              "fileName": "src/components/ResizablePanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ResizablePanelProps",
+                "fileName": "src/components/ResizablePanel.tsx"
+              }
+            ]
+          },
+          "onResizeStart": {
+            "name": "onResizeStart",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ResizablePanelProps",
+              "fileName": "src/components/ResizablePanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ResizablePanelProps",
+                "fileName": "src/components/ResizablePanel.tsx"
+              }
+            ]
+          },
+          "onResize": {
+            "name": "onResize",
+            "required": false,
+            "type": {
+              "name": "(width: number, height: number) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ResizablePanelProps",
+              "fileName": "src/components/ResizablePanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ResizablePanelProps",
+                "fileName": "src/components/ResizablePanel.tsx"
+              }
+            ]
+          },
+          "onResizeStop": {
+            "name": "onResizeStop",
+            "required": false,
+            "type": {
+              "name": "(width: number, height: number) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ResizablePanelProps",
+              "fileName": "src/components/ResizablePanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ResizablePanelProps",
+                "fileName": "src/components/ResizablePanel.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLDivElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ResizablePanelProps",
+              "fileName": "src/components/ResizablePanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ResizablePanelProps",
+                "fileName": "src/components/ResizablePanel.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "allowPopout": {
+          "name": "allowPopout",
+          "description": "패널 헤더에 새 브라우저 창 분리(Popout) 버튼 허용 여부",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "windowTitle": {
+          "name": "windowTitle",
+          "description": "팝아웃 분리 시 새 브라우저 창의 제목",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Dock Window'"
+            }
+          }
+        },
+        "isPoppedOut": {
+          "name": "isPoppedOut",
+          "description": "현재 별도 창으로 분리(Popout)되어 있는지 여부 (Controlled)",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "initialPopoutFeatures": {
+          "name": "initialPopoutFeatures",
+          "description": "팝아웃 창 생성 시 적용할 초기 창 크기/위치 옵션",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "WindowFeatures | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "WindowFeatures | null | undefined"
+            }
+          }
+        },
+        "onPopoutFeaturesChange": {
+          "name": "onPopoutFeaturesChange",
+          "description": "팝아웃 창 이동/리사이즈로 위치·크기가 변경될 때 호출되는 콜백",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(features: WindowFeatures) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(features: WindowFeatures) => void"
+            }
+          }
+        },
+        "onPopoutChange": {
+          "name": "onPopoutChange",
+          "description": "팝아웃 분리/복귀 상태 변경 시 호출되는 콜백",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(popped: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(popped: boolean) => void"
+            }
+          }
+        },
+        "onPopoutBlock": {
+          "name": "onPopoutBlock",
+          "description": "브라우저 팝업 차단으로 새 창 열기에 실패했을 때 호출되는 콜백",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onWindowClose": {
+          "name": "onWindowClose",
+          "description": "분리된 팝아웃 창이 닫힐 때 마지막 창 위치·크기와 함께 호출되는 콜백",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(features: WindowFeatures) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(features: WindowFeatures) => void"
+            }
+          }
+        },
+        "registerPopoutTrigger": {
+          "name": "registerPopoutTrigger",
+          "description": "외부 버튼 등에서 프로그래밍 방식으로 팝아웃을 실행할 트리거 함수를 등록하는 콜백",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(triggerFn: () => void) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(triggerFn: () => void) => void"
+            }
+          }
+        },
+        "popoutPlaceholder": {
+          "name": "popoutPlaceholder",
+          "description": "팝아웃 상태일 때 기존 도킹 영역에 대신 표시할 안내 UI",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "showPlaceholderOnPopout": {
+          "name": "showPlaceholderOnPopout",
+          "description": "팝아웃 상태일 때 기존 도킹 영역에 플레이스홀더를 유지할지 여부 (false면 영역 축소)",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "defaultWidth": {
+          "name": "defaultWidth",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "SizeValue | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "SizeValue | undefined"
+            }
+          }
+        },
+        "defaultHeight": {
+          "name": "defaultHeight",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "SizeValue | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "SizeValue | undefined"
+            },
+            "defaultValue": {
+              "summary": "'100%'"
+            }
+          }
+        },
+        "minWidth": {
+          "name": "minWidth",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "SizeValue | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "SizeValue | undefined"
+            }
+          }
+        },
+        "maxWidth": {
+          "name": "maxWidth",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "SizeValue | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "SizeValue | undefined"
+            }
+          }
+        },
+        "minHeight": {
+          "name": "minHeight",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "SizeValue | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "SizeValue | undefined"
+            }
+          }
+        },
+        "maxHeight": {
+          "name": "maxHeight",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "SizeValue | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "SizeValue | undefined"
+            }
+          }
+        },
+        "resizable": {
+          "name": "resizable",
+          "description": "패널 경계선 드래그 리사이즈 활성화 여부",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "resizeDirections": {
+          "name": "resizeDirections",
+          "description": "리사이즈를 허용할 방향(top, right, bottom, left 등) 설정",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Enable"
+          },
+          "table": {
+            "type": {
+              "summary": "Enable"
+            }
+          }
+        },
+        "resizeHandleClasses": {
+          "name": "resizeHandleClasses",
+          "description": "리사이즈 핸들 방향별 커스텀 CSS 클래스 맵",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "HandleClassName"
+          },
+          "table": {
+            "type": {
+              "summary": "HandleClassName"
+            }
+          }
+        },
+        "onResizeStart": {
+          "name": "onResizeStart",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onResize": {
+          "name": "onResize",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(width: number, height: number) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(width: number, height: number) => void"
+            }
+          }
+        },
+        "onResizeStop": {
+          "name": "onResizeStop",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(width: number, height: number) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(width: number, height: number) => void"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLDivElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLDivElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

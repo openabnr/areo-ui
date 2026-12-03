@@ -1,0 +1,181 @@
+{
+  "components": {
+    "components-fetchinginitializer": {
+      "id": "components-fetchinginitializer",
+      "name": "FetchingInitializer",
+      "path": "./src/components/FetchingInitializer.stories.tsx",
+      "import": "import { Button, FetchingInitializer } from '@openabnr/areo-ui';",
+      "stories": {
+        "components-fetchinginitializer--success": {
+          "id": "components-fetchinginitializer--success",
+          "name": "Success",
+          "snippet": "const Success = () => (\n  <FetchingInitializer\n    loadingDelay={50}\n    fetchRenderer={async () => {\n      await new Promise(resolve => setTimeout(resolve, 120));\n      return (\n        <div className=\"flex h-full flex-col items-center justify-center gap-2 text-center\">\n          <span className=\"text-2xl font-bold text-emerald-500\">✓</span>\n          <h3 className=\"font-semibold text-areo-foreground\">\n            데이터 로드 완료\n          </h3>\n          <p className=\"text-xs text-muted-foreground\">\n            비동기 컴포넌트가 성공적으로 렌더링되었습니다.\n          </p>\n        </div>\n      );\n    }}\n  />\n);",
+          "template": [
+            "const Success = () => (\n  <FetchingInitializer",
+            {
+              "kind": "attr",
+              "arg": "loadingDelay",
+              "text": "\n    loadingDelay={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fetchRenderer",
+              "text": "\n    fetchRenderer={async () => {\n      await new Promise(resolve => setTimeout(resolve, 120));\n      return (\n        <div className=\"flex h-full flex-col items-center justify-center gap-2 text-center\">\n          <span className=\"text-2xl font-bold text-emerald-500\">✓</span>\n          <h3 className=\"font-semibold text-areo-foreground\">\n            데이터 로드 완료\n          </h3>\n          <p className=\"text-xs text-muted-foreground\">\n            비동기 컴포넌트가 성공적으로 렌더링되었습니다.\n          </p>\n        </div>\n      );\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "loadingDelay",
+                "fetchRenderer"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-fetchinginitializer--fast-resolution-no-spinner": {
+          "id": "components-fetchinginitializer--fast-resolution-no-spinner",
+          "name": "Fast Resolution No Spinner",
+          "snippet": "const FastResolutionNoSpinner = () => (\n  <FetchingInitializer\n    loadingDelay={300}\n    fetchRenderer={async (): Promise<ReactNode> => {\n      await new Promise(resolve => setTimeout(resolve, 20));\n      return null;\n    }}\n  />\n);",
+          "template": [
+            "const FastResolutionNoSpinner = () => (\n  <FetchingInitializer",
+            {
+              "kind": "attr",
+              "arg": "loadingDelay",
+              "text": "\n    loadingDelay={300}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fetchRenderer",
+              "text": "\n    fetchRenderer={async (): Promise<ReactNode> => {\n      await new Promise(resolve => setTimeout(resolve, 20));\n      return null;\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "loadingDelay",
+                "fetchRenderer"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-fetchinginitializer--error-with-default-fallback": {
+          "id": "components-fetchinginitializer--error-with-default-fallback",
+          "name": "Error With Default Fallback",
+          "snippet": "const ErrorWithDefaultFallback = () => (\n  <FetchingInitializer\n    loadingDelay={50}\n    fetchRenderer={async () => {\n      await new Promise(resolve => setTimeout(resolve, 80));\n      throw new Error(\n        '네트워크 연결이 원활하지 않습니다 (503 Service Unavailable)',\n      );\n    }}\n  />\n);",
+          "template": [
+            "const ErrorWithDefaultFallback = () => (\n  <FetchingInitializer",
+            {
+              "kind": "attr",
+              "arg": "loadingDelay",
+              "text": "\n    loadingDelay={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fetchRenderer",
+              "text": "\n    fetchRenderer={async () => {\n      await new Promise(resolve => setTimeout(resolve, 80));\n      throw new Error(\n        '네트워크 연결이 원활하지 않습니다 (503 Service Unavailable)',\n      );\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "loadingDelay",
+                "fetchRenderer"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-fetchinginitializer--custom-error-fallback": {
+          "id": "components-fetchinginitializer--custom-error-fallback",
+          "name": "Custom Error Fallback",
+          "snippet": "const CustomErrorFallback = () => (\n  <FetchingInitializer\n    loadingDelay={50}\n    fetchRenderer={async () => {\n      await new Promise(resolve => setTimeout(resolve, 80));\n      throw new Error('인증 토큰이 만료되었습니다.');\n    }}\n    errorFallback={(retry, error) => {\n      const message = getErrorMessage(error);\n      return (\n        <div className=\"flex h-full flex-col items-center justify-center gap-3 p-4 text-center\">\n          <div className=\"rounded-full bg-destructive/10 p-2 text-destructive\">\n            ⚠️\n          </div>\n          <div className=\"text-xs font-semibold text-destructive\">\n            {message}\n          </div>\n          <p className=\"text-[11px] text-muted-foreground\">\n            사용자 정의 errorFallback 렌더러가 호출되었습니다.\n          </p>\n          <Button size=\"sm\" variant=\"outline-primary\" onClick={retry}>\n            재시도 수행\n          </Button>\n        </div>\n      );\n    }}\n  />\n);",
+          "template": [
+            "const CustomErrorFallback = () => (\n  <FetchingInitializer",
+            {
+              "kind": "attr",
+              "arg": "loadingDelay",
+              "text": "\n    loadingDelay={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fetchRenderer",
+              "text": "\n    fetchRenderer={async () => {\n      await new Promise(resolve => setTimeout(resolve, 80));\n      throw new Error('인증 토큰이 만료되었습니다.');\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "errorFallback",
+              "text": "\n    errorFallback={(retry, error) => {\n      const message = getErrorMessage(error);\n      return (\n        <div className=\"flex h-full flex-col items-center justify-center gap-3 p-4 text-center\">\n          <div className=\"rounded-full bg-destructive/10 p-2 text-destructive\">\n            ⚠️\n          </div>\n          <div className=\"text-xs font-semibold text-destructive\">\n            {message}\n          </div>\n          <p className=\"text-[11px] text-muted-foreground\">\n            사용자 정의 errorFallback 렌더러가 호출되었습니다.\n          </p>\n          <Button size=\"sm\" variant=\"outline-primary\" onClick={retry}>\n            재시도 수행\n          </Button>\n        </div>\n      );\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "loadingDelay",
+                "fetchRenderer",
+                "errorFallback"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `getErrorMessage` could not be resolved statically."
+        },
+        "components-fetchinginitializer--interactive-retry-success": {
+          "id": "components-fetchinginitializer--interactive-retry-success",
+          "name": "Interactive Retry Success",
+          "snippet": "const InteractiveRetrySuccess = () => <InteractiveRetryTestView\n  loadingDelay={300}\n  fetchRenderer={(): Promise<ReactNode> =>\n    Promise.resolve(<div>기본 콘텐츠</div>)}\n/>;",
+          "template": [
+            "const InteractiveRetrySuccess = () => <InteractiveRetryTestView",
+            {
+              "kind": "attr",
+              "arg": "loadingDelay",
+              "text": "\n  loadingDelay={300}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "fetchRenderer",
+              "text": "\n  fetchRenderer={(): Promise<ReactNode> =>\n    Promise.resolve(<div>기본 콘텐츠</div>)}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "loadingDelay",
+                "fetchRenderer"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

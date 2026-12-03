@@ -1,0 +1,200 @@
+{
+  "components": {
+    "components-checkbox": {
+      "id": "components-checkbox",
+      "name": "Checkbox",
+      "path": "./src/components/Checkbox.stories.tsx",
+      "import": "import { Checkbox } from '@openabnr/areo-ui';",
+      "stories": {
+        "components-checkbox--default": {
+          "id": "components-checkbox--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <Checkbox\n    size=\"md\"\n    indeterminate={false}\n    disabled={false}\n    defaultChecked={false}\n  >\n    동의합니다\n  </Checkbox>\n);",
+          "template": [
+            "const Default = () => (\n  <Checkbox",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"md\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "indeterminate",
+              "text": "\n    indeterminate={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultChecked",
+              "text": "\n    defaultChecked={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "indeterminate",
+                "disabled",
+                "defaultChecked",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    동의합니다",
+              "space": "\n    "
+            },
+            "\n  </Checkbox>\n);"
+          ]
+        },
+        "components-checkbox--checked": {
+          "id": "components-checkbox--checked",
+          "name": "Checked",
+          "snippet": "const Checked = () => (\n  <Checkbox size=\"md\" indeterminate={false} disabled={false} defaultChecked>\n    체크된 체크박스\n  </Checkbox>\n);",
+          "template": [
+            "const Checked = () => (\n  <Checkbox",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"md\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "indeterminate",
+              "text": " indeterminate={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultChecked",
+              "text": " defaultChecked",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "indeterminate",
+                "disabled",
+                "defaultChecked",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    체크된 체크박스",
+              "space": "\n    "
+            },
+            "\n  </Checkbox>\n);"
+          ]
+        },
+        "components-checkbox--indeterminate": {
+          "id": "components-checkbox--indeterminate",
+          "name": "Indeterminate",
+          "snippet": "const Indeterminate = () => (\n  <Checkbox size=\"md\" indeterminate disabled={false}>\n    일부 선택된 체크박스\n  </Checkbox>\n);",
+          "template": [
+            "const Indeterminate = () => (\n  <Checkbox",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"md\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "indeterminate",
+              "text": " indeterminate",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "indeterminate",
+                "disabled",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    일부 선택된 체크박스",
+              "space": "\n    "
+            },
+            "\n  </Checkbox>\n);"
+          ]
+        },
+        "components-checkbox--sizes": {
+          "id": "components-checkbox--sizes",
+          "name": "Sizes",
+          "snippet": "const Sizes = () => (\n  <div className=\"flex flex-col gap-3\">\n    <Checkbox size=\"sm\" defaultChecked>\n      Small 크기 (sm - 12px)\n    </Checkbox>\n    <Checkbox size=\"md\" defaultChecked>\n      Medium 크기 (md - 14px)\n    </Checkbox>\n    <Checkbox size=\"lg\" defaultChecked>\n      Large 크기 (lg - 16px)\n    </Checkbox>\n  </div>\n);",
+          "template": [
+            "const Sizes = () => (\n  <div className=\"flex flex-col gap-3\">\n    <Checkbox size=\"sm\" defaultChecked>\n      Small 크기 (sm - 12px)\n    </Checkbox>\n    <Checkbox size=\"md\" defaultChecked>\n      Medium 크기 (md - 14px)\n    </Checkbox>\n    <Checkbox size=\"lg\" defaultChecked>\n      Large 크기 (lg - 16px)\n    </Checkbox>\n  </div>\n);"
+          ]
+        },
+        "components-checkbox--disabled-and-read-only-states": {
+          "id": "components-checkbox--disabled-and-read-only-states",
+          "name": "Disabled And Read Only States",
+          "snippet": "const DisabledAndReadOnlyStates = () => (\n  <div className=\"flex flex-col gap-3\">\n    <Checkbox disabled>비활성화 (Unchecked)</Checkbox>\n    <Checkbox disabled defaultChecked>\n      비활성화 (Checked)\n    </Checkbox>\n    <Checkbox disabled indeterminate>\n      비활성화 (Indeterminate)\n    </Checkbox>\n    <Checkbox readOnly defaultChecked>\n      읽기 전용 (ReadOnly)\n    </Checkbox>\n  </div>\n);",
+          "template": [
+            "const DisabledAndReadOnlyStates = () => (\n  <div className=\"flex flex-col gap-3\">\n    <Checkbox disabled>비활성화 (Unchecked)</Checkbox>\n    <Checkbox disabled defaultChecked>\n      비활성화 (Checked)\n    </Checkbox>\n    <Checkbox disabled indeterminate>\n      비활성화 (Indeterminate)\n    </Checkbox>\n    <Checkbox readOnly defaultChecked>\n      읽기 전용 (ReadOnly)\n    </Checkbox>\n  </div>\n);"
+          ]
+        },
+        "components-checkbox--without-label": {
+          "id": "components-checkbox--without-label",
+          "name": "Without Label",
+          "snippet": "const WithoutLabel = () => (\n  <div className=\"flex items-center gap-3\">\n    <Checkbox aria-label=\"라벨 없음(undefined)\" />\n    <Checkbox aria-label=\"라벨 없음(null)\">{null}</Checkbox>\n    <Checkbox aria-label=\"라벨 없음(빈 문자열)\">{''}</Checkbox>\n    <Checkbox aria-label=\"라벨 없음(boolean)\">{false}</Checkbox>\n  </div>\n);",
+          "template": [
+            "const WithoutLabel = () => (\n  <div className=\"flex items-center gap-3\">\n    <Checkbox aria-label=\"라벨 없음(undefined)\" />\n    <Checkbox aria-label=\"라벨 없음(null)\">{null}</Checkbox>\n    <Checkbox aria-label=\"라벨 없음(빈 문자열)\">{''}</Checkbox>\n    <Checkbox aria-label=\"라벨 없음(boolean)\">{false}</Checkbox>\n  </div>\n);"
+          ]
+        },
+        "components-checkbox--select-all-example": {
+          "id": "components-checkbox--select-all-example",
+          "name": "Select All Example",
+          "snippet": "const SelectAllExample = function Render() {\n  const [checkedItems, setCheckedItems] = useState<boolean[]>([\n    true,\n    false,\n    false,\n  ]);\n\n  const totalCount = checkedItems.length;\n  const checkedCount = checkedItems.filter(Boolean).length;\n  const isAllChecked = checkedCount === totalCount;\n  const isIndeterminate = checkedCount > 0 && checkedCount < totalCount;\n\n  const handleParentChange = (checked: boolean) => {\n    setCheckedItems([checked, checked, checked]);\n  };\n\n  const handleChildChange = (index: number, checked: boolean) => {\n    const nextItems = [...checkedItems];\n    nextItems[index] = checked;\n    setCheckedItems(nextItems);\n  };\n\n  return (\n    <div className=\"flex flex-col gap-2 rounded-sm border border-secondary-border p-4\">\n      <Checkbox\n        checked={isAllChecked}\n        indeterminate={isIndeterminate}\n        onCheckedChange={handleParentChange}\n        className=\"font-bold\"\n      >\n        전체 동의\n      </Checkbox>\n      <div className=\"ml-5 flex flex-col gap-2 border-l border-secondary-border pt-1 pl-3\">\n        <Checkbox\n          checked={checkedItems[0]}\n          onCheckedChange={checked => handleChildChange(0, checked)}\n        >\n          서비스 이용약관 동의 (필수)\n        </Checkbox>\n        <Checkbox\n          checked={checkedItems[1]}\n          onCheckedChange={checked => handleChildChange(1, checked)}\n        >\n          개인정보 수집 및 이용 동의 (필수)\n        </Checkbox>\n        <Checkbox\n          checked={checkedItems[2]}\n          onCheckedChange={checked => handleChildChange(2, checked)}\n        >\n          마케팅 정보 수신 동의 (선택)\n        </Checkbox>\n      </div>\n    </div>\n  );\n};",
+          "template": [
+            "const SelectAllExample = function Render() {\n  const [checkedItems, setCheckedItems] = useState<boolean[]>([\n    true,\n    false,\n    false,\n  ]);\n\n  const totalCount = checkedItems.length;\n  const checkedCount = checkedItems.filter(Boolean).length;\n  const isAllChecked = checkedCount === totalCount;\n  const isIndeterminate = checkedCount > 0 && checkedCount < totalCount;\n\n  const handleParentChange = (checked: boolean) => {\n    setCheckedItems([checked, checked, checked]);\n  };\n\n  const handleChildChange = (index: number, checked: boolean) => {\n    const nextItems = [...checkedItems];\n    nextItems[index] = checked;\n    setCheckedItems(nextItems);\n  };\n\n  return (\n    <div className=\"flex flex-col gap-2 rounded-sm border border-secondary-border p-4\">\n      <Checkbox\n        checked={isAllChecked}\n        indeterminate={isIndeterminate}\n        onCheckedChange={handleParentChange}\n        className=\"font-bold\"\n      >\n        전체 동의\n      </Checkbox>\n      <div className=\"ml-5 flex flex-col gap-2 border-l border-secondary-border pt-1 pl-3\">\n        <Checkbox\n          checked={checkedItems[0]}\n          onCheckedChange={checked => handleChildChange(0, checked)}\n        >\n          서비스 이용약관 동의 (필수)\n        </Checkbox>\n        <Checkbox\n          checked={checkedItems[1]}\n          onCheckedChange={checked => handleChildChange(1, checked)}\n        >\n          개인정보 수집 및 이용 동의 (필수)\n        </Checkbox>\n        <Checkbox\n          checked={checkedItems[2]}\n          onCheckedChange={checked => handleChildChange(2, checked)}\n        >\n          마케팅 정보 수신 동의 (선택)\n        </Checkbox>\n      </div>\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

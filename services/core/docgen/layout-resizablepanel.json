@@ -1,0 +1,664 @@
+{
+  "components": {
+    "layout-resizablepanel": {
+      "id": "layout-resizablepanel",
+      "path": "./src/components/ResizablePanel.stories.tsx",
+      "name": "ResizablePanel",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ResizablePanel",
+        "exportName": "ResizablePanel",
+        "filePath": "src/components/ResizablePanel.tsx",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ResizablePanelProps",
+              "fileName": "src/components/ResizablePanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ResizablePanelProps",
+                "fileName": "src/components/ResizablePanel.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ResizablePanelProps",
+              "fileName": "src/components/ResizablePanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ResizablePanelProps",
+                "fileName": "src/components/ResizablePanel.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ResizablePanelProps",
+              "fileName": "src/components/ResizablePanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ResizablePanelProps",
+                "fileName": "src/components/ResizablePanel.tsx"
+              }
+            ]
+          },
+          "width": {
+            "name": "width",
+            "required": false,
+            "type": {
+              "name": "SizeValue | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ResizablePanelProps",
+              "fileName": "src/components/ResizablePanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ResizablePanelProps",
+                "fileName": "src/components/ResizablePanel.tsx"
+              }
+            ]
+          },
+          "height": {
+            "name": "height",
+            "required": false,
+            "type": {
+              "name": "SizeValue | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ResizablePanelProps",
+              "fileName": "src/components/ResizablePanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ResizablePanelProps",
+                "fileName": "src/components/ResizablePanel.tsx"
+              }
+            ]
+          },
+          "defaultWidth": {
+            "name": "defaultWidth",
+            "required": false,
+            "type": {
+              "name": "SizeValue | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ResizablePanelProps",
+              "fileName": "src/components/ResizablePanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ResizablePanelProps",
+                "fileName": "src/components/ResizablePanel.tsx"
+              }
+            ]
+          },
+          "defaultHeight": {
+            "name": "defaultHeight",
+            "required": false,
+            "type": {
+              "name": "SizeValue | undefined"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'100%'"
+            },
+            "parent": {
+              "name": "ResizablePanelProps",
+              "fileName": "src/components/ResizablePanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ResizablePanelProps",
+                "fileName": "src/components/ResizablePanel.tsx"
+              }
+            ]
+          },
+          "minWidth": {
+            "name": "minWidth",
+            "required": false,
+            "type": {
+              "name": "SizeValue | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ResizablePanelProps",
+              "fileName": "src/components/ResizablePanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ResizablePanelProps",
+                "fileName": "src/components/ResizablePanel.tsx"
+              }
+            ]
+          },
+          "maxWidth": {
+            "name": "maxWidth",
+            "required": false,
+            "type": {
+              "name": "SizeValue | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ResizablePanelProps",
+              "fileName": "src/components/ResizablePanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ResizablePanelProps",
+                "fileName": "src/components/ResizablePanel.tsx"
+              }
+            ]
+          },
+          "minHeight": {
+            "name": "minHeight",
+            "required": false,
+            "type": {
+              "name": "SizeValue | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ResizablePanelProps",
+              "fileName": "src/components/ResizablePanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ResizablePanelProps",
+                "fileName": "src/components/ResizablePanel.tsx"
+              }
+            ]
+          },
+          "maxHeight": {
+            "name": "maxHeight",
+            "required": false,
+            "type": {
+              "name": "SizeValue | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ResizablePanelProps",
+              "fileName": "src/components/ResizablePanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ResizablePanelProps",
+                "fileName": "src/components/ResizablePanel.tsx"
+              }
+            ]
+          },
+          "resizable": {
+            "name": "resizable",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "패널 경계선 드래그 리사이즈 활성화 여부",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "ResizablePanelProps",
+              "fileName": "src/components/ResizablePanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ResizablePanelProps",
+                "fileName": "src/components/ResizablePanel.tsx"
+              }
+            ]
+          },
+          "resizeDirections": {
+            "name": "resizeDirections",
+            "required": false,
+            "type": {
+              "name": "Enable"
+            },
+            "description": "리사이즈를 허용할 방향(top, right, bottom, left 등) 설정",
+            "defaultValue": {
+              "value": "{\n  top: false,\n  right: true,\n  bottom: false,\n  left: false,\n  topRight: false,\n  bottomRight: false,\n  bottomLeft: false,\n  topLeft: false,\n}"
+            },
+            "parent": {
+              "name": "ResizablePanelProps",
+              "fileName": "src/components/ResizablePanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ResizablePanelProps",
+                "fileName": "src/components/ResizablePanel.tsx"
+              }
+            ]
+          },
+          "resizeHandleClasses": {
+            "name": "resizeHandleClasses",
+            "required": false,
+            "type": {
+              "name": "HandleClassName"
+            },
+            "description": "리사이즈 핸들 방향별 커스텀 CSS 클래스 맵",
+            "defaultValue": null,
+            "parent": {
+              "name": "ResizablePanelProps",
+              "fileName": "src/components/ResizablePanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ResizablePanelProps",
+                "fileName": "src/components/ResizablePanel.tsx"
+              }
+            ]
+          },
+          "contentSlot": {
+            "name": "contentSlot",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "내부 스크롤/콘텐츠 컨테이너 슬롯 식별자",
+            "defaultValue": {
+              "value": "'resizable-panel-content'"
+            },
+            "parent": {
+              "name": "ResizablePanelProps",
+              "fileName": "src/components/ResizablePanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ResizablePanelProps",
+                "fileName": "src/components/ResizablePanel.tsx"
+              }
+            ]
+          },
+          "onResizeStart": {
+            "name": "onResizeStart",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ResizablePanelProps",
+              "fileName": "src/components/ResizablePanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ResizablePanelProps",
+                "fileName": "src/components/ResizablePanel.tsx"
+              }
+            ]
+          },
+          "onResize": {
+            "name": "onResize",
+            "required": false,
+            "type": {
+              "name": "(width: number, height: number) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ResizablePanelProps",
+              "fileName": "src/components/ResizablePanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ResizablePanelProps",
+                "fileName": "src/components/ResizablePanel.tsx"
+              }
+            ]
+          },
+          "onResizeStop": {
+            "name": "onResizeStop",
+            "required": false,
+            "type": {
+              "name": "(width: number, height: number) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ResizablePanelProps",
+              "fileName": "src/components/ResizablePanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ResizablePanelProps",
+                "fileName": "src/components/ResizablePanel.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLDivElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ResizablePanelProps",
+              "fileName": "src/components/ResizablePanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ResizablePanelProps",
+                "fileName": "src/components/ResizablePanel.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "width": {
+          "name": "width",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "SizeValue | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "SizeValue | undefined"
+            }
+          }
+        },
+        "height": {
+          "name": "height",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "SizeValue | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "SizeValue | undefined"
+            }
+          }
+        },
+        "defaultWidth": {
+          "name": "defaultWidth",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "SizeValue | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "SizeValue | undefined"
+            }
+          }
+        },
+        "defaultHeight": {
+          "name": "defaultHeight",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "SizeValue | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "SizeValue | undefined"
+            },
+            "defaultValue": {
+              "summary": "'100%'"
+            }
+          }
+        },
+        "minWidth": {
+          "name": "minWidth",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "SizeValue | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "SizeValue | undefined"
+            }
+          }
+        },
+        "maxWidth": {
+          "name": "maxWidth",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "SizeValue | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "SizeValue | undefined"
+            }
+          }
+        },
+        "minHeight": {
+          "name": "minHeight",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "SizeValue | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "SizeValue | undefined"
+            }
+          }
+        },
+        "maxHeight": {
+          "name": "maxHeight",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "SizeValue | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "SizeValue | undefined"
+            }
+          }
+        },
+        "resizable": {
+          "name": "resizable",
+          "description": "패널 경계선 드래그 리사이즈 활성화 여부",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "resizeDirections": {
+          "name": "resizeDirections",
+          "description": "리사이즈를 허용할 방향(top, right, bottom, left 등) 설정",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Enable"
+          },
+          "table": {
+            "type": {
+              "summary": "Enable"
+            },
+            "defaultValue": {
+              "summary": "object",
+              "detail": "{\n  top: false,\n  right: true,\n  bottom: false,\n  left: false,\n  topRight: false,\n  bottomRight: false,\n  bottomLeft: false,\n  topLeft: false\n}"
+            }
+          }
+        },
+        "resizeHandleClasses": {
+          "name": "resizeHandleClasses",
+          "description": "리사이즈 핸들 방향별 커스텀 CSS 클래스 맵",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "HandleClassName"
+          },
+          "table": {
+            "type": {
+              "summary": "HandleClassName"
+            }
+          }
+        },
+        "contentSlot": {
+          "name": "contentSlot",
+          "description": "내부 스크롤/콘텐츠 컨테이너 슬롯 식별자",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'resizable-panel-content'"
+            }
+          }
+        },
+        "onResizeStart": {
+          "name": "onResizeStart",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onResize": {
+          "name": "onResize",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(width: number, height: number) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(width: number, height: number) => void"
+            }
+          }
+        },
+        "onResizeStop": {
+          "name": "onResizeStop",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(width: number, height: number) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(width: number, height: number) => void"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLDivElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLDivElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

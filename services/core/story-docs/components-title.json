@@ -1,0 +1,84 @@
+{
+  "components": {
+    "components-title": {
+      "id": "components-title",
+      "name": "Title",
+      "path": "./src/components/Title.stories.tsx",
+      "import": "import { Title } from '@openabnr/areo-ui';",
+      "stories": {
+        "components-title--default": {
+          "id": "components-title--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <Title as=\"span\" size=\"md\" indicator=\"bullet-orange\">\n    레이어 속성 설정\n  </Title>\n);",
+          "template": [
+            "const Default = () => (\n  <Title",
+            {
+              "kind": "attr",
+              "arg": "as",
+              "text": " as=\"span\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"md\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "indicator",
+              "text": " indicator=\"bullet-orange\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "as",
+                "size",
+                "indicator",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    레이어 속성 설정",
+              "space": "\n    "
+            },
+            "\n  </Title>\n);"
+          ]
+        },
+        "components-title--indicators": {
+          "id": "components-title--indicators",
+          "name": "Indicators",
+          "snippet": "const Indicators = () => (\n  <div className=\"flex flex-col gap-4\">\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        None (인디케이터 없음)\n      </span>\n      <Title indicator=\"none\">인디케이터 없는 기본 제목</Title>\n    </div>\n\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Bullet Orange (오렌지 불릿)\n      </span>\n      <Title indicator=\"bullet-orange\">주요 설정 항목</Title>\n    </div>\n\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Bullet Red (레드 불릿)\n      </span>\n      <Title indicator=\"bullet-red\">필수 입력 및 주의사항</Title>\n    </div>\n\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Doc (문서 아이콘)\n      </span>\n      <Title indicator=\"doc\">프로젝트 사양서 문서</Title>\n    </div>\n  </div>\n);",
+          "template": [
+            "const Indicators = () => (\n  <div className=\"flex flex-col gap-4\">\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        None (인디케이터 없음)\n      </span>\n      <Title indicator=\"none\">인디케이터 없는 기본 제목</Title>\n    </div>\n\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Bullet Orange (오렌지 불릿)\n      </span>\n      <Title indicator=\"bullet-orange\">주요 설정 항목</Title>\n    </div>\n\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Bullet Red (레드 불릿)\n      </span>\n      <Title indicator=\"bullet-red\">필수 입력 및 주의사항</Title>\n    </div>\n\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Doc (문서 아이콘)\n      </span>\n      <Title indicator=\"doc\">프로젝트 사양서 문서</Title>\n    </div>\n  </div>\n);"
+          ]
+        },
+        "components-title--sizes": {
+          "id": "components-title--sizes",
+          "name": "Sizes",
+          "snippet": "const Sizes = () => (\n  <div className=\"flex flex-col gap-4\">\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Small (sm - 12px)\n      </span>\n      <Title size=\"sm\" indicator=\"bullet-orange\">\n        Small 크기 서브 타이틀\n      </Title>\n    </div>\n\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Medium (md - 14px, 기본값)\n      </span>\n      <Title size=\"md\" indicator=\"bullet-orange\">\n        Medium 크기 섹션 타이틀\n      </Title>\n    </div>\n\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Large (lg - 16px)\n      </span>\n      <Title size=\"lg\" indicator=\"bullet-orange\">\n        Large 크기 메인 헤더 타이틀\n      </Title>\n    </div>\n  </div>\n);",
+          "template": [
+            "const Sizes = () => (\n  <div className=\"flex flex-col gap-4\">\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Small (sm - 12px)\n      </span>\n      <Title size=\"sm\" indicator=\"bullet-orange\">\n        Small 크기 서브 타이틀\n      </Title>\n    </div>\n\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Medium (md - 14px, 기본값)\n      </span>\n      <Title size=\"md\" indicator=\"bullet-orange\">\n        Medium 크기 섹션 타이틀\n      </Title>\n    </div>\n\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Large (lg - 16px)\n      </span>\n      <Title size=\"lg\" indicator=\"bullet-orange\">\n        Large 크기 메인 헤더 타이틀\n      </Title>\n    </div>\n  </div>\n);"
+          ]
+        },
+        "components-title--semantic-heading-tags": {
+          "id": "components-title--semantic-heading-tags",
+          "name": "Semantic Heading Tags",
+          "snippet": "const SemanticHeadingTags = () => (\n  <div className=\"flex flex-col gap-3\">\n    <Title as=\"h1\" size=\"lg\" indicator=\"doc\">\n      H1 페이지 메인 제목\n    </Title>\n    <Title as=\"h2\" size=\"md\" indicator=\"bullet-orange\">\n      H2 섹션 그룹 제목\n    </Title>\n    <Title as=\"h3\" size=\"sm\" indicator=\"bullet-red\">\n      H3 상세 항목 제목\n    </Title>\n    <Title as=\"div\" size=\"sm\" indicator=\"none\">\n      DIV 컨테이너 인라인 제목\n    </Title>\n  </div>\n);",
+          "template": [
+            "const SemanticHeadingTags = () => (\n  <div className=\"flex flex-col gap-3\">\n    <Title as=\"h1\" size=\"lg\" indicator=\"doc\">\n      H1 페이지 메인 제목\n    </Title>\n    <Title as=\"h2\" size=\"md\" indicator=\"bullet-orange\">\n      H2 섹션 그룹 제목\n    </Title>\n    <Title as=\"h3\" size=\"sm\" indicator=\"bullet-red\">\n      H3 상세 항목 제목\n    </Title>\n    <Title as=\"div\" size=\"sm\" indicator=\"none\">\n      DIV 컨테이너 인라인 제목\n    </Title>\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

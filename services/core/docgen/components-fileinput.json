@@ -1,0 +1,201 @@
+{
+  "components": {
+    "components-fileinput": {
+      "id": "components-fileinput",
+      "path": "./src/components/FileInput.stories.tsx",
+      "name": "FileInput",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "FileInput",
+        "exportName": "FileInput",
+        "filePath": "src/components/FileInput.tsx",
+        "props": {
+          "onChange": {
+            "name": "onChange",
+            "required": false,
+            "type": {
+              "name": "(files: FileList) => void"
+            },
+            "description": "파일 또는 폴더 선택 시 선택된 FileList와 함께 호출되는 콜백",
+            "defaultValue": null,
+            "parent": {
+              "name": "FileInputProps",
+              "fileName": "src/components/FileInput.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FileInputProps",
+                "fileName": "src/components/FileInput.tsx"
+              }
+            ]
+          },
+          "resetOnChange": {
+            "name": "resetOnChange",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "파일 선택 직후 내부 input value를 초기화하여 동일 파일 재선택을 허용할지 여부",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "FileInputProps",
+              "fileName": "src/components/FileInput.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FileInputProps",
+                "fileName": "src/components/FileInput.tsx"
+              }
+            ]
+          },
+          "type": {
+            "name": "type",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"file\" | \"folder\"",
+              "value": [
+                {
+                  "value": "\"file\""
+                },
+                {
+                  "value": "\"folder\""
+                }
+              ]
+            },
+            "description": "선택 대상 유형 ('file': 파일 선택, 'folder': 디렉터리 전체 선택)",
+            "defaultValue": {
+              "value": "'file'"
+            },
+            "parent": {
+              "name": "FileInputProps",
+              "fileName": "src/components/FileInput.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FileInputProps",
+                "fileName": "src/components/FileInput.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FileInputProps",
+              "fileName": "src/components/FileInput.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FileInputProps",
+                "fileName": "src/components/FileInput.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "\"lg\" | \"md\" | \"sm\" | null | undefined"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'md'"
+            }
+          }
+        }
+      },
+      "argTypes": {
+        "onChange": {
+          "name": "onChange",
+          "description": "파일 또는 폴더 선택 시 선택된 FileList와 함께 호출되는 콜백",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(files: FileList) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(files: FileList) => void"
+            }
+          }
+        },
+        "resetOnChange": {
+          "name": "resetOnChange",
+          "description": "파일 선택 직후 내부 input value를 초기화하여 동일 파일 재선택을 허용할지 여부",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "type": {
+          "name": "type",
+          "description": "선택 대상 유형 ('file': 파일 선택, 'folder': 디렉터리 전체 선택)",
+          "type": {
+            "required": false,
+            "raw": "\"file\" | \"folder\"",
+            "name": "enum",
+            "value": [
+              "file",
+              "folder"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"file\" | \"folder\""
+            },
+            "defaultValue": {
+              "summary": "'file'"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "\"lg\" | \"md\" | \"sm\" | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "\"lg\" | \"md\" | \"sm\" | null | undefined"
+            },
+            "defaultValue": {
+              "summary": "'md'"
+            }
+          }
+        }
+      }
+    }
+  }
+}

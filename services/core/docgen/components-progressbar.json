@@ -1,0 +1,149 @@
+{
+  "components": {
+    "components-progressbar": {
+      "id": "components-progressbar",
+      "path": "./src/components/ProgressBar.stories.tsx",
+      "name": "ProgressBar",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ProgressBar",
+        "exportName": "ProgressBar",
+        "filePath": "src/components/ProgressBar.tsx",
+        "props": {
+          "label": {
+            "name": "label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "진행률 인디케이터와 함께 표시할 안내 텍스트 라벨",
+            "defaultValue": {
+              "value": "'진행률'"
+            },
+            "parent": {
+              "name": "ProgressBarProps",
+              "fileName": "src/components/ProgressBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ProgressBarProps",
+                "fileName": "src/components/ProgressBar.tsx"
+              }
+            ]
+          },
+          "progress": {
+            "name": "progress",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "현재 진행률 수치 (0 ~ 100)",
+            "defaultValue": {
+              "value": "0"
+            },
+            "parent": {
+              "name": "ProgressBarProps",
+              "fileName": "src/components/ProgressBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ProgressBarProps",
+                "fileName": "src/components/ProgressBar.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "\"lg\" | \"md\" | \"sm\" | null | undefined"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'md'"
+            }
+          },
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "\"destructive\" | \"secondary\" | \"primary\" | null | undefined"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'primary'"
+            }
+          }
+        }
+      },
+      "argTypes": {
+        "label": {
+          "name": "label",
+          "description": "진행률 인디케이터와 함께 표시할 안내 텍스트 라벨",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'진행률'"
+            }
+          }
+        },
+        "progress": {
+          "name": "progress",
+          "description": "현재 진행률 수치 (0 ~ 100)",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "0"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "\"lg\" | \"md\" | \"sm\" | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "\"lg\" | \"md\" | \"sm\" | null | undefined"
+            },
+            "defaultValue": {
+              "summary": "'md'"
+            }
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "\"destructive\" | \"secondary\" | \"primary\" | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "\"destructive\" | \"secondary\" | \"primary\" | null | undefined"
+            },
+            "defaultValue": {
+              "summary": "'primary'"
+            }
+          }
+        }
+      }
+    }
+  }
+}

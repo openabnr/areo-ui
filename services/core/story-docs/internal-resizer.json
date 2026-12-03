@@ -1,0 +1,58 @@
+{
+  "components": {
+    "internal-resizer": {
+      "id": "internal-resizer",
+      "name": "Resizer",
+      "path": "./src/components/resizable/resizer.stories.tsx",
+      "import": "import { Resizer } from '@openabnr/areo-ui';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "internal-resizer--interactions-and-custom-styles": {
+          "id": "internal-resizer--interactions-and-custom-styles",
+          "name": "Interactions And Custom Styles",
+          "snippet": "const InteractionsAndCustomStyles = () => <div className=\"relative h-24 w-40 border border-secondary-border bg-white\">\n  <Resizer onResizeStart={fn()} direction=\"right\" />\n  <Resizer\n    onResizeStart={fn()}\n    direction=\"bottomRight\"\n    replaceStyles={{ backgroundColor: 'rgba(0, 0, 0, 0.05)' }}\n  />\n</div>;",
+          "template": [
+            "const InteractionsAndCustomStyles = () => <div className=\"relative h-24 w-40 border border-secondary-border bg-white\">\n  <Resizer",
+            {
+              "kind": "attr",
+              "arg": "onResizeStart",
+              "text": " onResizeStart={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "direction",
+                "onResizeStart"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " direction=\"right\" />\n  <Resizer",
+            {
+              "kind": "attr",
+              "arg": "onResizeStart",
+              "text": "\n    onResizeStart={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "direction",
+                "replaceStyles",
+                "onResizeStart"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n    direction=\"bottomRight\"\n    replaceStyles={{ backgroundColor: 'rgba(0, 0, 0, 0.05)' }}\n  />\n</div>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

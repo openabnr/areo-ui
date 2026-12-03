@@ -1,0 +1,189 @@
+{
+  "components": {
+    "components-radio": {
+      "id": "components-radio",
+      "name": "RadioGroup",
+      "path": "./src/components/RadioGroup.stories.tsx",
+      "import": "import { Radio, RadioGroup } from '@openabnr/areo-ui';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "components-radio--default": {
+          "id": "components-radio--default",
+          "name": "Default",
+          "snippet": "const Default = () => <RadioGroup\n  orientation=\"horizontal\"\n  defaultValue=\"opt1\"\n  onValueChange={fn()}\n>\n  <Radio value=\"opt1\">옵션 1</Radio>\n  <Radio value=\"opt2\">옵션 2</Radio>\n  <Radio value=\"opt3\">옵션 3</Radio>\n</RadioGroup>;",
+          "template": [
+            "const Default = () => <RadioGroup",
+            {
+              "kind": "attr",
+              "arg": "orientation",
+              "text": "\n  orientation=\"horizontal\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n  defaultValue=\"opt1\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onValueChange",
+              "text": "\n  onValueChange={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "orientation",
+                "defaultValue",
+                "onValueChange",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>\n  <Radio value=\"opt1\">옵션 1</Radio>\n  <Radio value=\"opt2\">옵션 2</Radio>\n  <Radio value=\"opt3\">옵션 3</Radio>\n</RadioGroup>;"
+          ]
+        },
+        "components-radio--without-label": {
+          "id": "components-radio--without-label",
+          "name": "Without Label",
+          "snippet": "const WithoutLabel = () => <RadioGroup\n  orientation=\"horizontal\"\n  defaultValue=\"opt1\"\n  onValueChange={fn()}\n  aria-label=\"단독 라디오 그룹\"\n>\n  <Radio value=\"opt1\" aria-label=\"단독 옵션 1\" />\n  <Radio value=\"opt2\" aria-label=\"단독 옵션 2\" />\n</RadioGroup>;",
+          "template": [
+            "const WithoutLabel = () => <RadioGroup",
+            {
+              "kind": "attr",
+              "arg": "orientation",
+              "text": "\n  orientation=\"horizontal\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n  defaultValue=\"opt1\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onValueChange",
+              "text": "\n  onValueChange={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "orientation",
+                "defaultValue",
+                "onValueChange",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  aria-label=\"단독 라디오 그룹\"\n>\n  <Radio value=\"opt1\" aria-label=\"단독 옵션 1\" />\n  <Radio value=\"opt2\" aria-label=\"단독 옵션 2\" />\n</RadioGroup>;"
+          ]
+        },
+        "components-radio--vertical": {
+          "id": "components-radio--vertical",
+          "name": "Vertical",
+          "snippet": "const Vertical = () => <RadioGroup\n  orientation=\"vertical\"\n  defaultValue=\"opt1\"\n  onValueChange={fn()}\n>\n  <Radio value=\"opt1\">옵션 1 (기본 선택)</Radio>\n  <Radio value=\"opt2\">옵션 2</Radio>\n  <Radio value=\"opt3\">옵션 3</Radio>\n</RadioGroup>;",
+          "template": [
+            "const Vertical = () => <RadioGroup",
+            {
+              "kind": "attr",
+              "arg": "orientation",
+              "text": "\n  orientation=\"vertical\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n  defaultValue=\"opt1\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onValueChange",
+              "text": "\n  onValueChange={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "orientation",
+                "defaultValue",
+                "onValueChange",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>\n  <Radio value=\"opt1\">옵션 1 (기본 선택)</Radio>\n  <Radio value=\"opt2\">옵션 2</Radio>\n  <Radio value=\"opt3\">옵션 3</Radio>\n</RadioGroup>;"
+          ]
+        },
+        "components-radio--sizes": {
+          "id": "components-radio--sizes",
+          "name": "Sizes",
+          "snippet": "const Sizes = () => (\n  <div className=\"flex flex-col gap-6\">\n    <div>\n      <span className=\"mb-2 block text-2xs font-semibold text-neutral-500\">\n        Small (sm)\n      </span>\n      <RadioGroup defaultValue=\"sm-1\">\n        <Radio size=\"sm\" value=\"sm-1\">\n          Small 1\n        </Radio>\n        <Radio size=\"sm\" value=\"sm-2\">\n          Small 2\n        </Radio>\n      </RadioGroup>\n    </div>\n\n    <div>\n      <span className=\"mb-2 block text-2xs font-semibold text-neutral-500\">\n        Medium (md - 기본값)\n      </span>\n      <RadioGroup defaultValue=\"md-1\">\n        <Radio size=\"md\" value=\"md-1\">\n          Medium 1\n        </Radio>\n        <Radio size=\"md\" value=\"md-2\">\n          Medium 2\n        </Radio>\n      </RadioGroup>\n    </div>\n\n    <div>\n      <span className=\"mb-2 block text-2xs font-semibold text-neutral-500\">\n        Large (lg)\n      </span>\n      <RadioGroup defaultValue=\"lg-1\">\n        <Radio size=\"lg\" value=\"lg-1\">\n          Large 1\n        </Radio>\n        <Radio size=\"lg\" value=\"lg-2\">\n          Large 2\n        </Radio>\n      </RadioGroup>\n    </div>\n  </div>\n);",
+          "template": [
+            "const Sizes = () => (\n  <div className=\"flex flex-col gap-6\">\n    <div>\n      <span className=\"mb-2 block text-2xs font-semibold text-neutral-500\">\n        Small (sm)\n      </span>\n      <RadioGroup defaultValue=\"sm-1\">\n        <Radio size=\"sm\" value=\"sm-1\">\n          Small 1\n        </Radio>\n        <Radio size=\"sm\" value=\"sm-2\">\n          Small 2\n        </Radio>\n      </RadioGroup>\n    </div>\n\n    <div>\n      <span className=\"mb-2 block text-2xs font-semibold text-neutral-500\">\n        Medium (md - 기본값)\n      </span>\n      <RadioGroup defaultValue=\"md-1\">\n        <Radio size=\"md\" value=\"md-1\">\n          Medium 1\n        </Radio>\n        <Radio size=\"md\" value=\"md-2\">\n          Medium 2\n        </Radio>\n      </RadioGroup>\n    </div>\n\n    <div>\n      <span className=\"mb-2 block text-2xs font-semibold text-neutral-500\">\n        Large (lg)\n      </span>\n      <RadioGroup defaultValue=\"lg-1\">\n        <Radio size=\"lg\" value=\"lg-1\">\n          Large 1\n        </Radio>\n        <Radio size=\"lg\" value=\"lg-2\">\n          Large 2\n        </Radio>\n      </RadioGroup>\n    </div>\n  </div>\n);"
+          ]
+        },
+        "components-radio--disabled-states": {
+          "id": "components-radio--disabled-states",
+          "name": "Disabled States",
+          "snippet": "const DisabledStates = () => (\n  <div className=\"flex flex-col gap-6\">\n    <div>\n      <span className=\"mb-2 block text-2xs font-semibold text-neutral-500\">\n        개별 비활성화\n      </span>\n      <RadioGroup defaultValue=\"disabled-checked\">\n        <Radio value=\"enabled\">활성 옵션</Radio>\n        <Radio value=\"disabled-checked\" disabled>\n          선택된 비활성 옵션\n        </Radio>\n        <Radio value=\"disabled-unchecked\" disabled>\n          미선택 비활성 옵션\n        </Radio>\n      </RadioGroup>\n    </div>\n\n    <div>\n      <span className=\"mb-2 block text-2xs font-semibold text-neutral-500\">\n        그룹 전체 비활성화\n      </span>\n      <RadioGroup disabled defaultValue=\"opt1\">\n        <Radio value=\"opt1\">옵션 1 (선택됨)</Radio>\n        <Radio value=\"opt2\">옵션 2</Radio>\n        <Radio value=\"opt3\">옵션 3</Radio>\n      </RadioGroup>\n    </div>\n  </div>\n);",
+          "template": [
+            "const DisabledStates = () => (\n  <div className=\"flex flex-col gap-6\">\n    <div>\n      <span className=\"mb-2 block text-2xs font-semibold text-neutral-500\">\n        개별 비활성화\n      </span>\n      <RadioGroup defaultValue=\"disabled-checked\">\n        <Radio value=\"enabled\">활성 옵션</Radio>\n        <Radio value=\"disabled-checked\" disabled>\n          선택된 비활성 옵션\n        </Radio>\n        <Radio value=\"disabled-unchecked\" disabled>\n          미선택 비활성 옵션\n        </Radio>\n      </RadioGroup>\n    </div>\n\n    <div>\n      <span className=\"mb-2 block text-2xs font-semibold text-neutral-500\">\n        그룹 전체 비활성화\n      </span>\n      <RadioGroup disabled defaultValue=\"opt1\">\n        <Radio value=\"opt1\">옵션 1 (선택됨)</Radio>\n        <Radio value=\"opt2\">옵션 2</Radio>\n        <Radio value=\"opt3\">옵션 3</Radio>\n      </RadioGroup>\n    </div>\n  </div>\n);"
+          ]
+        },
+        "components-radio--controlled": {
+          "id": "components-radio--controlled",
+          "name": "Controlled",
+          "snippet": "const Controlled = () => <ControlledRadioDemo\n  orientation=\"horizontal\"\n  defaultValue=\"opt1\"\n  onValueChange={fn()}\n/>;",
+          "template": [
+            "const Controlled = () => <ControlledRadioDemo",
+            {
+              "kind": "attr",
+              "arg": "orientation",
+              "text": "\n  orientation=\"horizontal\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n  defaultValue=\"opt1\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onValueChange",
+              "text": "\n  onValueChange={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "orientation",
+                "defaultValue",
+                "onValueChange"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,111 @@
+{
+  "components": {
+    "components-tooltip": {
+      "id": "components-tooltip",
+      "name": "TooltipContent",
+      "path": "./src/components/Tooltip.stories.tsx",
+      "import": "import { Button, Tooltip, TooltipContent, TooltipKbd, TooltipProvider, TooltipTrigger } from '@openabnr/areo-ui';\nimport { Tooltip as TooltipPrimitive } from '@base-ui/react/tooltip';",
+      "stories": {
+        "components-tooltip--default": {
+          "id": "components-tooltip--default",
+          "name": "Default",
+          "snippet": "const Default = () => <Tooltip>\n  <TooltipTrigger\n    render={\n      <Button variant=\"outline-secondary\">마우스를 올려보세요</Button>\n    }\n  />\n  <TooltipContent side=\"top\" sideOffset={6} showArrow>간단한 툴팁 메시지입니다.</TooltipContent>\n</Tooltip>;",
+          "template": [
+            "const Default = () => <Tooltip>\n  <TooltipTrigger\n    render={\n      <Button variant=\"outline-secondary\">마우스를 올려보세요</Button>\n    }\n  />\n  <TooltipContent",
+            {
+              "kind": "attr",
+              "arg": "side",
+              "text": " side=\"top\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "sideOffset",
+              "text": " sideOffset={6}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "showArrow",
+              "text": " showArrow",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "side",
+                "sideOffset",
+                "showArrow",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">간단한 툴팁 메시지입니다.</TooltipContent>\n</Tooltip>;"
+          ]
+        },
+        "components-tooltip--sides": {
+          "id": "components-tooltip--sides",
+          "name": "Sides",
+          "snippet": "const Sides = () => (\n  <div className=\"flex flex-wrap items-center justify-center gap-6\">\n    <Tooltip>\n      <TooltipTrigger\n        render={<Button variant=\"outline-secondary\">Top</Button>}\n      />\n      <TooltipContent side=\"top\">Top 방향 툴팁</TooltipContent>\n    </Tooltip>\n\n    <Tooltip>\n      <TooltipTrigger\n        render={<Button variant=\"outline-secondary\">Bottom</Button>}\n      />\n      <TooltipContent side=\"bottom\">Bottom 방향 툴팁</TooltipContent>\n    </Tooltip>\n\n    <Tooltip>\n      <TooltipTrigger\n        render={<Button variant=\"outline-secondary\">Left</Button>}\n      />\n      <TooltipContent side=\"left\">Left 방향 툴팁</TooltipContent>\n    </Tooltip>\n\n    <Tooltip>\n      <TooltipTrigger\n        render={<Button variant=\"outline-secondary\">Right</Button>}\n      />\n      <TooltipContent side=\"right\">Right 방향 툴팁</TooltipContent>\n    </Tooltip>\n  </div>\n);",
+          "template": [
+            "const Sides = () => (\n  <div className=\"flex flex-wrap items-center justify-center gap-6\">\n    <Tooltip>\n      <TooltipTrigger\n        render={<Button variant=\"outline-secondary\">Top</Button>}\n      />\n      <TooltipContent side=\"top\">Top 방향 툴팁</TooltipContent>\n    </Tooltip>\n\n    <Tooltip>\n      <TooltipTrigger\n        render={<Button variant=\"outline-secondary\">Bottom</Button>}\n      />\n      <TooltipContent side=\"bottom\">Bottom 방향 툴팁</TooltipContent>\n    </Tooltip>\n\n    <Tooltip>\n      <TooltipTrigger\n        render={<Button variant=\"outline-secondary\">Left</Button>}\n      />\n      <TooltipContent side=\"left\">Left 방향 툴팁</TooltipContent>\n    </Tooltip>\n\n    <Tooltip>\n      <TooltipTrigger\n        render={<Button variant=\"outline-secondary\">Right</Button>}\n      />\n      <TooltipContent side=\"right\">Right 방향 툴팁</TooltipContent>\n    </Tooltip>\n  </div>\n);"
+          ]
+        },
+        "components-tooltip--without-arrow": {
+          "id": "components-tooltip--without-arrow",
+          "name": "Without Arrow",
+          "snippet": "const WithoutArrow = () => <div className=\"flex items-center gap-4\">\n  <Tooltip>\n    <TooltipTrigger\n      render={<Button variant=\"primary\">화살표 없음</Button>}\n    />\n    <TooltipContent side=\"top\" showArrow={false} container={document.body}>\n      화살표가 제거된 미니멀 툴팁\n    </TooltipContent>\n  </Tooltip>\n\n  <TooltipPrimitive.Root>\n    <TooltipTrigger\n      render={<Button variant=\"outline-secondary\">컨텍스트 외부</Button>}\n    />\n    <TooltipContent side=\"bottom\">컨텍스트 없는 툴팁</TooltipContent>\n  </TooltipPrimitive.Root>\n</div>;",
+          "template": [
+            "const WithoutArrow = () => <div className=\"flex items-center gap-4\">\n  <Tooltip>\n    <TooltipTrigger\n      render={<Button variant=\"primary\">화살표 없음</Button>}\n    />\n    <TooltipContent",
+            {
+              "kind": "attr",
+              "arg": "side",
+              "text": " side=\"top\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "showArrow",
+              "text": " showArrow={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "container",
+                "side",
+                "showArrow",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " container={document.body}>\n      화살표가 제거된 미니멀 툴팁\n    </TooltipContent>\n  </Tooltip>\n\n  <TooltipPrimitive.Root>\n    <TooltipTrigger\n      render={<Button variant=\"outline-secondary\">컨텍스트 외부</Button>}\n    />\n    <TooltipContent side=\"bottom\">컨텍스트 없는 툴팁</TooltipContent>\n  </TooltipPrimitive.Root>\n</div>;"
+          ]
+        },
+        "components-tooltip--with-shortcut": {
+          "id": "components-tooltip--with-shortcut",
+          "name": "With Shortcut",
+          "snippet": "const WithShortcut = () => (\n  <Tooltip>\n    <TooltipTrigger render={<Button variant=\"primary\">저장</Button>} />\n    <TooltipContent side=\"top\">\n      <span>변경사항 저장</span>\n      <span className=\"inline-flex items-center gap-1\">\n        <TooltipKbd>⌘</TooltipKbd>\n        <span>+</span>\n        <TooltipKbd>S</TooltipKbd>\n      </span>\n    </TooltipContent>\n  </Tooltip>\n);",
+          "template": [
+            "const WithShortcut = () => (\n  <Tooltip>\n    <TooltipTrigger render={<Button variant=\"primary\">저장</Button>} />\n    <TooltipContent side=\"top\">\n      <span>변경사항 저장</span>\n      <span className=\"inline-flex items-center gap-1\">\n        <TooltipKbd>⌘</TooltipKbd>\n        <span>+</span>\n        <TooltipKbd>S</TooltipKbd>\n      </span>\n    </TooltipContent>\n  </Tooltip>\n);"
+          ]
+        },
+        "components-tooltip--instant-and-delayed": {
+          "id": "components-tooltip--instant-and-delayed",
+          "name": "Instant And Delayed",
+          "snippet": "const InstantAndDelayed = () => (\n  <div className=\"flex items-center gap-6\">\n    <TooltipProvider delay={0}>\n      <Tooltip>\n        <TooltipTrigger\n          render={\n            <Button variant=\"outline-secondary\">즉시 노출 (0ms)</Button>\n          }\n        />\n        <TooltipContent side=\"top\">즉시 나타납니다.</TooltipContent>\n      </Tooltip>\n    </TooltipProvider>\n\n    <TooltipProvider delay={500}>\n      <Tooltip>\n        <TooltipTrigger\n          render={\n            <Button variant=\"outline-secondary\">지연 노출 (500ms)</Button>\n          }\n        />\n        <TooltipContent side=\"top\">0.5초 뒤에 나타납니다.</TooltipContent>\n      </Tooltip>\n    </TooltipProvider>\n  </div>\n);",
+          "template": [
+            "const InstantAndDelayed = () => (\n  <div className=\"flex items-center gap-6\">\n    <TooltipProvider delay={0}>\n      <Tooltip>\n        <TooltipTrigger\n          render={\n            <Button variant=\"outline-secondary\">즉시 노출 (0ms)</Button>\n          }\n        />\n        <TooltipContent side=\"top\">즉시 나타납니다.</TooltipContent>\n      </Tooltip>\n    </TooltipProvider>\n\n    <TooltipProvider delay={500}>\n      <Tooltip>\n        <TooltipTrigger\n          render={\n            <Button variant=\"outline-secondary\">지연 노출 (500ms)</Button>\n          }\n        />\n        <TooltipContent side=\"top\">0.5초 뒤에 나타납니다.</TooltipContent>\n      </Tooltip>\n    </TooltipProvider>\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

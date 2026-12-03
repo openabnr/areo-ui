@@ -1,0 +1,141 @@
+{
+  "components": {
+    "components-slider": {
+      "id": "components-slider",
+      "name": "Slider",
+      "path": "./src/components/Slider.stories.tsx",
+      "import": "import { Slider } from '@openabnr/areo-ui';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "components-slider--default": {
+          "id": "components-slider--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <Slider\n    onValueChange={fn()}\n    onValueCommitted={fn()}\n    defaultValue={50}\n    min={0}\n    max={100}\n    step={5}\n    variant=\"primary\"\n    size=\"md\"\n    disabled={false}\n    orientation=\"horizontal\"\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <Slider",
+            {
+              "kind": "attr",
+              "arg": "onValueChange",
+              "text": "\n    onValueChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onValueCommitted",
+              "text": "\n    onValueCommitted={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": "\n    min={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n    max={100}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": "\n    step={5}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"primary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"md\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "orientation",
+              "text": "\n    orientation=\"horizontal\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onValueChange",
+                "onValueCommitted",
+                "defaultValue",
+                "min",
+                "max",
+                "step",
+                "variant",
+                "size",
+                "disabled",
+                "orientation"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-slider--variants": {
+          "id": "components-slider--variants",
+          "name": "Variants",
+          "snippet": "const Variants = () => (\n  <div className=\"flex w-full flex-col gap-6\">\n    <div className=\"flex flex-col gap-2\">\n      <span className=\"font-sans text-xs text-footer-muted\">\n        Primary (Default)\n      </span>\n      <Slider defaultValue={65} variant=\"primary\" />\n    </div>\n    <div className=\"flex flex-col gap-2\">\n      <span className=\"font-sans text-xs text-footer-muted\">Secondary</span>\n      <Slider defaultValue={45} variant=\"secondary\" />\n    </div>\n    <div className=\"flex flex-col gap-2\">\n      <span className=\"font-sans text-xs text-footer-muted\">Destructive</span>\n      <Slider defaultValue={85} variant=\"destructive\" />\n    </div>\n    <div className=\"flex flex-col gap-2\">\n      <span className=\"font-sans text-xs text-footer-muted\">\n        Uncontrolled Fallback (defaultValue 생략 - min=10)\n      </span>\n      <Slider min={10} max={100} />\n    </div>\n  </div>\n);",
+          "template": [
+            "const Variants = () => (\n  <div className=\"flex w-full flex-col gap-6\">\n    <div className=\"flex flex-col gap-2\">\n      <span className=\"font-sans text-xs text-footer-muted\">\n        Primary (Default)\n      </span>\n      <Slider defaultValue={65} variant=\"primary\" />\n    </div>\n    <div className=\"flex flex-col gap-2\">\n      <span className=\"font-sans text-xs text-footer-muted\">Secondary</span>\n      <Slider defaultValue={45} variant=\"secondary\" />\n    </div>\n    <div className=\"flex flex-col gap-2\">\n      <span className=\"font-sans text-xs text-footer-muted\">Destructive</span>\n      <Slider defaultValue={85} variant=\"destructive\" />\n    </div>\n    <div className=\"flex flex-col gap-2\">\n      <span className=\"font-sans text-xs text-footer-muted\">\n        Uncontrolled Fallback (defaultValue 생략 - min=10)\n      </span>\n      <Slider min={10} max={100} />\n    </div>\n  </div>\n);"
+          ]
+        },
+        "components-slider--sizes": {
+          "id": "components-slider--sizes",
+          "name": "Sizes",
+          "snippet": "const Sizes = () => (\n  <div className=\"flex w-full flex-col gap-6\">\n    <div className=\"flex flex-col gap-2\">\n      <span className=\"font-sans text-xs text-footer-muted\">\n        Small (Track 2px / Thumb 10px)\n      </span>\n      <Slider defaultValue={30} size=\"sm\" />\n    </div>\n    <div className=\"flex flex-col gap-2\">\n      <span className=\"font-sans text-xs text-footer-muted\">\n        Medium (Track 4px / Thumb 12px)\n      </span>\n      <Slider defaultValue={50} size=\"md\" />\n    </div>\n    <div className=\"flex flex-col gap-2\">\n      <span className=\"font-sans text-xs text-footer-muted\">\n        Large (Track 6px / Thumb 14px)\n      </span>\n      <Slider defaultValue={70} size=\"lg\" />\n    </div>\n  </div>\n);",
+          "template": [
+            "const Sizes = () => (\n  <div className=\"flex w-full flex-col gap-6\">\n    <div className=\"flex flex-col gap-2\">\n      <span className=\"font-sans text-xs text-footer-muted\">\n        Small (Track 2px / Thumb 10px)\n      </span>\n      <Slider defaultValue={30} size=\"sm\" />\n    </div>\n    <div className=\"flex flex-col gap-2\">\n      <span className=\"font-sans text-xs text-footer-muted\">\n        Medium (Track 4px / Thumb 12px)\n      </span>\n      <Slider defaultValue={50} size=\"md\" />\n    </div>\n    <div className=\"flex flex-col gap-2\">\n      <span className=\"font-sans text-xs text-footer-muted\">\n        Large (Track 6px / Thumb 14px)\n      </span>\n      <Slider defaultValue={70} size=\"lg\" />\n    </div>\n  </div>\n);"
+          ]
+        },
+        "components-slider--disabled": {
+          "id": "components-slider--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => (\n  <div className=\"flex w-full flex-col gap-6\">\n    <Slider defaultValue={40} disabled variant=\"primary\" />\n    <Slider defaultValue={70} disabled variant=\"secondary\" />\n  </div>\n);",
+          "template": [
+            "const Disabled = () => (\n  <div className=\"flex w-full flex-col gap-6\">\n    <Slider defaultValue={40} disabled variant=\"primary\" />\n    <Slider defaultValue={70} disabled variant=\"secondary\" />\n  </div>\n);"
+          ]
+        },
+        "components-slider--vertical": {
+          "id": "components-slider--vertical",
+          "name": "Vertical",
+          "snippet": "const Vertical = () => (\n  <div className=\"flex h-56 items-center justify-center gap-8 p-4\">\n    <Slider\n      defaultValue={30}\n      orientation=\"vertical\"\n      size=\"sm\"\n      variant=\"primary\"\n    />\n    <Slider\n      defaultValue={50}\n      orientation=\"vertical\"\n      size=\"md\"\n      variant=\"secondary\"\n    />\n    <Slider\n      defaultValue={80}\n      orientation=\"vertical\"\n      size=\"lg\"\n      variant=\"destructive\"\n    />\n  </div>\n);",
+          "template": [
+            "const Vertical = () => (\n  <div className=\"flex h-56 items-center justify-center gap-8 p-4\">\n    <Slider\n      defaultValue={30}\n      orientation=\"vertical\"\n      size=\"sm\"\n      variant=\"primary\"\n    />\n    <Slider\n      defaultValue={50}\n      orientation=\"vertical\"\n      size=\"md\"\n      variant=\"secondary\"\n    />\n    <Slider\n      defaultValue={80}\n      orientation=\"vertical\"\n      size=\"lg\"\n      variant=\"destructive\"\n    />\n  </div>\n);"
+          ]
+        },
+        "components-slider--controlled-layer-opacity": {
+          "id": "components-slider--controlled-layer-opacity",
+          "name": "Controlled Layer Opacity",
+          "snippet": "const ControlledLayerOpacity = () => <ControlledSliderDemo />;",
+          "template": [
+            "const ControlledLayerOpacity = () => <ControlledSliderDemo />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

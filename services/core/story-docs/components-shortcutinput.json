@@ -1,0 +1,192 @@
+{
+  "components": {
+    "components-shortcutinput": {
+      "id": "components-shortcutinput",
+      "name": "ShortcutInput",
+      "path": "./src/components/ShortcutInput.stories.tsx",
+      "import": "import { ShortcutInput } from '@openabnr/areo-ui';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "components-shortcutinput--default": {
+          "id": "components-shortcutinput--default",
+          "name": "Default",
+          "snippet": "const Default = () => <div className=\"flex flex-col gap-2\">\n  <ShortcutInput\n    onChange={fn()}\n    onClear={fn()}\n    defaultValue={{ ctrlOrMeta: true, shift: true, alt: false, key: 'S' }}\n    variant=\"default\"\n    size=\"md\"\n    clearable\n    allowSingleKey\n    disabled={false}\n    readOnly={false}\n  />\n  <button type=\"button\" className=\"self-end text-xs\">\n    외부 포커스 이동\n  </button>\n</div>;",
+          "template": [
+            "const Default = () => <div className=\"flex flex-col gap-2\">\n  <ShortcutInput",
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClear",
+              "text": "\n    onClear={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue={{ ctrlOrMeta: true, shift: true, alt: false, key: 'S' }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"default\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"md\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "clearable",
+              "text": "\n    clearable",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "allowSingleKey",
+              "text": "\n    allowSingleKey",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "readOnly",
+              "text": "\n    readOnly={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onChange",
+                "onClear",
+                "defaultValue",
+                "variant",
+                "size",
+                "clearable",
+                "allowSingleKey",
+                "disabled",
+                "readOnly"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n  <button type=\"button\" className=\"self-end text-xs\">\n    외부 포커스 이동\n  </button>\n</div>;"
+          ]
+        },
+        "components-shortcutinput--sizes": {
+          "id": "components-shortcutinput--sizes",
+          "name": "Sizes",
+          "snippet": "const Sizes = () => (\n  <div className=\"flex flex-col gap-4 font-sans text-xs\">\n    <div className=\"flex flex-col gap-1\">\n      <span className=\"text-muted-foreground\">Small (sm)</span>\n      <ShortcutInput\n        size=\"sm\"\n        defaultValue={{\n          ctrlOrMeta: true,\n          shift: false,\n          alt: false,\n          key: 'S',\n        }}\n      />\n    </div>\n    <div className=\"flex flex-col gap-1\">\n      <span className=\"text-muted-foreground\">Medium (md)</span>\n      <ShortcutInput\n        size=\"md\"\n        defaultValue={{ ctrlOrMeta: true, shift: true, alt: false, key: 'P' }}\n      />\n    </div>\n    <div className=\"flex flex-col gap-1\">\n      <span className=\"text-muted-foreground\">Large (lg)</span>\n      <ShortcutInput\n        size=\"lg\"\n        defaultValue={{\n          ctrlOrMeta: true,\n          shift: false,\n          alt: true,\n          key: 'Del',\n        }}\n      />\n    </div>\n  </div>\n);",
+          "template": [
+            "const Sizes = () => (\n  <div className=\"flex flex-col gap-4 font-sans text-xs\">\n    <div className=\"flex flex-col gap-1\">\n      <span className=\"text-muted-foreground\">Small (sm)</span>\n      <ShortcutInput\n        size=\"sm\"\n        defaultValue={{\n          ctrlOrMeta: true,\n          shift: false,\n          alt: false,\n          key: 'S',\n        }}\n      />\n    </div>\n    <div className=\"flex flex-col gap-1\">\n      <span className=\"text-muted-foreground\">Medium (md)</span>\n      <ShortcutInput\n        size=\"md\"\n        defaultValue={{ ctrlOrMeta: true, shift: true, alt: false, key: 'P' }}\n      />\n    </div>\n    <div className=\"flex flex-col gap-1\">\n      <span className=\"text-muted-foreground\">Large (lg)</span>\n      <ShortcutInput\n        size=\"lg\"\n        defaultValue={{\n          ctrlOrMeta: true,\n          shift: false,\n          alt: true,\n          key: 'Del',\n        }}\n      />\n    </div>\n  </div>\n);"
+          ]
+        },
+        "components-shortcutinput--variants": {
+          "id": "components-shortcutinput--variants",
+          "name": "Variants",
+          "snippet": "const Variants = () => (\n  <div className=\"flex flex-col gap-4 font-sans text-xs\">\n    <div className=\"flex flex-col gap-1\">\n      <span className=\"text-muted-foreground\">Default</span>\n      <ShortcutInput\n        variant=\"default\"\n        defaultValue={{\n          ctrlOrMeta: true,\n          shift: false,\n          alt: false,\n          key: 'C',\n        }}\n      />\n    </div>\n    <div className=\"flex flex-col gap-1\">\n      <span className=\"text-muted-foreground\">\n        Ghost (테이블/인라인 편집용)\n      </span>\n      <div className=\"border border-secondary-border bg-surface-muted/40 p-1\">\n        <ShortcutInput\n          variant=\"ghost\"\n          defaultValue={{\n            ctrlOrMeta: true,\n            shift: false,\n            alt: false,\n            key: 'V',\n          }}\n        />\n      </div>\n    </div>\n  </div>\n);",
+          "template": [
+            "const Variants = () => (\n  <div className=\"flex flex-col gap-4 font-sans text-xs\">\n    <div className=\"flex flex-col gap-1\">\n      <span className=\"text-muted-foreground\">Default</span>\n      <ShortcutInput\n        variant=\"default\"\n        defaultValue={{\n          ctrlOrMeta: true,\n          shift: false,\n          alt: false,\n          key: 'C',\n        }}\n      />\n    </div>\n    <div className=\"flex flex-col gap-1\">\n      <span className=\"text-muted-foreground\">\n        Ghost (테이블/인라인 편집용)\n      </span>\n      <div className=\"border border-secondary-border bg-surface-muted/40 p-1\">\n        <ShortcutInput\n          variant=\"ghost\"\n          defaultValue={{\n            ctrlOrMeta: true,\n            shift: false,\n            alt: false,\n            key: 'V',\n          }}\n        />\n      </div>\n    </div>\n  </div>\n);"
+          ]
+        },
+        "components-shortcutinput--states": {
+          "id": "components-shortcutinput--states",
+          "name": "States",
+          "snippet": "const States = function Render() {\n  const [mountMac, setMountMac] = useState(false);\n\n  return (\n    <div className=\"flex flex-col gap-4 font-sans text-xs\">\n      <div className=\"flex flex-col gap-1\">\n        <span className=\"text-muted-foreground\">Empty (Placeholder)</span>\n        <ShortcutInput\n          placeholder=\"클릭 후 단축키 입력\"\n          value={{ ctrlOrMeta: false, shift: false, alt: false, key: '' }}\n        />\n      </div>\n      <div className=\"flex flex-col gap-1\">\n        <span className=\"text-muted-foreground\">\n          Modifier Required (allowSingleKey=false)\n        </span>\n        <ShortcutInput\n          allowSingleKey={false}\n          placeholder=\"Ctrl/Alt/Shift 조합만 허용\"\n        />\n      </div>\n      <div className=\"flex flex-col gap-1\">\n        <span className=\"text-muted-foreground\">ReadOnly</span>\n        <ShortcutInput\n          readOnly\n          value={{ ctrlOrMeta: true, shift: false, alt: false, key: 'Z' }}\n        />\n      </div>\n      <div className=\"flex flex-col gap-1\">\n        <span className=\"text-muted-foreground\">Disabled</span>\n        <ShortcutInput\n          disabled\n          value={{ ctrlOrMeta: true, shift: false, alt: false, key: 'Y' }}\n        />\n      </div>\n      <button\n        type=\"button\"\n        className=\"self-start text-xs underline\"\n        onClick={() => setMountMac(true)}\n      >\n        macOS 단축키 마운트\n      </button>\n      {mountMac && (\n        <ShortcutInput\n          placeholder=\"맥 단축키\"\n          defaultValue={{\n            ctrlOrMeta: true,\n            shift: false,\n            alt: false,\n            key: 'K',\n          }}\n        />\n      )}\n    </div>\n  );\n};",
+          "template": [
+            "const States = function Render() {\n  const [mountMac, setMountMac] = useState(false);\n\n  return (\n    <div className=\"flex flex-col gap-4 font-sans text-xs\">\n      <div className=\"flex flex-col gap-1\">\n        <span className=\"text-muted-foreground\">Empty (Placeholder)</span>\n        <ShortcutInput\n          placeholder=\"클릭 후 단축키 입력\"\n          value={{ ctrlOrMeta: false, shift: false, alt: false, key: '' }}\n        />\n      </div>\n      <div className=\"flex flex-col gap-1\">\n        <span className=\"text-muted-foreground\">\n          Modifier Required (allowSingleKey=false)\n        </span>\n        <ShortcutInput\n          allowSingleKey={false}\n          placeholder=\"Ctrl/Alt/Shift 조합만 허용\"\n        />\n      </div>\n      <div className=\"flex flex-col gap-1\">\n        <span className=\"text-muted-foreground\">ReadOnly</span>\n        <ShortcutInput\n          readOnly\n          value={{ ctrlOrMeta: true, shift: false, alt: false, key: 'Z' }}\n        />\n      </div>\n      <div className=\"flex flex-col gap-1\">\n        <span className=\"text-muted-foreground\">Disabled</span>\n        <ShortcutInput\n          disabled\n          value={{ ctrlOrMeta: true, shift: false, alt: false, key: 'Y' }}\n        />\n      </div>\n      <button\n        type=\"button\"\n        className=\"self-start text-xs underline\"\n        onClick={() => setMountMac(true)}\n      >\n        macOS 단축키 마운트\n      </button>\n      {mountMac && (\n        <ShortcutInput\n          placeholder=\"맥 단축키\"\n          defaultValue={{\n            ctrlOrMeta: true,\n            shift: false,\n            alt: false,\n            key: 'K',\n          }}\n        />\n      )}\n    </div>\n  );\n};"
+          ]
+        },
+        "components-shortcutinput--controlled": {
+          "id": "components-shortcutinput--controlled",
+          "name": "Controlled",
+          "snippet": "const Controlled = () => <ControlledShortcutDemo\n  onChange={fn()}\n  onClear={fn()}\n  variant=\"default\"\n  size=\"md\"\n  clearable\n  allowSingleKey\n  disabled={false}\n  readOnly={false}\n/>;",
+          "template": [
+            "const Controlled = () => <ControlledShortcutDemo",
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n  onChange={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClear",
+              "text": "\n  onClear={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n  variant=\"default\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n  size=\"md\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "clearable",
+              "text": "\n  clearable",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "allowSingleKey",
+              "text": "\n  allowSingleKey",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n  disabled={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "readOnly",
+              "text": "\n  readOnly={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onChange",
+                "onClear",
+                "variant",
+                "size",
+                "clearable",
+                "allowSingleKey",
+                "disabled",
+                "readOnly"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

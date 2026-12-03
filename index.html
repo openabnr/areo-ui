@@ -48,15 +48,17 @@
     
     <link href="./sb-addons/storybook-core-server-presets-0/common-manager-bundle.js" rel="modulepreload" />
     
-    <link href="./sb-addons/chromatic-com-storybook-1/manager-bundle.js" rel="modulepreload" />
+    <link href="./sb-addons/storybook-react-docs-1/register-print-hole-bundle.js" rel="modulepreload" />
     
-    <link href="./sb-addons/vitest-2/manager-bundle.js" rel="modulepreload" />
+    <link href="./sb-addons/chromatic-com-storybook-2/manager-bundle.js" rel="modulepreload" />
     
-    <link href="./sb-addons/a11y-3/manager-bundle.js" rel="modulepreload" />
+    <link href="./sb-addons/vitest-3/manager-bundle.js" rel="modulepreload" />
     
-    <link href="./sb-addons/docs-4/manager-bundle.js" rel="modulepreload" />
+    <link href="./sb-addons/a11y-4/manager-bundle.js" rel="modulepreload" />
     
-    <link href="./sb-addons/onboarding-5/manager-bundle.js" rel="modulepreload" />
+    <link href="./sb-addons/docs-5/manager-bundle.js" rel="modulepreload" />
+    
+    <link href="./sb-addons/onboarding-6/manager-bundle.js" rel="modulepreload" />
       <meta
   http-equiv="Cache-Control"
   content="no-cache, no-store, must-revalidate"
@@ -83,16 +85,15 @@
         
           window['FEATURES'] = {
   "actions": true,
-  "argTypeTargetsV7": true,
   "babelRemoveBugfixes": false,
   "backgrounds": true,
-  "changeDetection": true,
-  "componentsManifest": false,
+  "componentsManifest": true,
+  "experimentalChunkedPreviewRuntime": false,
+  "experimentalLiveServerSnippets": true,
   "controls": true,
-  "disallowImplicitActionsInRenderV8": true,
+  "docgenServer": true,
   "highlight": true,
   "interactions": true,
-  "legacyDecoratorFileOrder": false,
   "measure": true,
   "outline": true,
   "menuOnboardingChecklist": true,
@@ -126,8 +127,6 @@
         
       
         
-      
-        
           window['TAGS_OPTIONS'] = {};
         
       
@@ -154,15 +153,17 @@
       
         import './sb-addons/storybook-core-server-presets-0/common-manager-bundle.js';
       
-        import './sb-addons/chromatic-com-storybook-1/manager-bundle.js';
+        import './sb-addons/storybook-react-docs-1/register-print-hole-bundle.js';
       
-        import './sb-addons/vitest-2/manager-bundle.js';
+        import './sb-addons/chromatic-com-storybook-2/manager-bundle.js';
       
-        import './sb-addons/a11y-3/manager-bundle.js';
+        import './sb-addons/vitest-3/manager-bundle.js';
       
-        import './sb-addons/docs-4/manager-bundle.js';
+        import './sb-addons/a11y-4/manager-bundle.js';
       
-        import './sb-addons/onboarding-5/manager-bundle.js';
+        import './sb-addons/docs-5/manager-bundle.js';
+      
+        import './sb-addons/onboarding-6/manager-bundle.js';
       
 
       import './sb-manager/runtime.js';

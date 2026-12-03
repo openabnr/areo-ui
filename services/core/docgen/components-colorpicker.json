@@ -1,0 +1,845 @@
+{
+  "components": {
+    "components-colorpicker": {
+      "id": "components-colorpicker",
+      "path": "./src/components/ColorPicker.stories.tsx",
+      "name": "ColorPicker",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ColorPicker",
+        "exportName": "ColorPicker",
+        "filePath": "src/components/ColorPicker.tsx",
+        "props": {
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"lg\" | \"md\" | \"sm\"",
+              "value": [
+                {
+                  "value": "\"lg\""
+                },
+                {
+                  "value": "\"md\""
+                },
+                {
+                  "value": "\"sm\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'md'"
+            },
+            "parent": {
+              "name": "ColorPickerProps",
+              "fileName": "src/components/ColorPicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ColorPickerProps",
+                "fileName": "src/components/ColorPicker.tsx"
+              }
+            ]
+          },
+          "open": {
+            "name": "open",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "색상 선택 팝오버 열림 상태 (Controlled)",
+            "defaultValue": null,
+            "parent": {
+              "name": "ColorPickerProps",
+              "fileName": "src/components/ColorPicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ColorPickerProps",
+                "fileName": "src/components/ColorPicker.tsx"
+              }
+            ]
+          },
+          "defaultOpen": {
+            "name": "defaultOpen",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "색상 선택 팝오버 초기 열림 상태 (Uncontrolled)",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "ColorPickerProps",
+              "fileName": "src/components/ColorPicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ColorPickerProps",
+                "fileName": "src/components/ColorPicker.tsx"
+              }
+            ]
+          },
+          "onOpenChange": {
+            "name": "onOpenChange",
+            "required": false,
+            "type": {
+              "name": "(open: boolean) => void"
+            },
+            "description": "색상 선택 팝오버 열림/닫힘 상태 변경 시 호출되는 콜백",
+            "defaultValue": null,
+            "parent": {
+              "name": "ColorPickerProps",
+              "fileName": "src/components/ColorPicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ColorPickerProps",
+                "fileName": "src/components/ColorPicker.tsx"
+              }
+            ]
+          },
+          "color": {
+            "name": "color",
+            "required": false,
+            "type": {
+              "name": "RgbaColor"
+            },
+            "description": "현재 선택된 RGBA 색상 객체 (Controlled)",
+            "defaultValue": null,
+            "parent": {
+              "name": "ColorPickerProps",
+              "fileName": "src/components/ColorPicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ColorPickerProps",
+                "fileName": "src/components/ColorPicker.tsx"
+              }
+            ]
+          },
+          "defaultColor": {
+            "name": "defaultColor",
+            "required": false,
+            "type": {
+              "name": "RgbaColor"
+            },
+            "description": "초기 선택될 기본 RGBA 색상 객체 (Uncontrolled)",
+            "defaultValue": {
+              "value": "{ r: 255, g: 0, b: 0, a: 1 }"
+            },
+            "parent": {
+              "name": "ColorPickerProps",
+              "fileName": "src/components/ColorPicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ColorPickerProps",
+                "fileName": "src/components/ColorPicker.tsx"
+              }
+            ]
+          },
+          "onChangeColor": {
+            "name": "onChangeColor",
+            "required": false,
+            "type": {
+              "name": "(color: RgbaColor) => void"
+            },
+            "description": "색상이 변경될 때마다 호출되는 콜백",
+            "defaultValue": null,
+            "parent": {
+              "name": "ColorPickerProps",
+              "fileName": "src/components/ColorPicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ColorPickerProps",
+                "fileName": "src/components/ColorPicker.tsx"
+              }
+            ]
+          },
+          "disableAlpha": {
+            "name": "disableAlpha",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "투명도(Alpha) 채널 슬라이더 및 입력 숨김 여부",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "ColorPickerProps",
+              "fileName": "src/components/ColorPicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ColorPickerProps",
+                "fileName": "src/components/ColorPicker.tsx"
+              }
+            ]
+          },
+          "disableInput": {
+            "name": "disableInput",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "HEX/RGBA 직접 텍스트 입력 필드 숨김 여부",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "ColorPickerProps",
+              "fileName": "src/components/ColorPicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ColorPickerProps",
+                "fileName": "src/components/ColorPicker.tsx"
+              }
+            ]
+          },
+          "disableEyeDropper": {
+            "name": "disableEyeDropper",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "화면 색상 추출 스포이드(EyeDropper) 버튼 숨김 여부",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "ColorPickerProps",
+              "fileName": "src/components/ColorPicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ColorPickerProps",
+                "fileName": "src/components/ColorPicker.tsx"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "ColorPickerProps",
+              "fileName": "src/components/ColorPicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ColorPickerProps",
+                "fileName": "src/components/ColorPicker.tsx"
+              }
+            ]
+          },
+          "readOnly": {
+            "name": "readOnly",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "ColorPickerProps",
+              "fileName": "src/components/ColorPicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ColorPickerProps",
+                "fileName": "src/components/ColorPicker.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ColorPickerProps",
+              "fileName": "src/components/ColorPicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ColorPickerProps",
+                "fileName": "src/components/ColorPicker.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLButtonElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ColorPickerProps",
+              "fileName": "src/components/ColorPicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ColorPickerProps",
+                "fileName": "src/components/ColorPicker.tsx"
+              }
+            ]
+          },
+          "side": {
+            "name": "side",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"top\" | \"bottom\" | \"left\" | \"right\" | \"inline-end\" | \"inline-start\"",
+              "value": [
+                {
+                  "value": "\"top\""
+                },
+                {
+                  "value": "\"bottom\""
+                },
+                {
+                  "value": "\"left\""
+                },
+                {
+                  "value": "\"right\""
+                },
+                {
+                  "value": "\"inline-end\""
+                },
+                {
+                  "value": "\"inline-start\""
+                }
+              ]
+            },
+            "description": "Which side of the anchor element to align the popup against.\nMay automatically change to avoid collisions.",
+            "defaultValue": {
+              "value": "'bottom'"
+            },
+            "parent": {
+              "name": "UseAnchorPositioningSharedParameters",
+              "fileName": "node_modules/@base-ui/react/internals/useAnchorPositioning.d.mts"
+            },
+            "declarations": [
+              {
+                "name": "UseAnchorPositioningSharedParameters",
+                "fileName": "node_modules/@base-ui/react/internals/useAnchorPositioning.d.mts"
+              }
+            ]
+          },
+          "align": {
+            "name": "align",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"start\" | \"center\" | \"end\"",
+              "value": [
+                {
+                  "value": "\"start\""
+                },
+                {
+                  "value": "\"center\""
+                },
+                {
+                  "value": "\"end\""
+                }
+              ]
+            },
+            "description": "How to align the popup relative to the specified side.",
+            "defaultValue": {
+              "value": "'start'"
+            },
+            "parent": {
+              "name": "UseAnchorPositioningSharedParameters",
+              "fileName": "node_modules/@base-ui/react/internals/useAnchorPositioning.d.mts"
+            },
+            "declarations": [
+              {
+                "name": "UseAnchorPositioningSharedParameters",
+                "fileName": "node_modules/@base-ui/react/internals/useAnchorPositioning.d.mts"
+              }
+            ]
+          },
+          "container": {
+            "name": "container",
+            "required": false,
+            "type": {
+              "name": "HTMLElement | ShadowRoot | RefObject<HTMLElement | ShadowRoot | null> | null | undefined"
+            },
+            "description": "A parent element to render the portal element into.",
+            "defaultValue": null,
+            "parent": {
+              "name": "PopoverPortalProps",
+              "fileName": "node_modules/@base-ui/react/popover/portal/PopoverPortal.d.mts"
+            },
+            "declarations": [
+              {
+                "name": "PopoverPortalProps",
+                "fileName": "node_modules/@base-ui/react/popover/portal/PopoverPortal.d.mts"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HTMLAttributes",
+              "fileName": "node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "HTMLAttributes",
+                "fileName": "node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "title": {
+            "name": "title",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HTMLAttributes",
+              "fileName": "node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "HTMLAttributes",
+                "fileName": "node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "aria-describedby": {
+            "name": "aria-describedby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Identifies the element (or elements) that describes the object.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AriaAttributes",
+              "fileName": "node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "AriaAttributes",
+                "fileName": "node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "aria-label": {
+            "name": "aria-label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Defines a string value that labels the current element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AriaAttributes",
+              "fileName": "node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "AriaAttributes",
+                "fileName": "node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "aria-labelledby": {
+            "name": "aria-labelledby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Identifies the element (or elements) that labels the current element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AriaAttributes",
+              "fileName": "node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "AriaAttributes",
+                "fileName": "node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "size": {
+          "name": "size",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"lg\" | \"md\" | \"sm\"",
+            "name": "enum",
+            "value": [
+              "lg",
+              "md",
+              "sm"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"lg\" | \"md\" | \"sm\""
+            },
+            "defaultValue": {
+              "summary": "'md'"
+            }
+          }
+        },
+        "open": {
+          "name": "open",
+          "description": "색상 선택 팝오버 열림 상태 (Controlled)",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "defaultOpen": {
+          "name": "defaultOpen",
+          "description": "색상 선택 팝오버 초기 열림 상태 (Uncontrolled)",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "onOpenChange": {
+          "name": "onOpenChange",
+          "description": "색상 선택 팝오버 열림/닫힘 상태 변경 시 호출되는 콜백",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(open: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(open: boolean) => void"
+            }
+          }
+        },
+        "color": {
+          "name": "color",
+          "description": "현재 선택된 RGBA 색상 객체 (Controlled)",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "RgbaColor"
+          },
+          "table": {
+            "type": {
+              "summary": "RgbaColor"
+            }
+          }
+        },
+        "defaultColor": {
+          "name": "defaultColor",
+          "description": "초기 선택될 기본 RGBA 색상 객체 (Uncontrolled)",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "RgbaColor"
+          },
+          "table": {
+            "type": {
+              "summary": "RgbaColor"
+            },
+            "defaultValue": {
+              "summary": "{ r: 255, g: 0, b: 0, a: 1 }"
+            }
+          }
+        },
+        "onChangeColor": {
+          "name": "onChangeColor",
+          "description": "색상이 변경될 때마다 호출되는 콜백",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(color: RgbaColor) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(color: RgbaColor) => void"
+            }
+          }
+        },
+        "disableAlpha": {
+          "name": "disableAlpha",
+          "description": "투명도(Alpha) 채널 슬라이더 및 입력 숨김 여부",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "disableInput": {
+          "name": "disableInput",
+          "description": "HEX/RGBA 직접 텍스트 입력 필드 숨김 여부",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "disableEyeDropper": {
+          "name": "disableEyeDropper",
+          "description": "화면 색상 추출 스포이드(EyeDropper) 버튼 숨김 여부",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "readOnly": {
+          "name": "readOnly",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLButtonElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLButtonElement> | undefined"
+            }
+          }
+        },
+        "side": {
+          "name": "side",
+          "description": "Which side of the anchor element to align the popup against.\nMay automatically change to avoid collisions.",
+          "type": {
+            "required": false,
+            "raw": "\"top\" | \"bottom\" | \"left\" | \"right\" | \"inline-end\" | \"inline-start\"",
+            "name": "enum",
+            "value": [
+              "top",
+              "bottom",
+              "left",
+              "right",
+              "inline-end",
+              "inline-start"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"top\" | \"bottom\" | \"left\" | \"right\" | \"inline-end\" | \"inline-start\""
+            },
+            "defaultValue": {
+              "summary": "'bottom'"
+            }
+          }
+        },
+        "align": {
+          "name": "align",
+          "description": "How to align the popup relative to the specified side.",
+          "type": {
+            "required": false,
+            "raw": "\"start\" | \"center\" | \"end\"",
+            "name": "enum",
+            "value": [
+              "start",
+              "center",
+              "end"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"start\" | \"center\" | \"end\""
+            },
+            "defaultValue": {
+              "summary": "'start'"
+            }
+          }
+        },
+        "container": {
+          "name": "container",
+          "description": "A parent element to render the portal element into.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "HTMLElement | ShadowRoot | RefObject<HTMLElement | ShadowRoot | null> | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "HTMLElement | ShadowRoot | RefObject<HTMLElement | ShadowRoot | null> | null | undefined"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "title": {
+          "name": "title",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-describedby": {
+          "name": "aria-describedby",
+          "description": "Identifies the element (or elements) that describes the object.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-label": {
+          "name": "aria-label",
+          "description": "Defines a string value that labels the current element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-labelledby": {
+          "name": "aria-labelledby",
+          "description": "Identifies the element (or elements) that labels the current element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,502 @@
+{
+  "components": {
+    "components-propertytable": {
+      "id": "components-propertytable",
+      "path": "./src/components/PropertyTable.stories.tsx",
+      "name": "PropertyTable",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "PropertyTable",
+        "exportName": "PropertyTable",
+        "filePath": "src/components/PropertyTable.tsx",
+        "props": {
+          "headers": {
+            "name": "headers",
+            "required": true,
+            "type": {
+              "name": "PropTableHeader[]",
+              "element": {
+                "name": "PropTableHeader"
+              }
+            },
+            "description": "테이블 헤더 컬럼 정의 배열",
+            "defaultValue": null,
+            "parent": {
+              "name": "PropertyTableProps",
+              "fileName": "src/components/PropertyTable.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PropertyTableProps",
+                "fileName": "src/components/PropertyTable.tsx"
+              }
+            ]
+          },
+          "visibleHeaders": {
+            "name": "visibleHeaders",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "테이블 헤더(thead) 표시 여부",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "PropertyTableProps",
+              "fileName": "src/components/PropertyTable.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PropertyTableProps",
+                "fileName": "src/components/PropertyTable.tsx"
+              }
+            ]
+          },
+          "headerStyle": {
+            "name": "headerStyle",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "헤더 영역에 적용할 인라인 스타일",
+            "defaultValue": null,
+            "parent": {
+              "name": "PropertyTableProps",
+              "fileName": "src/components/PropertyTable.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PropertyTableProps",
+                "fileName": "src/components/PropertyTable.tsx"
+              }
+            ]
+          },
+          "minCellWidth": {
+            "name": "minCellWidth",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "컬럼 리사이즈 시 허용되는 최소 셀 너비 (px)",
+            "defaultValue": {
+              "value": "60"
+            },
+            "parent": {
+              "name": "PropertyTableProps",
+              "fileName": "src/components/PropertyTable.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PropertyTableProps",
+                "fileName": "src/components/PropertyTable.tsx"
+              }
+            ]
+          },
+          "tableWidthFixed": {
+            "name": "tableWidthFixed",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "table-layout: fixed 적용으로 컬럼 너비 고정 여부",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "PropertyTableProps",
+              "fileName": "src/components/PropertyTable.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PropertyTableProps",
+                "fileName": "src/components/PropertyTable.tsx"
+              }
+            ]
+          },
+          "noScroll": {
+            "name": "noScroll",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "내부 스크롤바 비활성화 여부",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "PropertyTableProps",
+              "fileName": "src/components/PropertyTable.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PropertyTableProps",
+                "fileName": "src/components/PropertyTable.tsx"
+              }
+            ]
+          },
+          "resizableColumn": {
+            "name": "resizableColumn",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "헤더 경계선 드래그를 통한 컬럼 너비 조절 허용 여부",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "PropertyTableProps",
+              "fileName": "src/components/PropertyTable.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PropertyTableProps",
+                "fileName": "src/components/PropertyTable.tsx"
+              }
+            ]
+          },
+          "content": {
+            "name": "content",
+            "required": false,
+            "type": {
+              "name": "ReactNode | (() => ReactNode)"
+            },
+            "description": "테이블 본문(tbody)에 렌더링할 행 요소 또는 렌더 함수",
+            "defaultValue": null,
+            "parent": {
+              "name": "PropertyTableProps",
+              "fileName": "src/components/PropertyTable.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PropertyTableProps",
+                "fileName": "src/components/PropertyTable.tsx"
+              }
+            ]
+          },
+          "virtualize": {
+            "name": "virtualize",
+            "required": false,
+            "type": {
+              "name": "VirtualizeOptions"
+            },
+            "description": "대용량 행 가상 스크롤 렌더링 옵션",
+            "defaultValue": null,
+            "parent": {
+              "name": "PropertyTableProps",
+              "fileName": "src/components/PropertyTable.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PropertyTableProps",
+                "fileName": "src/components/PropertyTable.tsx"
+              }
+            ]
+          },
+          "onItemClick": {
+            "name": "onItemClick",
+            "required": false,
+            "type": {
+              "name": "(index: number) => void"
+            },
+            "description": "행 클릭 시 해당 행 인덱스와 함께 호출되는 콜백",
+            "defaultValue": null,
+            "parent": {
+              "name": "PropertyTableProps",
+              "fileName": "src/components/PropertyTable.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PropertyTableProps",
+                "fileName": "src/components/PropertyTable.tsx"
+              }
+            ]
+          },
+          "checkProps": {
+            "name": "checkProps",
+            "required": false,
+            "type": {
+              "name": "PropertyTableCheckProps"
+            },
+            "description": "체크박스 컬럼 활성화 및 선택 상태 제어 옵션",
+            "defaultValue": null,
+            "parent": {
+              "name": "PropertyTableProps",
+              "fileName": "src/components/PropertyTable.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PropertyTableProps",
+                "fileName": "src/components/PropertyTable.tsx"
+              }
+            ]
+          },
+          "selectIndex": {
+            "name": "selectIndex",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "현재 선택 강조 표시할 행 인덱스",
+            "defaultValue": null,
+            "parent": {
+              "name": "PropertyTableProps",
+              "fileName": "src/components/PropertyTable.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PropertyTableProps",
+                "fileName": "src/components/PropertyTable.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLDivElement> | undefined"
+            },
+            "description": "Allows getting a ref to the component instance.\nOnce the component unmounts, React will set `ref.current` to `null`\n(or call the ref with `null` if you passed a callback ref).",
+            "defaultValue": null,
+            "parent": {
+              "name": "PropertyTableProps",
+              "fileName": "src/components/PropertyTable.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PropertyTableProps",
+                "fileName": "src/components/PropertyTable.tsx"
+              }
+            ]
+          },
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "\"default\" | \"selectable\" | null | undefined"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'default'"
+            }
+          }
+        }
+      },
+      "argTypes": {
+        "headers": {
+          "name": "headers",
+          "description": "테이블 헤더 컬럼 정의 배열",
+          "type": {
+            "required": true,
+            "raw": "PropTableHeader[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "PropTableHeader"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "PropTableHeader[]"
+            }
+          }
+        },
+        "visibleHeaders": {
+          "name": "visibleHeaders",
+          "description": "테이블 헤더(thead) 표시 여부",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "headerStyle": {
+          "name": "headerStyle",
+          "description": "헤더 영역에 적용할 인라인 스타일",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "minCellWidth": {
+          "name": "minCellWidth",
+          "description": "컬럼 리사이즈 시 허용되는 최소 셀 너비 (px)",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "60"
+            }
+          }
+        },
+        "tableWidthFixed": {
+          "name": "tableWidthFixed",
+          "description": "table-layout: fixed 적용으로 컬럼 너비 고정 여부",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "noScroll": {
+          "name": "noScroll",
+          "description": "내부 스크롤바 비활성화 여부",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "resizableColumn": {
+          "name": "resizableColumn",
+          "description": "헤더 경계선 드래그를 통한 컬럼 너비 조절 허용 여부",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "content": {
+          "name": "content",
+          "description": "테이블 본문(tbody)에 렌더링할 행 요소 또는 렌더 함수",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode | (() => ReactNode)"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode | (() => ReactNode)"
+            }
+          }
+        },
+        "virtualize": {
+          "name": "virtualize",
+          "description": "대용량 행 가상 스크롤 렌더링 옵션",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "VirtualizeOptions"
+          },
+          "table": {
+            "type": {
+              "summary": "VirtualizeOptions"
+            }
+          }
+        },
+        "onItemClick": {
+          "name": "onItemClick",
+          "description": "행 클릭 시 해당 행 인덱스와 함께 호출되는 콜백",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(index: number) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(index: number) => void"
+            }
+          }
+        },
+        "checkProps": {
+          "name": "checkProps",
+          "description": "체크박스 컬럼 활성화 및 선택 상태 제어 옵션",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "PropertyTableCheckProps"
+          },
+          "table": {
+            "type": {
+              "summary": "PropertyTableCheckProps"
+            }
+          }
+        },
+        "selectIndex": {
+          "name": "selectIndex",
+          "description": "현재 선택 강조 표시할 행 인덱스",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "Allows getting a ref to the component instance.\nOnce the component unmounts, React will set `ref.current` to `null`\n(or call the ref with `null` if you passed a callback ref).",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLDivElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLDivElement> | undefined"
+            }
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "\"default\" | \"selectable\" | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "\"default\" | \"selectable\" | null | undefined"
+            },
+            "defaultValue": {
+              "summary": "'default'"
+            }
+          }
+        }
+      }
+    }
+  }
+}

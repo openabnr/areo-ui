@@ -1,0 +1,1155 @@
+{
+  "components": {
+    "components-select": {
+      "id": "components-select",
+      "path": "./src/components/Select.stories.tsx",
+      "name": "SimpleSelect",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "SimpleSelect",
+        "exportName": "SimpleSelect",
+        "filePath": "src/components/Select.tsx",
+        "props": {
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The id of the Select.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SimpleSelectProps",
+              "fileName": "src/components/Select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SimpleSelectProps",
+                "fileName": "src/components/Select.tsx"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SimpleSelectProps",
+              "fileName": "src/components/Select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SimpleSelectProps",
+                "fileName": "src/components/Select.tsx"
+              }
+            ]
+          },
+          "defaultValue": {
+            "name": "defaultValue",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "''"
+            },
+            "parent": {
+              "name": "SimpleSelectProps",
+              "fileName": "src/components/Select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SimpleSelectProps",
+                "fileName": "src/components/Select.tsx"
+              }
+            ]
+          },
+          "items": {
+            "name": "items",
+            "required": true,
+            "type": {
+              "name": "SelectItemValue[]",
+              "element": {
+                "name": "SelectItemValue"
+              }
+            },
+            "description": "드롭다운 목록에 표시할 선택 항목 배열",
+            "defaultValue": null,
+            "parent": {
+              "name": "SimpleSelectProps",
+              "fileName": "src/components/Select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SimpleSelectProps",
+                "fileName": "src/components/Select.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SimpleSelectProps",
+              "fileName": "src/components/Select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SimpleSelectProps",
+                "fileName": "src/components/Select.tsx"
+              }
+            ]
+          },
+          "name": {
+            "name": "name",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Identifies the field when a form is submitted.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SimpleSelectProps",
+              "fileName": "src/components/Select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SimpleSelectProps",
+                "fileName": "src/components/Select.tsx"
+              }
+            ]
+          },
+          "placeholder": {
+            "name": "placeholder",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SimpleSelectProps",
+              "fileName": "src/components/Select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SimpleSelectProps",
+                "fileName": "src/components/Select.tsx"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Whether the component should ignore user interaction.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "SimpleSelectProps",
+              "fileName": "src/components/Select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SimpleSelectProps",
+                "fileName": "src/components/Select.tsx"
+              }
+            ]
+          },
+          "readOnly": {
+            "name": "readOnly",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Whether the user should be unable to choose a different option from the select popup.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "SimpleSelectProps",
+              "fileName": "src/components/Select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SimpleSelectProps",
+                "fileName": "src/components/Select.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLButtonElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SimpleSelectProps",
+              "fileName": "src/components/Select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SimpleSelectProps",
+                "fileName": "src/components/Select.tsx"
+              }
+            ]
+          },
+          "emptyItem": {
+            "name": "emptyItem",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "선택 해제(빈 값) 옵션으로 목록 최상단에 표시할 항목 텍스트 또는 노드",
+            "defaultValue": {
+              "value": "'선택'"
+            },
+            "parent": {
+              "name": "SimpleSelectProps",
+              "fileName": "src/components/Select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SimpleSelectProps",
+                "fileName": "src/components/Select.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"sm\" | \"md\" | \"lg\"",
+              "value": [
+                {
+                  "value": "\"sm\""
+                },
+                {
+                  "value": "\"md\""
+                },
+                {
+                  "value": "\"lg\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'md'"
+            },
+            "parent": {
+              "name": "SimpleSelectProps",
+              "fileName": "src/components/Select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SimpleSelectProps",
+                "fileName": "src/components/Select.tsx"
+              }
+            ]
+          },
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"default\" | \"ghost\"",
+              "value": [
+                {
+                  "value": "\"default\""
+                },
+                {
+                  "value": "\"ghost\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'default'"
+            },
+            "parent": {
+              "name": "SimpleSelectProps",
+              "fileName": "src/components/Select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SimpleSelectProps",
+                "fileName": "src/components/Select.tsx"
+              }
+            ]
+          },
+          "container": {
+            "name": "container",
+            "required": false,
+            "type": {
+              "name": "HTMLElement | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SimpleSelectProps",
+              "fileName": "src/components/Select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SimpleSelectProps",
+                "fileName": "src/components/Select.tsx"
+              }
+            ]
+          },
+          "withValue": {
+            "name": "withValue",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "선택 항목 우측에 실제 value 코드를 보조 텍스트로 함께 표시할지 여부",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "SimpleSelectProps",
+              "fileName": "src/components/Select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SimpleSelectProps",
+                "fileName": "src/components/Select.tsx"
+              }
+            ]
+          },
+          "onValueChange": {
+            "name": "onValueChange",
+            "required": false,
+            "type": {
+              "name": "(value: string, item?: SelectItemValue | undefined) => void"
+            },
+            "description": "선택 값 변경 시 선택된 value 및 원본 아이템 객체와 함께 호출되는 콜백",
+            "defaultValue": null,
+            "parent": {
+              "name": "SimpleSelectProps",
+              "fileName": "src/components/Select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SimpleSelectProps",
+                "fileName": "src/components/Select.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SelectRootProps",
+              "fileName": "node_modules/@base-ui/react/select/root/SelectRoot.d.mts"
+            },
+            "declarations": [
+              {
+                "name": "SelectRootProps",
+                "fileName": "node_modules/@base-ui/react/select/root/SelectRoot.d.mts"
+              }
+            ]
+          },
+          "inputRef": {
+            "name": "inputRef",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLInputElement> | undefined"
+            },
+            "description": "A ref to access the hidden input element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SelectRootProps",
+              "fileName": "node_modules/@base-ui/react/select/root/SelectRoot.d.mts"
+            },
+            "declarations": [
+              {
+                "name": "SelectRootProps",
+                "fileName": "node_modules/@base-ui/react/select/root/SelectRoot.d.mts"
+              }
+            ]
+          },
+          "form": {
+            "name": "form",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Identifies the form that owns the hidden input.\nUseful when the select is rendered outside the form.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SelectRootProps",
+              "fileName": "node_modules/@base-ui/react/select/root/SelectRoot.d.mts"
+            },
+            "declarations": [
+              {
+                "name": "SelectRootProps",
+                "fileName": "node_modules/@base-ui/react/select/root/SelectRoot.d.mts"
+              }
+            ]
+          },
+          "autoComplete": {
+            "name": "autoComplete",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Provides a hint to the browser for autofill.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SelectRootProps",
+              "fileName": "node_modules/@base-ui/react/select/root/SelectRoot.d.mts"
+            },
+            "declarations": [
+              {
+                "name": "SelectRootProps",
+                "fileName": "node_modules/@base-ui/react/select/root/SelectRoot.d.mts"
+              }
+            ]
+          },
+          "required": {
+            "name": "required",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Whether the user must choose a value before submitting a form.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "SelectRootProps",
+              "fileName": "node_modules/@base-ui/react/select/root/SelectRoot.d.mts"
+            },
+            "declarations": [
+              {
+                "name": "SelectRootProps",
+                "fileName": "node_modules/@base-ui/react/select/root/SelectRoot.d.mts"
+              }
+            ]
+          },
+          "multiple": {
+            "name": "multiple",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Whether multiple items can be selected.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "SelectRootProps",
+              "fileName": "node_modules/@base-ui/react/select/root/SelectRoot.d.mts"
+            },
+            "declarations": [
+              {
+                "name": "SelectRootProps",
+                "fileName": "node_modules/@base-ui/react/select/root/SelectRoot.d.mts"
+              }
+            ]
+          },
+          "highlightItemOnHover": {
+            "name": "highlightItemOnHover",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Whether moving the pointer over items should highlight them.\nDisabling this prop allows CSS `:hover` to be differentiated from the `:focus` (`data-highlighted`) state.",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "SelectRootProps",
+              "fileName": "node_modules/@base-ui/react/select/root/SelectRoot.d.mts"
+            },
+            "declarations": [
+              {
+                "name": "SelectRootProps",
+                "fileName": "node_modules/@base-ui/react/select/root/SelectRoot.d.mts"
+              }
+            ]
+          },
+          "defaultOpen": {
+            "name": "defaultOpen",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Whether the select popup is initially open.\n\nTo render a controlled select popup, use the `open` prop instead.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "SelectRootProps",
+              "fileName": "node_modules/@base-ui/react/select/root/SelectRoot.d.mts"
+            },
+            "declarations": [
+              {
+                "name": "SelectRootProps",
+                "fileName": "node_modules/@base-ui/react/select/root/SelectRoot.d.mts"
+              }
+            ]
+          },
+          "onOpenChange": {
+            "name": "onOpenChange",
+            "required": false,
+            "type": {
+              "name": "(open: boolean, eventDetails: SelectRootOpenChangeEventDetails) => void"
+            },
+            "description": "Event handler called when the select popup is opened or closed.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SelectRootProps",
+              "fileName": "node_modules/@base-ui/react/select/root/SelectRoot.d.mts"
+            },
+            "declarations": [
+              {
+                "name": "SelectRootProps",
+                "fileName": "node_modules/@base-ui/react/select/root/SelectRoot.d.mts"
+              }
+            ]
+          },
+          "onOpenChangeComplete": {
+            "name": "onOpenChangeComplete",
+            "required": false,
+            "type": {
+              "name": "(open: boolean) => void"
+            },
+            "description": "Event handler called after any animations complete when the select popup is opened or closed.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SelectRootProps",
+              "fileName": "node_modules/@base-ui/react/select/root/SelectRoot.d.mts"
+            },
+            "declarations": [
+              {
+                "name": "SelectRootProps",
+                "fileName": "node_modules/@base-ui/react/select/root/SelectRoot.d.mts"
+              }
+            ]
+          },
+          "open": {
+            "name": "open",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Whether the select popup is currently open.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SelectRootProps",
+              "fileName": "node_modules/@base-ui/react/select/root/SelectRoot.d.mts"
+            },
+            "declarations": [
+              {
+                "name": "SelectRootProps",
+                "fileName": "node_modules/@base-ui/react/select/root/SelectRoot.d.mts"
+              }
+            ]
+          },
+          "modal": {
+            "name": "modal",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Determines if the select enters a modal state when open.\n- `true`: user interaction is limited to the select: document page scroll is locked and pointer interactions on outside elements are disabled.\n- `false`: user interaction with the rest of the document is allowed.\n\nOn touch devices, a `true` modal blocks outside taps but leaves the page scrollable unless the popup spans nearly the full viewport width, matching native iOS behavior.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "SelectRootProps",
+              "fileName": "node_modules/@base-ui/react/select/root/SelectRoot.d.mts"
+            },
+            "declarations": [
+              {
+                "name": "SelectRootProps",
+                "fileName": "node_modules/@base-ui/react/select/root/SelectRoot.d.mts"
+              }
+            ]
+          },
+          "actionsRef": {
+            "name": "actionsRef",
+            "required": false,
+            "type": {
+              "name": "RefObject<SelectRootActions | null>"
+            },
+            "description": "A ref to imperative actions.\n- `unmount`: Ends the closing phase of the select after an externally controlled closing animation finishes.\nCall `preventUnmountOnClose()` in `onOpenChange` first, otherwise the select completes closing on its own.\nWhether it leaves the DOM is decided by `keepMounted` on the portal.\n- `close`: Closes the select imperatively when called.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SelectRootProps",
+              "fileName": "node_modules/@base-ui/react/select/root/SelectRoot.d.mts"
+            },
+            "declarations": [
+              {
+                "name": "SelectRootProps",
+                "fileName": "node_modules/@base-ui/react/select/root/SelectRoot.d.mts"
+              }
+            ]
+          },
+          "itemToStringLabel": {
+            "name": "itemToStringLabel",
+            "required": false,
+            "type": {
+              "name": "(itemValue: unknown) => string"
+            },
+            "description": "When the item values are objects (`<Select.Item value={object}>`), this function converts the object value to a string representation for display in the trigger.\nIf the shape of the object is `{ value, label }`, the label will be used automatically without needing to specify this prop.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SelectRootProps",
+              "fileName": "node_modules/@base-ui/react/select/root/SelectRoot.d.mts"
+            },
+            "declarations": [
+              {
+                "name": "SelectRootProps",
+                "fileName": "node_modules/@base-ui/react/select/root/SelectRoot.d.mts"
+              }
+            ]
+          },
+          "itemToStringValue": {
+            "name": "itemToStringValue",
+            "required": false,
+            "type": {
+              "name": "(itemValue: unknown) => string"
+            },
+            "description": "When the item values are objects (`<Select.Item value={object}>`), this function converts the object value to a string representation for form submission.\nIf the shape of the object is `{ value, label }`, the value will be used automatically without needing to specify this prop.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SelectRootProps",
+              "fileName": "node_modules/@base-ui/react/select/root/SelectRoot.d.mts"
+            },
+            "declarations": [
+              {
+                "name": "SelectRootProps",
+                "fileName": "node_modules/@base-ui/react/select/root/SelectRoot.d.mts"
+              }
+            ]
+          },
+          "isItemEqualToValue": {
+            "name": "isItemEqualToValue",
+            "required": false,
+            "type": {
+              "name": "(itemValue: unknown, value: unknown) => boolean"
+            },
+            "description": "Custom comparison logic used to determine if a select item value matches the current selected value. Useful when item values are objects without matching referentially.\nDefaults to `Object.is` comparison.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SelectRootProps",
+              "fileName": "node_modules/@base-ui/react/select/root/SelectRoot.d.mts"
+            },
+            "declarations": [
+              {
+                "name": "SelectRootProps",
+                "fileName": "node_modules/@base-ui/react/select/root/SelectRoot.d.mts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "id": {
+          "name": "id",
+          "description": "The id of the Select.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "defaultValue": {
+          "name": "defaultValue",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "''"
+            }
+          }
+        },
+        "items": {
+          "name": "items",
+          "description": "드롭다운 목록에 표시할 선택 항목 배열",
+          "type": {
+            "required": true,
+            "raw": "SelectItemValue[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "SelectItemValue"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "SelectItemValue[]"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "name": {
+          "name": "name",
+          "description": "Identifies the field when a form is submitted.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "placeholder": {
+          "name": "placeholder",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "Whether the component should ignore user interaction.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "readOnly": {
+          "name": "readOnly",
+          "description": "Whether the user should be unable to choose a different option from the select popup.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLButtonElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLButtonElement> | undefined"
+            }
+          }
+        },
+        "emptyItem": {
+          "name": "emptyItem",
+          "description": "선택 해제(빈 값) 옵션으로 목록 최상단에 표시할 항목 텍스트 또는 노드",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            },
+            "defaultValue": {
+              "summary": "'선택'"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"sm\" | \"md\" | \"lg\"",
+            "name": "enum",
+            "value": [
+              "sm",
+              "md",
+              "lg"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"sm\" | \"md\" | \"lg\""
+            },
+            "defaultValue": {
+              "summary": "'md'"
+            }
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"default\" | \"ghost\"",
+            "name": "enum",
+            "value": [
+              "default",
+              "ghost"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"default\" | \"ghost\""
+            },
+            "defaultValue": {
+              "summary": "'default'"
+            }
+          }
+        },
+        "container": {
+          "name": "container",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "HTMLElement | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "HTMLElement | null | undefined"
+            }
+          }
+        },
+        "withValue": {
+          "name": "withValue",
+          "description": "선택 항목 우측에 실제 value 코드를 보조 텍스트로 함께 표시할지 여부",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "onValueChange": {
+          "name": "onValueChange",
+          "description": "선택 값 변경 시 선택된 value 및 원본 아이템 객체와 함께 호출되는 콜백",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(value: string, item?: SelectItemValue | undefined) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(value: string, item?: SelectItemValue | undefined) => void"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "inputRef": {
+          "name": "inputRef",
+          "description": "A ref to access the hidden input element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLInputElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLInputElement> | undefined"
+            }
+          }
+        },
+        "form": {
+          "name": "form",
+          "description": "Identifies the form that owns the hidden input.\nUseful when the select is rendered outside the form.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "autoComplete": {
+          "name": "autoComplete",
+          "description": "Provides a hint to the browser for autofill.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "required": {
+          "name": "required",
+          "description": "Whether the user must choose a value before submitting a form.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "multiple": {
+          "name": "multiple",
+          "description": "Whether multiple items can be selected.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "highlightItemOnHover": {
+          "name": "highlightItemOnHover",
+          "description": "Whether moving the pointer over items should highlight them.\nDisabling this prop allows CSS `:hover` to be differentiated from the `:focus` (`data-highlighted`) state.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "defaultOpen": {
+          "name": "defaultOpen",
+          "description": "Whether the select popup is initially open.\n\nTo render a controlled select popup, use the `open` prop instead.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "onOpenChange": {
+          "name": "onOpenChange",
+          "description": "Event handler called when the select popup is opened or closed.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(open: boolean, eventDetails: SelectRootOpenChangeEventDetails) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(open: boolean, eventDetails: SelectRootOpenChangeEventDetails) => void"
+            }
+          }
+        },
+        "onOpenChangeComplete": {
+          "name": "onOpenChangeComplete",
+          "description": "Event handler called after any animations complete when the select popup is opened or closed.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(open: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(open: boolean) => void"
+            }
+          }
+        },
+        "open": {
+          "name": "open",
+          "description": "Whether the select popup is currently open.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "modal": {
+          "name": "modal",
+          "description": "Determines if the select enters a modal state when open.\n- `true`: user interaction is limited to the select: document page scroll is locked and pointer interactions on outside elements are disabled.\n- `false`: user interaction with the rest of the document is allowed.\n\nOn touch devices, a `true` modal blocks outside taps but leaves the page scrollable unless the popup spans nearly the full viewport width, matching native iOS behavior.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "actionsRef": {
+          "name": "actionsRef",
+          "description": "A ref to imperative actions.\n- `unmount`: Ends the closing phase of the select after an externally controlled closing animation finishes.\nCall `preventUnmountOnClose()` in `onOpenChange` first, otherwise the select completes closing on its own.\nWhether it leaves the DOM is decided by `keepMounted` on the portal.\n- `close`: Closes the select imperatively when called.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "RefObject<SelectRootActions | null>"
+          },
+          "table": {
+            "type": {
+              "summary": "RefObject<SelectRootActions | null>"
+            }
+          }
+        },
+        "itemToStringLabel": {
+          "name": "itemToStringLabel",
+          "description": "When the item values are objects (`<Select.Item value={object}>`), this function converts the object value to a string representation for display in the trigger.\nIf the shape of the object is `{ value, label }`, the label will be used automatically without needing to specify this prop.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(itemValue: unknown) => string"
+          },
+          "table": {
+            "type": {
+              "summary": "(itemValue: unknown) => string"
+            }
+          }
+        },
+        "itemToStringValue": {
+          "name": "itemToStringValue",
+          "description": "When the item values are objects (`<Select.Item value={object}>`), this function converts the object value to a string representation for form submission.\nIf the shape of the object is `{ value, label }`, the value will be used automatically without needing to specify this prop.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(itemValue: unknown) => string"
+          },
+          "table": {
+            "type": {
+              "summary": "(itemValue: unknown) => string"
+            }
+          }
+        },
+        "isItemEqualToValue": {
+          "name": "isItemEqualToValue",
+          "description": "Custom comparison logic used to determine if a select item value matches the current selected value. Useful when item values are objects without matching referentially.\nDefaults to `Object.is` comparison.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(itemValue: unknown, value: unknown) => boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "(itemValue: unknown, value: unknown) => boolean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "components": {
+    "components-toast": {
+      "id": "components-toast",
+      "name": "Toaster",
+      "path": "./src/components/Toast.stories.tsx",
+      "import": "import { Button, Toaster } from '@openabnr/areo-ui';",
+      "stories": {
+        "components-toast--status-variants": {
+          "id": "components-toast--status-variants",
+          "name": "Status Variants",
+          "snippet": "const StatusVariants = () => <div className=\"flex flex-col gap-4\">\n  <Toaster dismissOnClick />\n  <div className=\"flex flex-wrap gap-2\">\n    <Button\n      size=\"sm\"\n      variant=\"outline-secondary\"\n      onClick={() =>\n        showToastSuccess('레이어 저장이 완료되었습니다.', {\n          description:\n            'PostGIS 데이터베이스에 피처 변경사항이 반영되었습니다.',\n        })\n      }\n    >\n      성공 (Success)\n    </Button>\n\n    <Button\n      size=\"sm\"\n      variant=\"outline-secondary\"\n      onClick={() =>\n        showToastMessage('새로운 세션이 시작되었습니다.', {\n          description: '작업 영역 동기화 채널이 활성화되었습니다.',\n        })\n      }\n    >\n      안내 (Info)\n    </Button>\n\n    <Button\n      size=\"sm\"\n      variant=\"outline-secondary\"\n      onClick={() =>\n        showToastWarning('네트워크 대역폭 경고', {\n          description:\n            'P2P 데이터 채널 레이턴시가 200ms를 초과하고 있습니다.',\n        })\n      }\n    >\n      경고 (Warning)\n    </Button>\n\n    <Button\n      size=\"sm\"\n      variant=\"destructive\"\n      onClick={() =>\n        showToastError('피처 렌더링 실패', {\n          description:\n            '유효하지 않은 지오메트리 형식(Polygon)이 감지되었습니다.',\n        })\n      }\n    >\n      에러 (Error)\n    </Button>\n  </div>\n</div>;",
+          "template": [
+            "const StatusVariants = () => <div className=\"flex flex-col gap-4\">\n  <Toaster",
+            {
+              "kind": "attr",
+              "arg": "dismissOnClick",
+              "text": " dismissOnClick",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "dismissOnClick"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n  <div className=\"flex flex-wrap gap-2\">\n    <Button\n      size=\"sm\"\n      variant=\"outline-secondary\"\n      onClick={() =>\n        showToastSuccess('레이어 저장이 완료되었습니다.', {\n          description:\n            'PostGIS 데이터베이스에 피처 변경사항이 반영되었습니다.',\n        })\n      }\n    >\n      성공 (Success)\n    </Button>\n\n    <Button\n      size=\"sm\"\n      variant=\"outline-secondary\"\n      onClick={() =>\n        showToastMessage('새로운 세션이 시작되었습니다.', {\n          description: '작업 영역 동기화 채널이 활성화되었습니다.',\n        })\n      }\n    >\n      안내 (Info)\n    </Button>\n\n    <Button\n      size=\"sm\"\n      variant=\"outline-secondary\"\n      onClick={() =>\n        showToastWarning('네트워크 대역폭 경고', {\n          description:\n            'P2P 데이터 채널 레이턴시가 200ms를 초과하고 있습니다.',\n        })\n      }\n    >\n      경고 (Warning)\n    </Button>\n\n    <Button\n      size=\"sm\"\n      variant=\"destructive\"\n      onClick={() =>\n        showToastError('피처 렌더링 실패', {\n          description:\n            '유효하지 않은 지오메트리 형식(Polygon)이 감지되었습니다.',\n        })\n      }\n    >\n      에러 (Error)\n    </Button>\n  </div>\n</div>;"
+          ]
+        },
+        "components-toast--click-to-dismiss-comparison": {
+          "id": "components-toast--click-to-dismiss-comparison",
+          "name": "Click To Dismiss Comparison",
+          "snippet": "const ClickToDismissComparison = () => (\n  <div className=\"flex flex-col gap-4\">\n    <Toaster\n      dismissOnClick\n      toastOptions={{ classNames: { toast: 'border-secondary-border' } }}\n    />\n    <div className=\"flex flex-wrap gap-2\">\n      <Button\n        size=\"sm\"\n        variant=\"primary\"\n        onClick={() =>\n          showToastMessage('클릭하면 즉시 사라지는 토스트', {\n            id: 'click-dismiss-toast',\n            description: '토스트 영역 아무 곳이나 클릭해 보세요.',\n          })\n        }\n      >\n        클릭하여 닫기 (기본값)\n      </Button>\n\n      <Button\n        size=\"sm\"\n        variant=\"outline-secondary\"\n        onClick={() =>\n          toast('키보드로 닫는 토스트', {\n            description: 'Space 또는 Enter 키로 닫을 수 있습니다.',\n          })\n        }\n      >\n        키보드 닫기 테스트\n      </Button>\n\n      <Button\n        size=\"sm\"\n        variant=\"outline-secondary\"\n        onClick={() =>\n          showToastMessage('Enter 키로 닫는 토스트', {\n            id: 'enter-dismiss-toast',\n          })\n        }\n      >\n        Enter 키 닫기\n      </Button>\n    </div>\n  </div>\n);",
+          "template": [
+            "const ClickToDismissComparison = () => (\n  <div className=\"flex flex-col gap-4\">\n    <Toaster\n      dismissOnClick\n      toastOptions={{ classNames: { toast: 'border-secondary-border' } }}\n    />\n    <div className=\"flex flex-wrap gap-2\">\n      <Button\n        size=\"sm\"\n        variant=\"primary\"\n        onClick={() =>\n          showToastMessage('클릭하면 즉시 사라지는 토스트', {\n            id: 'click-dismiss-toast',\n            description: '토스트 영역 아무 곳이나 클릭해 보세요.',\n          })\n        }\n      >\n        클릭하여 닫기 (기본값)\n      </Button>\n\n      <Button\n        size=\"sm\"\n        variant=\"outline-secondary\"\n        onClick={() =>\n          toast('키보드로 닫는 토스트', {\n            description: 'Space 또는 Enter 키로 닫을 수 있습니다.',\n          })\n        }\n      >\n        키보드 닫기 테스트\n      </Button>\n\n      <Button\n        size=\"sm\"\n        variant=\"outline-secondary\"\n        onClick={() =>\n          showToastMessage('Enter 키로 닫는 토스트', {\n            id: 'enter-dismiss-toast',\n          })\n        }\n      >\n        Enter 키 닫기\n      </Button>\n    </div>\n  </div>\n);"
+          ]
+        },
+        "components-toast--with-interactive-actions": {
+          "id": "components-toast--with-interactive-actions",
+          "name": "With Interactive Actions",
+          "snippet": "const WithInteractiveActions = () => (\n  <div className=\"flex flex-col gap-4\">\n    <Toaster dismissOnClick />\n    <div className=\"flex gap-2\">\n      <Button\n        size=\"sm\"\n        variant=\"outline-secondary\"\n        onClick={() =>\n          toast('벡터 스타일 편집 취소 확인', {\n            description: '저장하지 않은 스타일 정보가 모두 초기화됩니다.',\n            action: {\n              label: '복구',\n              onClick: () => {\n                showToastSuccess('스타일이 복구되었습니다.');\n              },\n            },\n            cancel: {\n              label: '무시',\n              onClick: () => {\n                // 취소 버튼 기본 동작\n              },\n            },\n          })\n        }\n      >\n        Action & Cancel 토스트\n      </Button>\n    </div>\n  </div>\n);",
+          "template": [
+            "const WithInteractiveActions = () => (\n  <div className=\"flex flex-col gap-4\">\n    <Toaster dismissOnClick />\n    <div className=\"flex gap-2\">\n      <Button\n        size=\"sm\"\n        variant=\"outline-secondary\"\n        onClick={() =>\n          toast('벡터 스타일 편집 취소 확인', {\n            description: '저장하지 않은 스타일 정보가 모두 초기화됩니다.',\n            action: {\n              label: '복구',\n              onClick: () => {\n                showToastSuccess('스타일이 복구되었습니다.');\n              },\n            },\n            cancel: {\n              label: '무시',\n              onClick: () => {\n                // 취소 버튼 기본 동작\n              },\n            },\n          })\n        }\n      >\n        Action & Cancel 토스트\n      </Button>\n    </div>\n  </div>\n);"
+          ]
+        },
+        "components-toast--disable-click-to-dismiss": {
+          "id": "components-toast--disable-click-to-dismiss",
+          "name": "Disable Click To Dismiss",
+          "snippet": "const DisableClickToDismiss = () => (\n  <div className=\"flex flex-col gap-4\">\n    <Toaster dismissOnClick={false} />\n    <Button\n      size=\"sm\"\n      variant=\"outline-secondary\"\n      onClick={() => showToastMessage('클릭 닫힘 비활성화 토스트')}\n    >\n      클릭 닫힘 끔\n    </Button>\n  </div>\n);",
+          "template": [
+            "const DisableClickToDismiss = () => (\n  <div className=\"flex flex-col gap-4\">\n    <Toaster dismissOnClick={false} />\n    <Button\n      size=\"sm\"\n      variant=\"outline-secondary\"\n      onClick={() => showToastMessage('클릭 닫힘 비활성화 토스트')}\n    >\n      클릭 닫힘 끔\n    </Button>\n  </div>\n);"
+          ]
+        },
+        "components-toast--async-promise-workflow": {
+          "id": "components-toast--async-promise-workflow",
+          "name": "Async Promise Workflow",
+          "snippet": "const AsyncPromiseWorkflow = () => (\n  <div className=\"flex flex-col gap-4\">\n    <Toaster dismissOnClick />\n    <div className=\"flex gap-2\">\n      <Button\n        size=\"sm\"\n        variant=\"primary\"\n        onClick={() => {\n          const mockAsyncOperation = new Promise<{ layerName: string }>(\n            (resolve, reject) => {\n              setTimeout(() => {\n                if (Math.random() > 0.3) {\n                  resolve({ layerName: 'parcels_2026' });\n                } else {\n                  reject(new Error('서버 커넥션 타임아웃'));\n                }\n              }, 1500);\n            },\n          );\n\n          toast.promise(mockAsyncOperation, {\n            loading: '지오메트리 단순화 및 압축 진행 중...',\n            success: data =>\n              `[${data.layerName}] 레이어가 성공적으로 배포되었습니다.`,\n            error: (err: Error) => `처리 실패: ${err.message}`,\n          });\n        }}\n      >\n        공간 데이터 업로드 시뮬레이션\n      </Button>\n    </div>\n  </div>\n);",
+          "template": [
+            "const AsyncPromiseWorkflow = () => (\n  <div className=\"flex flex-col gap-4\">\n    <Toaster dismissOnClick />\n    <div className=\"flex gap-2\">\n      <Button\n        size=\"sm\"\n        variant=\"primary\"\n        onClick={() => {\n          const mockAsyncOperation = new Promise<{ layerName: string }>(\n            (resolve, reject) => {\n              setTimeout(() => {\n                if (Math.random() > 0.3) {\n                  resolve({ layerName: 'parcels_2026' });\n                } else {\n                  reject(new Error('서버 커넥션 타임아웃'));\n                }\n              }, 1500);\n            },\n          );\n\n          toast.promise(mockAsyncOperation, {\n            loading: '지오메트리 단순화 및 압축 진행 중...',\n            success: data =>\n              `[${data.layerName}] 레이어가 성공적으로 배포되었습니다.`,\n            error: (err: Error) => `처리 실패: ${err.message}`,\n          });\n        }}\n      >\n        공간 데이터 업로드 시뮬레이션\n      </Button>\n    </div>\n  </div>\n);"
+          ]
+        },
+        "components-toast--close-button-fallback-dismiss": {
+          "id": "components-toast--close-button-fallback-dismiss",
+          "name": "Close Button Fallback Dismiss",
+          "snippet": "const CloseButtonFallbackDismiss = () => (\n  <div className=\"flex flex-col gap-4\">\n    <Toaster dismissOnClick closeButton />\n    <Button\n      size=\"sm\"\n      variant=\"outline-secondary\"\n      onClick={() =>\n        showToastMessage('닫기 버튼 폴백 토스트', {\n          description: 'id 없이 closeButton으로 닫힙니다.',\n        })\n      }\n    >\n      닫기 버튼 토스트 열기\n    </Button>\n  </div>\n);",
+          "template": [
+            "const CloseButtonFallbackDismiss = () => (\n  <div className=\"flex flex-col gap-4\">\n    <Toaster dismissOnClick closeButton />\n    <Button\n      size=\"sm\"\n      variant=\"outline-secondary\"\n      onClick={() =>\n        showToastMessage('닫기 버튼 폴백 토스트', {\n          description: 'id 없이 closeButton으로 닫힙니다.',\n        })\n      }\n    >\n      닫기 버튼 토스트 열기\n    </Button>\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

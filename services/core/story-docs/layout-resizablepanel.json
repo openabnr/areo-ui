@@ -1,0 +1,458 @@
+{
+  "components": {
+    "layout-resizablepanel": {
+      "id": "layout-resizablepanel",
+      "name": "ResizablePanel",
+      "path": "./src/components/ResizablePanel.stories.tsx",
+      "import": "import { ResizablePanel } from '@openabnr/areo-ui';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "layout-resizablepanel--default": {
+          "id": "layout-resizablepanel--default",
+          "name": "Default",
+          "snippet": "const Default = () => <div className={HORIZONTAL_STAGE_CLASS}>\n  <ResizablePanel\n    onResizeStart={fn()}\n    onResize={fn()}\n    onResizeStop={fn()}\n    defaultWidth={320}\n    defaultHeight=\"100%\"\n    minWidth={200}\n    maxWidth={600}\n    resizable\n    className=\"border-r\"\n  >\n    <PanelBody\n      title=\"탐색기 패널\"\n      description=\"우측 경계선을 드래그하여 너비를 조절할 수 있습니다.\"\n    />\n  </ResizablePanel>\n\n  <main className=\"flex flex-1 items-center justify-center p-6 text-sm text-muted-foreground\">\n    메인 콘텐츠 영역\n  </main>\n</div>;",
+          "template": [
+            "const Default = () => <div className={HORIZONTAL_STAGE_CLASS}>\n  <ResizablePanel",
+            {
+              "kind": "attr",
+              "arg": "onResizeStart",
+              "text": "\n    onResizeStart={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onResize",
+              "text": "\n    onResize={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onResizeStop",
+              "text": "\n    onResizeStop={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultWidth",
+              "text": "\n    defaultWidth={320}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultHeight",
+              "text": "\n    defaultHeight=\"100%\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "minWidth",
+              "text": "\n    minWidth={200}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxWidth",
+              "text": "\n    maxWidth={600}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "resizable",
+              "text": "\n    resizable",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "className",
+                "onResizeStart",
+                "onResize",
+                "onResizeStop",
+                "defaultWidth",
+                "defaultHeight",
+                "minWidth",
+                "maxWidth",
+                "resizable",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n    className=\"border-r\"\n  >\n    <PanelBody\n      title=\"탐색기 패널\"\n      description=\"우측 경계선을 드래그하여 너비를 조절할 수 있습니다.\"\n    />\n  </ResizablePanel>\n\n  <main className=\"flex flex-1 items-center justify-center p-6 text-sm text-muted-foreground\">\n    메인 콘텐츠 영역\n  </main>\n</div>;"
+          ]
+        },
+        "layout-resizablepanel--right-edge": {
+          "id": "layout-resizablepanel--right-edge",
+          "name": "Right Edge",
+          "snippet": "const RightEdge = () => <div className={HORIZONTAL_STAGE_CLASS}>\n  <main className=\"flex flex-1 items-center justify-center p-6 text-sm text-muted-foreground\">\n    메인 작업 영역\n  </main>\n\n  <ResizablePanel\n    onResizeStart={fn()} onResize={fn()} onResizeStop={fn()} defaultWidth={340} defaultHeight=\"100%\" minWidth={220} maxWidth={560} resizable\n    className=\"border-l\"\n    resizeDirections={{ left: true }}\n  >\n    <PanelBody\n      title=\"속성 인스펙터\"\n      description=\"좌측 경계선을 드래그하여 패널 너비를 조절합니다.\"\n    />\n  </ResizablePanel>\n</div>;",
+          "template": [
+            "const RightEdge = () => <div className={HORIZONTAL_STAGE_CLASS}>\n  <main className=\"flex flex-1 items-center justify-center p-6 text-sm text-muted-foreground\">\n    메인 작업 영역\n  </main>\n\n  <ResizablePanel",
+            {
+              "kind": "attr",
+              "arg": "onResizeStart",
+              "text": "\n    onResizeStart={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onResize",
+              "text": " onResize={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onResizeStop",
+              "text": " onResizeStop={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultWidth",
+              "text": " defaultWidth={340}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultHeight",
+              "text": " defaultHeight=\"100%\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "minWidth",
+              "text": " minWidth={220}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxWidth",
+              "text": " maxWidth={560}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "resizable",
+              "text": " resizable",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "className",
+                "resizeDirections",
+                "onResizeStart",
+                "onResize",
+                "onResizeStop",
+                "defaultWidth",
+                "defaultHeight",
+                "minWidth",
+                "maxWidth",
+                "resizable",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n    className=\"border-l\"\n    resizeDirections={{ left: true }}\n  >\n    <PanelBody\n      title=\"속성 인스펙터\"\n      description=\"좌측 경계선을 드래그하여 패널 너비를 조절합니다.\"\n    />\n  </ResizablePanel>\n</div>;"
+          ]
+        },
+        "layout-resizablepanel--vertical-dock": {
+          "id": "layout-resizablepanel--vertical-dock",
+          "name": "Vertical Dock",
+          "snippet": "const VerticalDock = () => <div className={VERTICAL_STAGE_CLASS}>\n  <ResizablePanel\n    onResizeStart={fn()} onResize={fn()} onResizeStop={fn()} defaultWidth=\"100%\" defaultHeight={180} minHeight={100} maxHeight={360} resizable\n    className=\"border-b\"\n    resizeDirections={{ bottom: true }}\n  >\n    <PanelBody\n      title=\"상단 필터 바\"\n      description=\"하단 경계선을 드래그하여 높이를 조절합니다.\"\n    />\n  </ResizablePanel>\n\n  <main className=\"flex flex-1 items-center justify-center p-6 text-sm text-muted-foreground\">\n    중앙 뷰포트\n  </main>\n\n  <ResizablePanel\n    defaultWidth=\"100%\"\n    defaultHeight={180}\n    minHeight={100}\n    maxHeight={360}\n    className=\"border-t\"\n    resizeDirections={{ top: true }}\n  >\n    <PanelBody\n      title=\"하단 로그 콘솔\"\n      description=\"상단 경계선을 드래그하여 높이를 조절합니다.\"\n    />\n  </ResizablePanel>\n</div>;",
+          "template": [
+            "const VerticalDock = () => <div className={VERTICAL_STAGE_CLASS}>\n  <ResizablePanel",
+            {
+              "kind": "attr",
+              "arg": "onResizeStart",
+              "text": "\n    onResizeStart={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onResize",
+              "text": " onResize={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onResizeStop",
+              "text": " onResizeStop={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultWidth",
+              "text": " defaultWidth=\"100%\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultHeight",
+              "text": " defaultHeight={180}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "minHeight",
+              "text": " minHeight={100}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxHeight",
+              "text": " maxHeight={360}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "resizable",
+              "text": " resizable",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "className",
+                "resizeDirections",
+                "onResizeStart",
+                "onResize",
+                "onResizeStop",
+                "defaultWidth",
+                "defaultHeight",
+                "minHeight",
+                "maxHeight",
+                "resizable",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n    className=\"border-b\"\n    resizeDirections={{ bottom: true }}\n  >\n    <PanelBody\n      title=\"상단 필터 바\"\n      description=\"하단 경계선을 드래그하여 높이를 조절합니다.\"\n    />\n  </ResizablePanel>\n\n  <main className=\"flex flex-1 items-center justify-center p-6 text-sm text-muted-foreground\">\n    중앙 뷰포트\n  </main>\n\n  <ResizablePanel\n    defaultWidth=\"100%\"\n    defaultHeight={180}\n    minHeight={100}\n    maxHeight={360}\n    className=\"border-t\"\n    resizeDirections={{ top: true }}\n  >\n    <PanelBody\n      title=\"하단 로그 콘솔\"\n      description=\"상단 경계선을 드래그하여 높이를 조절합니다.\"\n    />\n  </ResizablePanel>\n</div>;"
+          ]
+        },
+        "layout-resizablepanel--multi-direction": {
+          "id": "layout-resizablepanel--multi-direction",
+          "name": "Multi Direction",
+          "snippet": "const MultiDirection = () => <div className=\"flex h-screen w-full items-start bg-surface-muted/20 p-6\">\n  <ResizablePanel\n    onResizeStart={fn()} onResize={fn()} onResizeStop={fn()} defaultWidth={360} defaultHeight={240} minWidth={200} maxWidth={720} minHeight={140} maxHeight={540} resizable\n    className=\"rounded-md border shadow-xs\"\n    resizeDirections={{ right: true, bottom: true, bottomRight: true }}\n  >\n    <PanelBody\n      title=\"2D 자유 크기 패널\"\n      description=\"우측, 하단 또는 우하단 모서리를 드래그해 가로·세로를 동시에 조절합니다.\"\n    />\n  </ResizablePanel>\n</div>;",
+          "template": [
+            "const MultiDirection = () => <div className=\"flex h-screen w-full items-start bg-surface-muted/20 p-6\">\n  <ResizablePanel",
+            {
+              "kind": "attr",
+              "arg": "onResizeStart",
+              "text": "\n    onResizeStart={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onResize",
+              "text": " onResize={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onResizeStop",
+              "text": " onResizeStop={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultWidth",
+              "text": " defaultWidth={360}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultHeight",
+              "text": " defaultHeight={240}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "minWidth",
+              "text": " minWidth={200}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxWidth",
+              "text": " maxWidth={720}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "minHeight",
+              "text": " minHeight={140}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxHeight",
+              "text": " maxHeight={540}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "resizable",
+              "text": " resizable",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "className",
+                "resizeDirections",
+                "onResizeStart",
+                "onResize",
+                "onResizeStop",
+                "defaultWidth",
+                "defaultHeight",
+                "minWidth",
+                "maxWidth",
+                "minHeight",
+                "maxHeight",
+                "resizable",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n    className=\"rounded-md border shadow-xs\"\n    resizeDirections={{ right: true, bottom: true, bottomRight: true }}\n  >\n    <PanelBody\n      title=\"2D 자유 크기 패널\"\n      description=\"우측, 하단 또는 우하단 모서리를 드래그해 가로·세로를 동시에 조절합니다.\"\n    />\n  </ResizablePanel>\n</div>;"
+          ]
+        },
+        "layout-resizablepanel--non-resizable": {
+          "id": "layout-resizablepanel--non-resizable",
+          "name": "Non Resizable",
+          "snippet": "const NonResizable = () => (\n  <div className={HORIZONTAL_STAGE_CLASS}>\n    <ResizablePanel\n      resizable={false}\n      defaultWidth=\"40%\"\n      defaultHeight=\"100%\"\n      className=\"border-r\"\n    >\n      <PanelBody\n        title=\"고정 크기 패널\"\n        description=\"resizable={false} 상태에서는 핸들이 렌더링되지 않습니다.\"\n      />\n    </ResizablePanel>\n    <main className=\"flex flex-1 items-center justify-center p-6 text-sm text-muted-foreground\">\n      메인 영역\n    </main>\n  </div>\n);",
+          "template": [
+            "const NonResizable = () => (\n  <div className={HORIZONTAL_STAGE_CLASS}>\n    <ResizablePanel\n      resizable={false}\n      defaultWidth=\"40%\"\n      defaultHeight=\"100%\"\n      className=\"border-r\"\n    >\n      <PanelBody\n        title=\"고정 크기 패널\"\n        description=\"resizable={false} 상태에서는 핸들이 렌더링되지 않습니다.\"\n      />\n    </ResizablePanel>\n    <main className=\"flex flex-1 items-center justify-center p-6 text-sm text-muted-foreground\">\n      메인 영역\n    </main>\n  </div>\n);"
+          ]
+        },
+        "layout-resizablepanel--controlled-size": {
+          "id": "layout-resizablepanel--controlled-size",
+          "name": "Controlled Size",
+          "snippet": "const ControlledSize = () => <ControlledResizeDemo\n  onResizeStart={fn()}\n  onResize={fn()}\n  onResizeStop={fn()}\n/>;",
+          "template": [
+            "const ControlledSize = () => <ControlledResizeDemo",
+            {
+              "kind": "attr",
+              "arg": "onResizeStart",
+              "text": "\n  onResizeStart={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onResize",
+              "text": "\n  onResize={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onResizeStop",
+              "text": "\n  onResizeStop={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onResizeStart",
+                "onResize",
+                "onResizeStop"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "layout-resizablepanel--custom-handle-style": {
+          "id": "layout-resizablepanel--custom-handle-style",
+          "name": "Custom Handle Style",
+          "snippet": "const CustomHandleStyle = () => <div className={HORIZONTAL_STAGE_CLASS}>\n  <ResizablePanel\n    onResizeStart={fn()} onResize={fn()} onResizeStop={fn()} defaultWidth={300} defaultHeight=\"100%\" minWidth={200} maxWidth={500} resizable\n    className=\"border-r\"\n    resizeHandleClasses={{\n      right: 'hover:bg-primary/40 active:bg-primary/60',\n    }}\n  >\n    <PanelBody\n      title=\"커스텀 핸들 스타일\"\n      description=\"우측 핸들에 사용자 정의 호버/활성 스타일이 기본 핸들 클래스와 병합됩니다.\"\n    />\n  </ResizablePanel>\n\n  <main className=\"flex flex-1 items-center justify-center p-6 text-sm text-muted-foreground\">\n    메인 영역\n  </main>\n</div>;",
+          "template": [
+            "const CustomHandleStyle = () => <div className={HORIZONTAL_STAGE_CLASS}>\n  <ResizablePanel",
+            {
+              "kind": "attr",
+              "arg": "onResizeStart",
+              "text": "\n    onResizeStart={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onResize",
+              "text": " onResize={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onResizeStop",
+              "text": " onResizeStop={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultWidth",
+              "text": " defaultWidth={300}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultHeight",
+              "text": " defaultHeight=\"100%\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "minWidth",
+              "text": " minWidth={200}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxWidth",
+              "text": " maxWidth={500}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "resizable",
+              "text": " resizable",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "className",
+                "resizeHandleClasses",
+                "onResizeStart",
+                "onResize",
+                "onResizeStop",
+                "defaultWidth",
+                "defaultHeight",
+                "minWidth",
+                "maxWidth",
+                "resizable",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n    className=\"border-r\"\n    resizeHandleClasses={{\n      right: 'hover:bg-primary/40 active:bg-primary/60',\n    }}\n  >\n    <PanelBody\n      title=\"커스텀 핸들 스타일\"\n      description=\"우측 핸들에 사용자 정의 호버/활성 스타일이 기본 핸들 클래스와 병합됩니다.\"\n    />\n  </ResizablePanel>\n\n  <main className=\"flex flex-1 items-center justify-center p-6 text-sm text-muted-foreground\">\n    메인 영역\n  </main>\n</div>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,69 @@
+{
+  "components": {
+    "components-badge": {
+      "id": "components-badge",
+      "name": "Badge",
+      "path": "./src/components/Badge.stories.tsx",
+      "import": "import { AlertCircle, Check, Info, Tag } from 'lucide-react';\nimport { Badge } from '@openabnr/areo-ui';",
+      "stories": {
+        "components-badge--default": {
+          "id": "components-badge--default",
+          "name": "Default",
+          "snippet": "const Default = () => <Badge variant=\"default\">Badge</Badge>;",
+          "template": [
+            "const Default = () => <Badge",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"default\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Badge"
+            },
+            "</Badge>;"
+          ]
+        },
+        "components-badge--variants": {
+          "id": "components-badge--variants",
+          "name": "Variants",
+          "snippet": "const Variants = args => (\n  <div className=\"flex flex-wrap items-center gap-2\">\n    {/* variant 생략(undefined -> 매개변수 기본값) 및 variant={null}(46번 라인 ?? 폴백) 분기 커버 */}\n    <Badge>implicit default</Badge>\n    <Badge variant={null}>null fallback</Badge>\n    {BADGE_VARIANTS.map(variant => (\n      <Badge key={variant} {...args} variant={variant}>\n        {variant}\n      </Badge>\n    ))}\n  </div>\n);",
+          "template": [
+            "const Variants = args => (\n  <div className=\"flex flex-wrap items-center gap-2\">\n    {/* variant 생략(undefined -> 매개변수 기본값) 및 variant={null}(46번 라인 ?? 폴백) 분기 커버 */}\n    <Badge>implicit default</Badge>\n    <Badge variant={null}>null fallback</Badge>\n    {BADGE_VARIANTS.map(variant => (\n      <Badge key={variant} {...args} variant={variant}>\n        {variant}\n      </Badge>\n    ))}\n  </div>\n);"
+          ]
+        },
+        "components-badge--with-icon": {
+          "id": "components-badge--with-icon",
+          "name": "With Icon",
+          "snippet": "const WithIcon = () => (\n  <div className=\"flex flex-wrap items-center gap-2\">\n    <Badge variant=\"default\">\n      <Tag aria-hidden=\"true\" />\n      태그\n    </Badge>\n    <Badge variant=\"info\">\n      <Info aria-hidden=\"true\" />\n      진행중\n    </Badge>\n    <Badge variant=\"success\">\n      <Check aria-hidden=\"true\" />\n      완료\n    </Badge>\n    <Badge variant=\"destructive\">\n      <AlertCircle aria-hidden=\"true\" />\n      오류\n    </Badge>\n  </div>\n);",
+          "template": [
+            "const WithIcon = () => (\n  <div className=\"flex flex-wrap items-center gap-2\">\n    <Badge variant=\"default\">\n      <Tag aria-hidden=\"true\" />\n      태그\n    </Badge>\n    <Badge variant=\"info\">\n      <Info aria-hidden=\"true\" />\n      진행중\n    </Badge>\n    <Badge variant=\"success\">\n      <Check aria-hidden=\"true\" />\n      완료\n    </Badge>\n    <Badge variant=\"destructive\">\n      <AlertCircle aria-hidden=\"true\" />\n      오류\n    </Badge>\n  </div>\n);"
+          ]
+        },
+        "components-badge--numeric-count": {
+          "id": "components-badge--numeric-count",
+          "name": "Numeric Count",
+          "snippet": "const NumericCount = () => (\n  <div className=\"flex items-center gap-2\">\n    <Badge\n      variant=\"default\"\n      className=\"min-w-5 px-1.5 font-mono tabular-nums\"\n    >\n      8\n    </Badge>\n    <Badge\n      variant=\"destructive\"\n      className=\"min-w-5 px-1.5 font-mono tabular-nums\"\n    >\n      99+\n    </Badge>\n  </div>\n);",
+          "template": [
+            "const NumericCount = () => (\n  <div className=\"flex items-center gap-2\">\n    <Badge\n      variant=\"default\"\n      className=\"min-w-5 px-1.5 font-mono tabular-nums\"\n    >\n      8\n    </Badge>\n    <Badge\n      variant=\"destructive\"\n      className=\"min-w-5 px-1.5 font-mono tabular-nums\"\n    >\n      99+\n    </Badge>\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

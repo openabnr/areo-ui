@@ -1,0 +1,433 @@
+{
+  "components": {
+    "components-textfield": {
+      "id": "components-textfield",
+      "path": "./src/components/TextField.stories.tsx",
+      "name": "TextField",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "TextField",
+        "exportName": "TextField",
+        "filePath": "src/components/TextField.tsx",
+        "props": {
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "string | number | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextFieldProps",
+              "fileName": "src/components/TextField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TextFieldProps",
+                "fileName": "src/components/TextField.tsx"
+              }
+            ]
+          },
+          "wrapperClassName": {
+            "name": "wrapperClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextFieldProps",
+              "fileName": "src/components/TextField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TextFieldProps",
+                "fileName": "src/components/TextField.tsx"
+              }
+            ]
+          },
+          "inputType": {
+            "name": "inputType",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"string\" | \"integer\" | \"double\"",
+              "value": [
+                {
+                  "value": "\"string\""
+                },
+                {
+                  "value": "\"integer\""
+                },
+                {
+                  "value": "\"double\""
+                }
+              ]
+            },
+            "description": "허용할 입력 값 형식 ('string': 일반 텍스트, 'integer': 정수, 'double': 실수)",
+            "defaultValue": {
+              "value": "'string'"
+            },
+            "parent": {
+              "name": "TextFieldProps",
+              "fileName": "src/components/TextField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TextFieldProps",
+                "fileName": "src/components/TextField.tsx"
+              }
+            ]
+          },
+          "minValue": {
+            "name": "minValue",
+            "required": false,
+            "type": {
+              "name": "string | number | undefined"
+            },
+            "description": "숫자 입력 모드('integer' | 'double')일 때 허용할 최솟값",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextFieldProps",
+              "fileName": "src/components/TextField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TextFieldProps",
+                "fileName": "src/components/TextField.tsx"
+              }
+            ]
+          },
+          "maxValue": {
+            "name": "maxValue",
+            "required": false,
+            "type": {
+              "name": "string | number | undefined"
+            },
+            "description": "숫자 입력 모드('integer' | 'double')일 때 허용할 최댓값",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextFieldProps",
+              "fileName": "src/components/TextField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TextFieldProps",
+                "fileName": "src/components/TextField.tsx"
+              }
+            ]
+          },
+          "length": {
+            "name": "length",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "최대 입력 가능 글자 수",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextFieldProps",
+              "fileName": "src/components/TextField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TextFieldProps",
+                "fileName": "src/components/TextField.tsx"
+              }
+            ]
+          },
+          "clearable": {
+            "name": "clearable",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "입력 값이 존재할 때 우측 초기화(X) 버튼 표시 여부",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "TextFieldProps",
+              "fileName": "src/components/TextField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TextFieldProps",
+                "fileName": "src/components/TextField.tsx"
+              }
+            ]
+          },
+          "showPasswordToggle": {
+            "name": "showPasswordToggle",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "비밀번호 입력 시 표시/숨김 전환 눈 아이콘 버튼 표시 여부",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "TextFieldProps",
+              "fileName": "src/components/TextField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TextFieldProps",
+                "fileName": "src/components/TextField.tsx"
+              }
+            ]
+          },
+          "onClear": {
+            "name": "onClear",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "초기화(X) 버튼 클릭 시 호출되는 콜백",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextFieldProps",
+              "fileName": "src/components/TextField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TextFieldProps",
+                "fileName": "src/components/TextField.tsx"
+              }
+            ]
+          },
+          "onEnterKeyDown": {
+            "name": "onEnterKeyDown",
+            "required": false,
+            "type": {
+              "name": "(target?: HTMLInputElement | undefined) => void"
+            },
+            "description": "입력 필드에서 Enter 키 입력 시 호출되는 콜백",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextFieldProps",
+              "fileName": "src/components/TextField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TextFieldProps",
+                "fileName": "src/components/TextField.tsx"
+              }
+            ]
+          },
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "\"search\" | \"date\" | \"default\" | \"ghost\" | null | undefined"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'default'"
+            }
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "\"lg\" | \"md\" | \"sm\" | null | undefined"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'md'"
+            }
+          }
+        }
+      },
+      "argTypes": {
+        "value": {
+          "name": "value",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | number | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | number | undefined"
+            }
+          }
+        },
+        "wrapperClassName": {
+          "name": "wrapperClassName",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "inputType": {
+          "name": "inputType",
+          "description": "허용할 입력 값 형식 ('string': 일반 텍스트, 'integer': 정수, 'double': 실수)",
+          "type": {
+            "required": false,
+            "raw": "\"string\" | \"integer\" | \"double\"",
+            "name": "enum",
+            "value": [
+              "string",
+              "integer",
+              "double"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"string\" | \"integer\" | \"double\""
+            },
+            "defaultValue": {
+              "summary": "'string'"
+            }
+          }
+        },
+        "minValue": {
+          "name": "minValue",
+          "description": "숫자 입력 모드('integer' | 'double')일 때 허용할 최솟값",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | number | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | number | undefined"
+            }
+          }
+        },
+        "maxValue": {
+          "name": "maxValue",
+          "description": "숫자 입력 모드('integer' | 'double')일 때 허용할 최댓값",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | number | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | number | undefined"
+            }
+          }
+        },
+        "length": {
+          "name": "length",
+          "description": "최대 입력 가능 글자 수",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "clearable": {
+          "name": "clearable",
+          "description": "입력 값이 존재할 때 우측 초기화(X) 버튼 표시 여부",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "showPasswordToggle": {
+          "name": "showPasswordToggle",
+          "description": "비밀번호 입력 시 표시/숨김 전환 눈 아이콘 버튼 표시 여부",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "onClear": {
+          "name": "onClear",
+          "description": "초기화(X) 버튼 클릭 시 호출되는 콜백",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onEnterKeyDown": {
+          "name": "onEnterKeyDown",
+          "description": "입력 필드에서 Enter 키 입력 시 호출되는 콜백",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(target?: HTMLInputElement | undefined) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(target?: HTMLInputElement | undefined) => void"
+            }
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "\"search\" | \"date\" | \"default\" | \"ghost\" | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "\"search\" | \"date\" | \"default\" | \"ghost\" | null | undefined"
+            },
+            "defaultValue": {
+              "summary": "'default'"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "\"lg\" | \"md\" | \"sm\" | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "\"lg\" | \"md\" | \"sm\" | null | undefined"
+            },
+            "defaultValue": {
+              "summary": "'md'"
+            }
+          }
+        }
+      }
+    }
+  }
+}

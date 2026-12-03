@@ -1,0 +1,134 @@
+{
+  "components": {
+    "components-colorpicker": {
+      "id": "components-colorpicker",
+      "name": "ColorPicker",
+      "path": "./src/components/ColorPicker.stories.tsx",
+      "import": "import { Button, ColorPicker, TextField } from '@openabnr/areo-ui';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "components-colorpicker--default": {
+          "id": "components-colorpicker--default",
+          "name": "Default",
+          "snippet": "const Default = () => <DefaultColorPickerDemo\n  onChangeColor={fn()}\n  onOpenChange={fn()}\n  size=\"md\"\n  color={{ r: 255, g: 0, b: 0, a: 1 }}\n  disableAlpha={false}\n  disableInput={false}\n  disabled={false}\n  side=\"bottom\"\n  align=\"start\"\n/>;",
+          "template": [
+            "const Default = () => <DefaultColorPickerDemo",
+            {
+              "kind": "attr",
+              "arg": "onChangeColor",
+              "text": "\n  onChangeColor={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onOpenChange",
+              "text": "\n  onOpenChange={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n  size=\"md\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "color",
+              "text": "\n  color={{ r: 255, g: 0, b: 0, a: 1 }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "disableAlpha",
+              "text": "\n  disableAlpha={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "disableInput",
+              "text": "\n  disableInput={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n  disabled={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "side",
+              "text": "\n  side=\"bottom\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "align",
+              "text": "\n  align=\"start\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onChangeColor",
+                "onOpenChange",
+                "size",
+                "color",
+                "disableAlpha",
+                "disableInput",
+                "disabled",
+                "side",
+                "align"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-colorpicker--sizes": {
+          "id": "components-colorpicker--sizes",
+          "name": "Sizes",
+          "snippet": "const Sizes = () => <SizesDemo />;",
+          "template": [
+            "const Sizes = () => <SizesDemo />;"
+          ]
+        },
+        "components-colorpicker--text-input-toggle": {
+          "id": "components-colorpicker--text-input-toggle",
+          "name": "Text Input Toggle",
+          "snippet": "const TextInputToggle = () => <TextInputToggleDemo />;",
+          "template": [
+            "const TextInputToggle = () => <TextInputToggleDemo />;"
+          ]
+        },
+        "components-colorpicker--alpha-channel": {
+          "id": "components-colorpicker--alpha-channel",
+          "name": "Alpha Channel",
+          "snippet": "const AlphaChannel = () => <AlphaChannelDemo />;",
+          "template": [
+            "const AlphaChannel = () => <AlphaChannelDemo />;"
+          ]
+        },
+        "components-colorpicker--disabled-read-only-and-uncontrolled": {
+          "id": "components-colorpicker--disabled-read-only-and-uncontrolled",
+          "name": "Disabled Read Only And Uncontrolled",
+          "snippet": "const DisabledReadOnlyAndUncontrolled = () => (\n  <div className=\"flex items-center gap-6 p-6\">\n    <ColorPicker disabled color={{ r: 107, g: 114, b: 128, a: 1 }} />\n    <ColorPicker readOnly color={{ r: 59, g: 130, b: 246, a: 1 }} />\n    <div>\n      <span id=\"custom-cp-label\" className=\"mr-2 text-xs\">\n        커스텀 라벨\n      </span>\n      <ColorPicker\n        aria-labelledby=\"custom-cp-label\"\n        defaultColor={{ r: 255, g: 0, b: 0, a: 1 }}\n      />\n    </div>\n    <DynamicLockDemo />\n  </div>\n);",
+          "template": [
+            "const DisabledReadOnlyAndUncontrolled = () => (\n  <div className=\"flex items-center gap-6 p-6\">\n    <ColorPicker disabled color={{ r: 107, g: 114, b: 128, a: 1 }} />\n    <ColorPicker readOnly color={{ r: 59, g: 130, b: 246, a: 1 }} />\n    <div>\n      <span id=\"custom-cp-label\" className=\"mr-2 text-xs\">\n        커스텀 라벨\n      </span>\n      <ColorPicker\n        aria-labelledby=\"custom-cp-label\"\n        defaultColor={{ r: 255, g: 0, b: 0, a: 1 }}\n      />\n    </div>\n    <DynamicLockDemo />\n  </div>\n);"
+          ]
+        },
+        "components-colorpicker--layer-style-form": {
+          "id": "components-colorpicker--layer-style-form",
+          "name": "Layer Style Form",
+          "snippet": "const LayerStyleForm = () => <LayerStyleFormDemo />;",
+          "template": [
+            "const LayerStyleForm = () => <LayerStyleFormDemo />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

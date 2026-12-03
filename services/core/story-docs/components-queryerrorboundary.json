@@ -1,0 +1,53 @@
+{
+  "components": {
+    "components-queryerrorboundary": {
+      "id": "components-queryerrorboundary",
+      "name": "QueryErrorBoundary",
+      "path": "./src/components/QueryErrorBoundary.stories.tsx",
+      "import": "import { Button, QueryErrorBoundary } from '@openabnr/areo-ui';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "components-queryerrorboundary--with-custom-on-error-and-recovery": {
+          "id": "components-queryerrorboundary--with-custom-on-error-and-recovery",
+          "name": "With Custom On Error And Recovery",
+          "snippet": "const WithCustomOnErrorAndRecovery = () => <CustomOnErrorRecoveryDemo\n  onError={fn()}\n  onReset={fn()}\n/>;",
+          "template": [
+            "const WithCustomOnErrorAndRecovery = () => <CustomOnErrorRecoveryDemo",
+            {
+              "kind": "attr",
+              "arg": "onError",
+              "text": "\n  onError={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onReset",
+              "text": "\n  onReset={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onError",
+                "onReset"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-queryerrorboundary--default-console-error-fallback": {
+          "id": "components-queryerrorboundary--default-console-error-fallback",
+          "name": "Default Console Error Fallback",
+          "snippet": "const DefaultConsoleErrorFallback = () => (\n  <QueryErrorBoundary\n    fallback={retry => (\n      <div role=\"alert\" className=\"flex flex-col items-center gap-2 p-4\">\n        <span>기본 로깅 에러 폴백</span>\n        <Button size=\"sm\" onClick={retry}>\n          초기화\n        </Button>\n      </div>\n    )}\n  >\n    <BuggyChild shouldThrow />\n  </QueryErrorBoundary>\n);",
+          "template": [
+            "const DefaultConsoleErrorFallback = () => (\n  <QueryErrorBoundary\n    fallback={retry => (\n      <div role=\"alert\" className=\"flex flex-col items-center gap-2 p-4\">\n        <span>기본 로깅 에러 폴백</span>\n        <Button size=\"sm\" onClick={retry}>\n          초기화\n        </Button>\n      </div>\n    )}\n  >\n    <BuggyChild shouldThrow />\n  </QueryErrorBoundary>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

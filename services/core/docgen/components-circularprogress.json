@@ -1,0 +1,112 @@
+{
+  "components": {
+    "components-circularprogress": {
+      "id": "components-circularprogress",
+      "path": "./src/components/CircularProgress.stories.tsx",
+      "name": "CircularProgress",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "CircularProgress",
+        "exportName": "CircularProgress",
+        "filePath": "src/components/CircularProgress.tsx",
+        "props": {
+          "label": {
+            "name": "label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "안내 텍스트 라벨",
+            "defaultValue": {
+              "value": "'로딩 중...'"
+            },
+            "parent": {
+              "name": "CircularProgressProps",
+              "fileName": "src/components/CircularProgress.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CircularProgressProps",
+                "fileName": "src/components/CircularProgress.tsx"
+              }
+            ]
+          },
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "\"destructive\" | \"secondary\" | \"primary\" | null | undefined"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'primary'"
+            }
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "\"lg\" | \"md\" | \"sm\" | null | undefined"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'md'"
+            }
+          }
+        }
+      },
+      "argTypes": {
+        "label": {
+          "name": "label",
+          "description": "안내 텍스트 라벨",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'로딩 중...'"
+            }
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "\"destructive\" | \"secondary\" | \"primary\" | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "\"destructive\" | \"secondary\" | \"primary\" | null | undefined"
+            },
+            "defaultValue": {
+              "summary": "'primary'"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "\"lg\" | \"md\" | \"sm\" | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "\"lg\" | \"md\" | \"sm\" | null | undefined"
+            },
+            "defaultValue": {
+              "summary": "'md'"
+            }
+          }
+        }
+      }
+    }
+  }
+}

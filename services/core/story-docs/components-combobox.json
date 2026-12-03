@@ -1,0 +1,811 @@
+{
+  "components": {
+    "components-combobox": {
+      "id": "components-combobox",
+      "name": "Combobox",
+      "path": "./src/components/Combobox.stories.tsx",
+      "import": "import { Combobox } from '@openabnr/areo-ui';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "components-combobox--default": {
+          "id": "components-combobox--default",
+          "name": "Default",
+          "snippet": "const Default = () => <DefaultComboboxDemo\n  items={[\n    { value: 'EPSG:5179', label: 'Korea 2000 / Central Belt 2010' },\n    { value: 'EPSG:4326', label: 'WGS 84 (GPS 위경도)' },\n    { value: 'EPSG:3857', label: 'WGS 84 / Pseudo-Mercator (웹 지도)' },\n    { value: 'EPSG:5181', label: 'Korea 2000 / Central Belt (Kakao)' },\n    { value: 'EPSG:5186', label: 'Korea 2000 / East Belt (동부원점)' },\n    { value: 'EPSG:5174', label: 'Bessel 1841 / Korea Central Belt (구 지적도)' },\n    { value: 'EPSG:900913', label: 'Google Mercator (레거시)', readonly: true },\n    { value: 'EPSG:0000', label: '숨겨진 좌표계', visible: false },\n  ]}\n  placeholder=\"선택 또는 입력...\"\n  size=\"md\"\n  variant=\"default\"\n  labelOnly={false}\n  valueOnly={false}\n  autoHighlight\n  disabled={false}\n  readOnly={false}\n  emptyText=\"항목이 없습니다\"\n  onValueChange={fn()}\n  onEnterKeyDown={fn()}\n/>;",
+          "template": [
+            "const Default = () => <DefaultComboboxDemo",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n  items={[\n    { value: 'EPSG:5179', label: 'Korea 2000 / Central Belt 2010' },\n    { value: 'EPSG:4326', label: 'WGS 84 (GPS 위경도)' },\n    { value: 'EPSG:3857', label: 'WGS 84 / Pseudo-Mercator (웹 지도)' },\n    { value: 'EPSG:5181', label: 'Korea 2000 / Central Belt (Kakao)' },\n    { value: 'EPSG:5186', label: 'Korea 2000 / East Belt (동부원점)' },\n    { value: 'EPSG:5174', label: 'Bessel 1841 / Korea Central Belt (구 지적도)' },\n    { value: 'EPSG:900913', label: 'Google Mercator (레거시)', readonly: true },\n    { value: 'EPSG:0000', label: '숨겨진 좌표계', visible: false },\n  ]}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n  placeholder=\"선택 또는 입력...\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n  size=\"md\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n  variant=\"default\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "labelOnly",
+              "text": "\n  labelOnly={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "valueOnly",
+              "text": "\n  valueOnly={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "autoHighlight",
+              "text": "\n  autoHighlight",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n  disabled={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "readOnly",
+              "text": "\n  readOnly={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "emptyText",
+              "text": "\n  emptyText=\"항목이 없습니다\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onValueChange",
+              "text": "\n  onValueChange={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onEnterKeyDown",
+              "text": "\n  onEnterKeyDown={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "placeholder",
+                "size",
+                "variant",
+                "labelOnly",
+                "valueOnly",
+                "autoHighlight",
+                "disabled",
+                "readOnly",
+                "emptyText",
+                "onValueChange",
+                "onEnterKeyDown"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-combobox--label-only": {
+          "id": "components-combobox--label-only",
+          "name": "Label Only",
+          "snippet": "const LabelOnly = () => <LabelOnlyDemo\n  items={[\n    { value: 'EPSG:5179', label: 'Korea 2000 / Central Belt 2010' },\n    { value: 'EPSG:4326', label: 'WGS 84 (GPS 위경도)' },\n    { value: 'EPSG:3857', label: 'WGS 84 / Pseudo-Mercator (웹 지도)' },\n    { value: 'EPSG:5181', label: 'Korea 2000 / Central Belt (Kakao)' },\n    { value: 'EPSG:5186', label: 'Korea 2000 / East Belt (동부원점)' },\n    { value: 'EPSG:5174', label: 'Bessel 1841 / Korea Central Belt (구 지적도)' },\n    { value: 'EPSG:900913', label: 'Google Mercator (레거시)', readonly: true },\n    { value: 'EPSG:0000', label: '숨겨진 좌표계', visible: false },\n  ]}\n  placeholder=\"선택 또는 입력...\"\n  size=\"md\"\n  variant=\"default\"\n  labelOnly\n  valueOnly={false}\n  autoHighlight\n  disabled={false}\n  readOnly={false}\n  emptyText=\"항목이 없습니다\"\n  onValueChange={fn()}\n  onEnterKeyDown={fn()}\n/>;",
+          "template": [
+            "const LabelOnly = () => <LabelOnlyDemo",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n  items={[\n    { value: 'EPSG:5179', label: 'Korea 2000 / Central Belt 2010' },\n    { value: 'EPSG:4326', label: 'WGS 84 (GPS 위경도)' },\n    { value: 'EPSG:3857', label: 'WGS 84 / Pseudo-Mercator (웹 지도)' },\n    { value: 'EPSG:5181', label: 'Korea 2000 / Central Belt (Kakao)' },\n    { value: 'EPSG:5186', label: 'Korea 2000 / East Belt (동부원점)' },\n    { value: 'EPSG:5174', label: 'Bessel 1841 / Korea Central Belt (구 지적도)' },\n    { value: 'EPSG:900913', label: 'Google Mercator (레거시)', readonly: true },\n    { value: 'EPSG:0000', label: '숨겨진 좌표계', visible: false },\n  ]}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n  placeholder=\"선택 또는 입력...\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n  size=\"md\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n  variant=\"default\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "labelOnly",
+              "text": "\n  labelOnly",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "valueOnly",
+              "text": "\n  valueOnly={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "autoHighlight",
+              "text": "\n  autoHighlight",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n  disabled={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "readOnly",
+              "text": "\n  readOnly={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "emptyText",
+              "text": "\n  emptyText=\"항목이 없습니다\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onValueChange",
+              "text": "\n  onValueChange={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onEnterKeyDown",
+              "text": "\n  onEnterKeyDown={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "placeholder",
+                "size",
+                "variant",
+                "labelOnly",
+                "valueOnly",
+                "autoHighlight",
+                "disabled",
+                "readOnly",
+                "emptyText",
+                "onValueChange",
+                "onEnterKeyDown"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-combobox--value-only": {
+          "id": "components-combobox--value-only",
+          "name": "Value Only",
+          "snippet": "const ValueOnly = () => <ValueOnlyDemo\n  items={[\n    { value: 'EPSG:5179', label: 'Korea 2000 / Central Belt 2010' },\n    { value: 'EPSG:4326', label: 'WGS 84 (GPS 위경도)' },\n    { value: 'EPSG:3857', label: 'WGS 84 / Pseudo-Mercator (웹 지도)' },\n    { value: 'EPSG:5181', label: 'Korea 2000 / Central Belt (Kakao)' },\n    { value: 'EPSG:5186', label: 'Korea 2000 / East Belt (동부원점)' },\n    { value: 'EPSG:5174', label: 'Bessel 1841 / Korea Central Belt (구 지적도)' },\n    { value: 'EPSG:900913', label: 'Google Mercator (레거시)', readonly: true },\n    { value: 'EPSG:0000', label: '숨겨진 좌표계', visible: false },\n  ]}\n  placeholder=\"선택 또는 입력...\"\n  size=\"md\"\n  variant=\"default\"\n  labelOnly={false}\n  valueOnly\n  autoHighlight\n  disabled={false}\n  readOnly={false}\n  emptyText=\"항목이 없습니다\"\n  onValueChange={fn()}\n  onEnterKeyDown={fn()}\n/>;",
+          "template": [
+            "const ValueOnly = () => <ValueOnlyDemo",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n  items={[\n    { value: 'EPSG:5179', label: 'Korea 2000 / Central Belt 2010' },\n    { value: 'EPSG:4326', label: 'WGS 84 (GPS 위경도)' },\n    { value: 'EPSG:3857', label: 'WGS 84 / Pseudo-Mercator (웹 지도)' },\n    { value: 'EPSG:5181', label: 'Korea 2000 / Central Belt (Kakao)' },\n    { value: 'EPSG:5186', label: 'Korea 2000 / East Belt (동부원점)' },\n    { value: 'EPSG:5174', label: 'Bessel 1841 / Korea Central Belt (구 지적도)' },\n    { value: 'EPSG:900913', label: 'Google Mercator (레거시)', readonly: true },\n    { value: 'EPSG:0000', label: '숨겨진 좌표계', visible: false },\n  ]}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n  placeholder=\"선택 또는 입력...\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n  size=\"md\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n  variant=\"default\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "labelOnly",
+              "text": "\n  labelOnly={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "valueOnly",
+              "text": "\n  valueOnly",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "autoHighlight",
+              "text": "\n  autoHighlight",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n  disabled={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "readOnly",
+              "text": "\n  readOnly={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "emptyText",
+              "text": "\n  emptyText=\"항목이 없습니다\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onValueChange",
+              "text": "\n  onValueChange={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onEnterKeyDown",
+              "text": "\n  onEnterKeyDown={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "placeholder",
+                "size",
+                "variant",
+                "labelOnly",
+                "valueOnly",
+                "autoHighlight",
+                "disabled",
+                "readOnly",
+                "emptyText",
+                "onValueChange",
+                "onEnterKeyDown"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-combobox--sizes": {
+          "id": "components-combobox--sizes",
+          "name": "Sizes",
+          "snippet": "const Sizes = () => <SizesDemo\n  items={[\n    { value: 'EPSG:5179', label: 'Korea 2000 / Central Belt 2010' },\n    { value: 'EPSG:4326', label: 'WGS 84 (GPS 위경도)' },\n    { value: 'EPSG:3857', label: 'WGS 84 / Pseudo-Mercator (웹 지도)' },\n    { value: 'EPSG:5181', label: 'Korea 2000 / Central Belt (Kakao)' },\n    { value: 'EPSG:5186', label: 'Korea 2000 / East Belt (동부원점)' },\n    { value: 'EPSG:5174', label: 'Bessel 1841 / Korea Central Belt (구 지적도)' },\n    { value: 'EPSG:900913', label: 'Google Mercator (레거시)', readonly: true },\n    { value: 'EPSG:0000', label: '숨겨진 좌표계', visible: false },\n  ]}\n  placeholder=\"선택 또는 입력...\"\n  size=\"md\"\n  variant=\"default\"\n  labelOnly={false}\n  valueOnly={false}\n  autoHighlight\n  disabled={false}\n  readOnly={false}\n  emptyText=\"항목이 없습니다\"\n  onValueChange={fn()}\n  onEnterKeyDown={fn()}\n/>;",
+          "template": [
+            "const Sizes = () => <SizesDemo",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n  items={[\n    { value: 'EPSG:5179', label: 'Korea 2000 / Central Belt 2010' },\n    { value: 'EPSG:4326', label: 'WGS 84 (GPS 위경도)' },\n    { value: 'EPSG:3857', label: 'WGS 84 / Pseudo-Mercator (웹 지도)' },\n    { value: 'EPSG:5181', label: 'Korea 2000 / Central Belt (Kakao)' },\n    { value: 'EPSG:5186', label: 'Korea 2000 / East Belt (동부원점)' },\n    { value: 'EPSG:5174', label: 'Bessel 1841 / Korea Central Belt (구 지적도)' },\n    { value: 'EPSG:900913', label: 'Google Mercator (레거시)', readonly: true },\n    { value: 'EPSG:0000', label: '숨겨진 좌표계', visible: false },\n  ]}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n  placeholder=\"선택 또는 입력...\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n  size=\"md\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n  variant=\"default\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "labelOnly",
+              "text": "\n  labelOnly={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "valueOnly",
+              "text": "\n  valueOnly={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "autoHighlight",
+              "text": "\n  autoHighlight",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n  disabled={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "readOnly",
+              "text": "\n  readOnly={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "emptyText",
+              "text": "\n  emptyText=\"항목이 없습니다\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onValueChange",
+              "text": "\n  onValueChange={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onEnterKeyDown",
+              "text": "\n  onEnterKeyDown={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "placeholder",
+                "size",
+                "variant",
+                "labelOnly",
+                "valueOnly",
+                "autoHighlight",
+                "disabled",
+                "readOnly",
+                "emptyText",
+                "onValueChange",
+                "onEnterKeyDown"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-combobox--custom-item-rendering": {
+          "id": "components-combobox--custom-item-rendering",
+          "name": "Custom Item Rendering",
+          "snippet": "const CustomItemRendering = () => <CustomItemRenderingDemo\n  items={[\n    { value: 'EPSG:5179', label: 'Korea 2000 / Central Belt 2010' },\n    { value: 'EPSG:4326', label: 'WGS 84 (GPS 위경도)' },\n    { value: 'EPSG:3857', label: 'WGS 84 / Pseudo-Mercator (웹 지도)' },\n    { value: 'EPSG:5181', label: 'Korea 2000 / Central Belt (Kakao)' },\n    { value: 'EPSG:5186', label: 'Korea 2000 / East Belt (동부원점)' },\n    { value: 'EPSG:5174', label: 'Bessel 1841 / Korea Central Belt (구 지적도)' },\n    { value: 'EPSG:900913', label: 'Google Mercator (레거시)', readonly: true },\n    { value: 'EPSG:0000', label: '숨겨진 좌표계', visible: false },\n  ]}\n  placeholder=\"선택 또는 입력...\"\n  size=\"md\"\n  variant=\"default\"\n  labelOnly={false}\n  valueOnly={false}\n  autoHighlight\n  disabled={false}\n  readOnly={false}\n  emptyText=\"항목이 없습니다\"\n  onValueChange={fn()}\n  onEnterKeyDown={fn()}\n/>;",
+          "template": [
+            "const CustomItemRendering = () => <CustomItemRenderingDemo",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n  items={[\n    { value: 'EPSG:5179', label: 'Korea 2000 / Central Belt 2010' },\n    { value: 'EPSG:4326', label: 'WGS 84 (GPS 위경도)' },\n    { value: 'EPSG:3857', label: 'WGS 84 / Pseudo-Mercator (웹 지도)' },\n    { value: 'EPSG:5181', label: 'Korea 2000 / Central Belt (Kakao)' },\n    { value: 'EPSG:5186', label: 'Korea 2000 / East Belt (동부원점)' },\n    { value: 'EPSG:5174', label: 'Bessel 1841 / Korea Central Belt (구 지적도)' },\n    { value: 'EPSG:900913', label: 'Google Mercator (레거시)', readonly: true },\n    { value: 'EPSG:0000', label: '숨겨진 좌표계', visible: false },\n  ]}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n  placeholder=\"선택 또는 입력...\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n  size=\"md\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n  variant=\"default\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "labelOnly",
+              "text": "\n  labelOnly={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "valueOnly",
+              "text": "\n  valueOnly={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "autoHighlight",
+              "text": "\n  autoHighlight",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n  disabled={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "readOnly",
+              "text": "\n  readOnly={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "emptyText",
+              "text": "\n  emptyText=\"항목이 없습니다\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onValueChange",
+              "text": "\n  onValueChange={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onEnterKeyDown",
+              "text": "\n  onEnterKeyDown={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "placeholder",
+                "size",
+                "variant",
+                "labelOnly",
+                "valueOnly",
+                "autoHighlight",
+                "disabled",
+                "readOnly",
+                "emptyText",
+                "onValueChange",
+                "onEnterKeyDown"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-combobox--uncontrolled": {
+          "id": "components-combobox--uncontrolled",
+          "name": "Uncontrolled",
+          "snippet": "const Uncontrolled = () => <div className=\"w-80\">\n  <Combobox\n    items={[\n      { value: 'EPSG:5179', label: 'Korea 2000 / Central Belt 2010' },\n      { value: 'EPSG:4326', label: 'WGS 84 (GPS 위경도)' },\n      { value: 'EPSG:3857', label: 'WGS 84 / Pseudo-Mercator (웹 지도)' },\n      { value: 'EPSG:5181', label: 'Korea 2000 / Central Belt (Kakao)' },\n      { value: 'EPSG:5186', label: 'Korea 2000 / East Belt (동부원점)' },\n      { value: 'EPSG:5174', label: 'Bessel 1841 / Korea Central Belt (구 지적도)' },\n      { value: 'EPSG:900913', label: 'Google Mercator (레거시)', readonly: true },\n      { value: 'EPSG:0000', label: '숨겨진 좌표계', visible: false },\n    ]}\n    placeholder=\"선택 또는 입력...\"\n    size=\"md\"\n    variant=\"default\"\n    labelOnly={false}\n    valueOnly={false}\n    autoHighlight\n    disabled={false}\n    readOnly={false}\n    emptyText=\"항목이 없습니다\"\n    onValueChange={fn()}\n    onEnterKeyDown={fn()}\n  />\n</div>;",
+          "template": [
+            "const Uncontrolled = () => <div className=\"w-80\">\n  <Combobox",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      { value: 'EPSG:5179', label: 'Korea 2000 / Central Belt 2010' },\n      { value: 'EPSG:4326', label: 'WGS 84 (GPS 위경도)' },\n      { value: 'EPSG:3857', label: 'WGS 84 / Pseudo-Mercator (웹 지도)' },\n      { value: 'EPSG:5181', label: 'Korea 2000 / Central Belt (Kakao)' },\n      { value: 'EPSG:5186', label: 'Korea 2000 / East Belt (동부원점)' },\n      { value: 'EPSG:5174', label: 'Bessel 1841 / Korea Central Belt (구 지적도)' },\n      { value: 'EPSG:900913', label: 'Google Mercator (레거시)', readonly: true },\n      { value: 'EPSG:0000', label: '숨겨진 좌표계', visible: false },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"선택 또는 입력...\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"md\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"default\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "labelOnly",
+              "text": "\n    labelOnly={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "valueOnly",
+              "text": "\n    valueOnly={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "autoHighlight",
+              "text": "\n    autoHighlight",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "readOnly",
+              "text": "\n    readOnly={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "emptyText",
+              "text": "\n    emptyText=\"항목이 없습니다\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onValueChange",
+              "text": "\n    onValueChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onEnterKeyDown",
+              "text": "\n    onEnterKeyDown={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "placeholder",
+                "size",
+                "variant",
+                "labelOnly",
+                "valueOnly",
+                "autoHighlight",
+                "disabled",
+                "readOnly",
+                "emptyText",
+                "onValueChange",
+                "onEnterKeyDown"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</div>;"
+          ]
+        },
+        "components-combobox--disabled-and-read-only": {
+          "id": "components-combobox--disabled-and-read-only",
+          "name": "Disabled And Read Only",
+          "snippet": "const DisabledAndReadOnly = () => <div className=\"flex w-80 flex-col gap-4\">\n  <div>\n    <span className=\"mb-1 block text-xs font-semibold text-muted-foreground\">\n      Disabled\n    </span>\n    <Combobox\n      items={[\n        { value: 'EPSG:5179', label: 'Korea 2000 / Central Belt 2010' },\n        { value: 'EPSG:4326', label: 'WGS 84 (GPS 위경도)' },\n        { value: 'EPSG:3857', label: 'WGS 84 / Pseudo-Mercator (웹 지도)' },\n        { value: 'EPSG:5181', label: 'Korea 2000 / Central Belt (Kakao)' },\n        { value: 'EPSG:5186', label: 'Korea 2000 / East Belt (동부원점)' },\n        { value: 'EPSG:5174', label: 'Bessel 1841 / Korea Central Belt (구 지적도)' },\n        { value: 'EPSG:900913', label: 'Google Mercator (레거시)', readonly: true },\n        { value: 'EPSG:0000', label: '숨겨진 좌표계', visible: false },\n      ]}\n      placeholder=\"선택 또는 입력...\"\n      size=\"md\"\n      variant=\"default\"\n      labelOnly={false}\n      valueOnly={false}\n      autoHighlight\n      readOnly={false}\n      emptyText=\"항목이 없습니다\"\n      onValueChange={fn()}\n      onEnterKeyDown={fn()}\n      disabled\n      defaultValue=\"EPSG:5179\"\n    />\n  </div>\n  <div>\n    <span className=\"mb-1 block text-xs font-semibold text-muted-foreground\">\n      ReadOnly (텍스트 마우스 드래그 선택 가능)\n    </span>\n    <Combobox\n      items={[\n        { value: 'EPSG:5179', label: 'Korea 2000 / Central Belt 2010' },\n        { value: 'EPSG:4326', label: 'WGS 84 (GPS 위경도)' },\n        { value: 'EPSG:3857', label: 'WGS 84 / Pseudo-Mercator (웹 지도)' },\n        { value: 'EPSG:5181', label: 'Korea 2000 / Central Belt (Kakao)' },\n        { value: 'EPSG:5186', label: 'Korea 2000 / East Belt (동부원점)' },\n        { value: 'EPSG:5174', label: 'Bessel 1841 / Korea Central Belt (구 지적도)' },\n        { value: 'EPSG:900913', label: 'Google Mercator (레거시)', readonly: true },\n        { value: 'EPSG:0000', label: '숨겨진 좌표계', visible: false },\n      ]}\n      placeholder=\"선택 또는 입력...\"\n      size=\"md\"\n      variant=\"default\"\n      labelOnly={false}\n      valueOnly={false}\n      autoHighlight\n      disabled={false}\n      emptyText=\"항목이 없습니다\"\n      onValueChange={fn()}\n      onEnterKeyDown={fn()}\n      readOnly\n      defaultValue=\"EPSG:5179\"\n    />\n  </div>\n</div>;",
+          "template": [
+            "const DisabledAndReadOnly = () => <div className=\"flex w-80 flex-col gap-4\">\n  <div>\n    <span className=\"mb-1 block text-xs font-semibold text-muted-foreground\">\n      Disabled\n    </span>\n    <Combobox",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n      items={[\n        { value: 'EPSG:5179', label: 'Korea 2000 / Central Belt 2010' },\n        { value: 'EPSG:4326', label: 'WGS 84 (GPS 위경도)' },\n        { value: 'EPSG:3857', label: 'WGS 84 / Pseudo-Mercator (웹 지도)' },\n        { value: 'EPSG:5181', label: 'Korea 2000 / Central Belt (Kakao)' },\n        { value: 'EPSG:5186', label: 'Korea 2000 / East Belt (동부원점)' },\n        { value: 'EPSG:5174', label: 'Bessel 1841 / Korea Central Belt (구 지적도)' },\n        { value: 'EPSG:900913', label: 'Google Mercator (레거시)', readonly: true },\n        { value: 'EPSG:0000', label: '숨겨진 좌표계', visible: false },\n      ]}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n      placeholder=\"선택 또는 입력...\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n      size=\"md\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n      variant=\"default\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "labelOnly",
+              "text": "\n      labelOnly={false}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "valueOnly",
+              "text": "\n      valueOnly={false}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "autoHighlight",
+              "text": "\n      autoHighlight",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "readOnly",
+              "text": "\n      readOnly={false}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "emptyText",
+              "text": "\n      emptyText=\"항목이 없습니다\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "onValueChange",
+              "text": "\n      onValueChange={fn()}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "onEnterKeyDown",
+              "text": "\n      onEnterKeyDown={fn()}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "disabled",
+                "defaultValue",
+                "items",
+                "placeholder",
+                "size",
+                "variant",
+                "labelOnly",
+                "valueOnly",
+                "autoHighlight",
+                "readOnly",
+                "emptyText",
+                "onValueChange",
+                "onEnterKeyDown"
+              ],
+              "separator": "\n      ",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      disabled\n      defaultValue=\"EPSG:5179\"\n    />\n  </div>\n  <div>\n    <span className=\"mb-1 block text-xs font-semibold text-muted-foreground\">\n      ReadOnly (텍스트 마우스 드래그 선택 가능)\n    </span>\n    <Combobox",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n      items={[\n        { value: 'EPSG:5179', label: 'Korea 2000 / Central Belt 2010' },\n        { value: 'EPSG:4326', label: 'WGS 84 (GPS 위경도)' },\n        { value: 'EPSG:3857', label: 'WGS 84 / Pseudo-Mercator (웹 지도)' },\n        { value: 'EPSG:5181', label: 'Korea 2000 / Central Belt (Kakao)' },\n        { value: 'EPSG:5186', label: 'Korea 2000 / East Belt (동부원점)' },\n        { value: 'EPSG:5174', label: 'Bessel 1841 / Korea Central Belt (구 지적도)' },\n        { value: 'EPSG:900913', label: 'Google Mercator (레거시)', readonly: true },\n        { value: 'EPSG:0000', label: '숨겨진 좌표계', visible: false },\n      ]}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n      placeholder=\"선택 또는 입력...\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n      size=\"md\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n      variant=\"default\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "labelOnly",
+              "text": "\n      labelOnly={false}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "valueOnly",
+              "text": "\n      valueOnly={false}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "autoHighlight",
+              "text": "\n      autoHighlight",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n      disabled={false}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "emptyText",
+              "text": "\n      emptyText=\"항목이 없습니다\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "onValueChange",
+              "text": "\n      onValueChange={fn()}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "onEnterKeyDown",
+              "text": "\n      onEnterKeyDown={fn()}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "readOnly",
+                "defaultValue",
+                "items",
+                "placeholder",
+                "size",
+                "variant",
+                "labelOnly",
+                "valueOnly",
+                "autoHighlight",
+                "disabled",
+                "emptyText",
+                "onValueChange",
+                "onEnterKeyDown"
+              ],
+              "separator": "\n      ",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      readOnly\n      defaultValue=\"EPSG:5179\"\n    />\n  </div>\n</div>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

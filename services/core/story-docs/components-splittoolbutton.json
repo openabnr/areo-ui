@@ -1,0 +1,249 @@
+{
+  "components": {
+    "components-splittoolbutton": {
+      "id": "components-splittoolbutton",
+      "name": "SplitToolButton",
+      "path": "./src/components/SplitToolButton.stories.tsx",
+      "import": "import { SplitToolButton } from '@openabnr/areo-ui';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "components-splittoolbutton--default": {
+          "id": "components-splittoolbutton--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <SplitToolButton\n    onSelect={fn()}\n    onAction={fn()}\n    items={[\n      {\n        id: 'rectangle',\n        label: 'Rectangle',\n        icon: {\n          main: <RectangleIcon className=\"size-5\" />,\n          menu: <RectangleIcon className=\"size-4\" />,\n        },\n      },\n      {\n        id: 'polygon',\n        label: 'Polygon',\n        icon: {\n          main: <PolygonIcon className=\"size-5\" />,\n          menu: <PolygonIcon className=\"size-4\" />,\n        },\n      },\n      {\n        id: 'lasso',\n        label: 'Lasso',\n        icon: {\n          main: <LassoIcon className=\"size-5\" />,\n          menu: <LassoIcon className=\"size-4\" />,\n        },\n      },\n      {\n        id: 'circle',\n        label: 'Circle',\n        icon: {\n          main: <CircleIcon className=\"size-5\" />,\n          menu: <CircleIcon className=\"size-4\" />,\n        },\n        disabled: true,\n      },\n    ]}\n    defaultSelectedId=\"rectangle\"\n    variant=\"outline\"\n    selected={false}\n    longPressDelay={450}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <SplitToolButton",
+            {
+              "kind": "attr",
+              "arg": "onSelect",
+              "text": "\n    onSelect={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onAction",
+              "text": "\n    onAction={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      {\n        id: 'rectangle',\n        label: 'Rectangle',\n        icon: {\n          main: <RectangleIcon className=\"size-5\" />,\n          menu: <RectangleIcon className=\"size-4\" />,\n        },\n      },\n      {\n        id: 'polygon',\n        label: 'Polygon',\n        icon: {\n          main: <PolygonIcon className=\"size-5\" />,\n          menu: <PolygonIcon className=\"size-4\" />,\n        },\n      },\n      {\n        id: 'lasso',\n        label: 'Lasso',\n        icon: {\n          main: <LassoIcon className=\"size-5\" />,\n          menu: <LassoIcon className=\"size-4\" />,\n        },\n      },\n      {\n        id: 'circle',\n        label: 'Circle',\n        icon: {\n          main: <CircleIcon className=\"size-5\" />,\n          menu: <CircleIcon className=\"size-4\" />,\n        },\n        disabled: true,\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultSelectedId",
+              "text": "\n    defaultSelectedId=\"rectangle\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"outline\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "selected",
+              "text": "\n    selected={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "longPressDelay",
+              "text": "\n    longPressDelay={450}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onSelect",
+                "onAction",
+                "items",
+                "defaultSelectedId",
+                "variant",
+                "selected",
+                "longPressDelay"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `RectangleIcon`, `PolygonIcon`, `LassoIcon`, `CircleIcon` could not be resolved statically."
+        },
+        "components-splittoolbutton--long-press-and-plain-icon": {
+          "id": "components-splittoolbutton--long-press-and-plain-icon",
+          "name": "Long Press And Plain Icon",
+          "snippet": "const LongPressAndPlainIcon = () => (\n  <SplitToolButton\n    onSelect={fn()}\n    onAction={fn()}\n    items={[\n      { id: 'rect', label: 'Rect', icon: <RectangleIcon /> },\n      { id: 'poly', label: 'Poly', icon: <PolygonIcon /> },\n    ]}\n    longPressDelay={50}\n    selected\n  />\n);",
+          "template": [
+            "const LongPressAndPlainIcon = () => (\n  <SplitToolButton",
+            {
+              "kind": "attr",
+              "arg": "onSelect",
+              "text": "\n    onSelect={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onAction",
+              "text": "\n    onAction={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      { id: 'rect', label: 'Rect', icon: <RectangleIcon /> },\n      { id: 'poly', label: 'Poly', icon: <PolygonIcon /> },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "longPressDelay",
+              "text": "\n    longPressDelay={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "selected",
+              "text": "\n    selected",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onSelect",
+                "onAction",
+                "items",
+                "longPressDelay",
+                "selected"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `RectangleIcon`, `PolygonIcon` could not be resolved statically."
+        },
+        "components-splittoolbutton--single-button": {
+          "id": "components-splittoolbutton--single-button",
+          "name": "Single Button",
+          "snippet": "const SingleButton = () => <div className=\"flex items-center gap-4\">\n  <SplitToolButton\n    onSelect={fn()} onAction={fn()}\n    icon={<PointerIcon className=\"size-5\" />}\n    label=\"Select\"\n    title=\"객체 선택 도구\"\n    variant=\"outline\"\n    selected={false}\n  />\n  <SplitToolButton label=\"TextOnly\" variant=\"ghost\" />\n</div>;",
+          "template": [
+            "const SingleButton = () => <div className=\"flex items-center gap-4\">\n  <SplitToolButton",
+            {
+              "kind": "attr",
+              "arg": "onSelect",
+              "text": "\n    onSelect={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onAction",
+              "text": " onAction={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "icon",
+                "label",
+                "title",
+                "variant",
+                "selected",
+                "onSelect",
+                "onAction"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n    icon={<PointerIcon className=\"size-5\" />}\n    label=\"Select\"\n    title=\"객체 선택 도구\"\n    variant=\"outline\"\n    selected={false}\n  />\n  <SplitToolButton label=\"TextOnly\" variant=\"ghost\" />\n</div>;"
+          ]
+        },
+        "components-splittoolbutton--fixed-label-and-custom-slots": {
+          "id": "components-splittoolbutton--fixed-label-and-custom-slots",
+          "name": "Fixed Label And Custom Slots",
+          "snippet": "const FixedLabelAndCustomSlots = () => (\n  <div className=\"flex items-center gap-6 p-4 font-sans text-xs\">\n    <div className=\"flex flex-col items-center gap-2\">\n      <SplitToolButton items={selectTools} label=\"그리기\" variant=\"outline\" />\n      <span className=\"text-muted-foreground\">\n        고정 라벨 (label=\"그리기\")\n      </span>\n    </div>\n\n    <div className=\"flex flex-col items-center gap-2\">\n      <SplitToolButton\n        items={selectTools}\n        variant=\"outline\"\n        className=\"**:data-[item=dropdown]:bg-primary/30 **:data-[item=label]:font-semibold **:data-[item=main]:px-4\"\n      />\n      <span className=\"text-muted-foreground\">data-item 슬롯 오버라이드</span>\n    </div>\n  </div>\n);",
+          "template": [
+            "const FixedLabelAndCustomSlots = () => (\n  <div className=\"flex items-center gap-6 p-4 font-sans text-xs\">\n    <div className=\"flex flex-col items-center gap-2\">\n      <SplitToolButton items={selectTools} label=\"그리기\" variant=\"outline\" />\n      <span className=\"text-muted-foreground\">\n        고정 라벨 (label=\"그리기\")\n      </span>\n    </div>\n\n    <div className=\"flex flex-col items-center gap-2\">\n      <SplitToolButton\n        items={selectTools}\n        variant=\"outline\"\n        className=\"**:data-[item=dropdown]:bg-primary/30 **:data-[item=label]:font-semibold **:data-[item=main]:px-4\"\n      />\n      <span className=\"text-muted-foreground\">data-item 슬롯 오버라이드</span>\n    </div>\n  </div>\n);"
+          ]
+        },
+        "components-splittoolbutton--all-variants": {
+          "id": "components-splittoolbutton--all-variants",
+          "name": "All Variants",
+          "snippet": "const AllVariants = () => (\n  <div className=\"flex flex-col gap-6 p-4 font-sans text-xs\">\n    <div className=\"flex flex-col gap-2\">\n      <span className=\"font-semibold text-secondary-foreground\">\n        Split (With Items)\n      </span>\n      <div className=\"flex items-center gap-6\">\n        <div className=\"flex flex-col items-center gap-2\">\n          <SplitToolButton items={selectTools} variant=\"outline\" />\n          <span className=\"text-muted-foreground\">outline</span>\n        </div>\n        <div className=\"flex flex-col items-center gap-2\">\n          <SplitToolButton items={selectTools} variant=\"fill\" />\n          <span className=\"text-muted-foreground\">fill</span>\n        </div>\n        <div className=\"flex flex-col items-center gap-2\">\n          <SplitToolButton items={selectTools} variant=\"ghost\" />\n          <span className=\"text-muted-foreground\">ghost</span>\n        </div>\n      </div>\n    </div>\n\n    <div className=\"flex flex-col gap-2\">\n      <span className=\"font-semibold text-secondary-foreground\">\n        Single (No Items)\n      </span>\n      <div className=\"flex items-center gap-6\">\n        <div className=\"flex flex-col items-center gap-2\">\n          <SplitToolButton\n            icon={<RectangleIcon className=\"size-5\" />}\n            label=\"Rectangle\"\n            variant=\"outline\"\n          />\n          <span className=\"text-muted-foreground\">outline</span>\n        </div>\n        <div className=\"flex flex-col items-center gap-2\">\n          <SplitToolButton\n            icon={<RectangleIcon className=\"size-5\" />}\n            label=\"Rectangle\"\n            variant=\"fill\"\n          />\n          <span className=\"text-muted-foreground\">fill</span>\n        </div>\n        <div className=\"flex flex-col items-center gap-2\">\n          <SplitToolButton\n            icon={<RectangleIcon className=\"size-5\" />}\n            label=\"Rectangle\"\n            variant=\"ghost\"\n          />\n          <span className=\"text-muted-foreground\">ghost</span>\n        </div>\n      </div>\n    </div>\n  </div>\n);",
+          "template": [
+            "const AllVariants = () => (\n  <div className=\"flex flex-col gap-6 p-4 font-sans text-xs\">\n    <div className=\"flex flex-col gap-2\">\n      <span className=\"font-semibold text-secondary-foreground\">\n        Split (With Items)\n      </span>\n      <div className=\"flex items-center gap-6\">\n        <div className=\"flex flex-col items-center gap-2\">\n          <SplitToolButton items={selectTools} variant=\"outline\" />\n          <span className=\"text-muted-foreground\">outline</span>\n        </div>\n        <div className=\"flex flex-col items-center gap-2\">\n          <SplitToolButton items={selectTools} variant=\"fill\" />\n          <span className=\"text-muted-foreground\">fill</span>\n        </div>\n        <div className=\"flex flex-col items-center gap-2\">\n          <SplitToolButton items={selectTools} variant=\"ghost\" />\n          <span className=\"text-muted-foreground\">ghost</span>\n        </div>\n      </div>\n    </div>\n\n    <div className=\"flex flex-col gap-2\">\n      <span className=\"font-semibold text-secondary-foreground\">\n        Single (No Items)\n      </span>\n      <div className=\"flex items-center gap-6\">\n        <div className=\"flex flex-col items-center gap-2\">\n          <SplitToolButton\n            icon={<RectangleIcon className=\"size-5\" />}\n            label=\"Rectangle\"\n            variant=\"outline\"\n          />\n          <span className=\"text-muted-foreground\">outline</span>\n        </div>\n        <div className=\"flex flex-col items-center gap-2\">\n          <SplitToolButton\n            icon={<RectangleIcon className=\"size-5\" />}\n            label=\"Rectangle\"\n            variant=\"fill\"\n          />\n          <span className=\"text-muted-foreground\">fill</span>\n        </div>\n        <div className=\"flex flex-col items-center gap-2\">\n          <SplitToolButton\n            icon={<RectangleIcon className=\"size-5\" />}\n            label=\"Rectangle\"\n            variant=\"ghost\"\n          />\n          <span className=\"text-muted-foreground\">ghost</span>\n        </div>\n      </div>\n    </div>\n  </div>\n);"
+          ]
+        },
+        "components-splittoolbutton--states": {
+          "id": "components-splittoolbutton--states",
+          "name": "States",
+          "snippet": "const States = () => (\n  <div className=\"flex flex-col gap-6 p-4 font-sans text-xs\">\n    <div className=\"flex flex-col gap-2\">\n      <span className=\"font-semibold text-secondary-foreground\">Normal</span>\n      <div className=\"flex items-center gap-6\">\n        <SplitToolButton\n          items={selectTools}\n          variant=\"outline\"\n          selected={false}\n        />\n        <SplitToolButton\n          items={selectTools}\n          variant=\"fill\"\n          selected={false}\n        />\n        <SplitToolButton\n          items={selectTools}\n          variant=\"ghost\"\n          selected={false}\n        />\n      </div>\n    </div>\n\n    <div className=\"flex flex-col gap-2\">\n      <span className=\"font-semibold text-primary\">Selected (Active)</span>\n      <div className=\"flex items-center gap-6\">\n        <SplitToolButton\n          items={selectTools}\n          variant=\"outline\"\n          selected={true}\n        />\n        <SplitToolButton items={selectTools} variant=\"fill\" selected={true} />\n        <SplitToolButton\n          items={selectTools}\n          variant=\"ghost\"\n          selected={true}\n        />\n      </div>\n    </div>\n\n    <div className=\"flex flex-col gap-2\">\n      <span className=\"font-semibold text-text-disabled\">Disabled</span>\n      <div className=\"flex items-center gap-6\">\n        <SplitToolButton items={selectTools} variant=\"outline\" disabled />\n        <SplitToolButton items={selectTools} variant=\"fill\" disabled />\n        <SplitToolButton items={selectTools} variant=\"ghost\" disabled />\n      </div>\n    </div>\n  </div>\n);",
+          "template": [
+            "const States = () => (\n  <div className=\"flex flex-col gap-6 p-4 font-sans text-xs\">\n    <div className=\"flex flex-col gap-2\">\n      <span className=\"font-semibold text-secondary-foreground\">Normal</span>\n      <div className=\"flex items-center gap-6\">\n        <SplitToolButton\n          items={selectTools}\n          variant=\"outline\"\n          selected={false}\n        />\n        <SplitToolButton\n          items={selectTools}\n          variant=\"fill\"\n          selected={false}\n        />\n        <SplitToolButton\n          items={selectTools}\n          variant=\"ghost\"\n          selected={false}\n        />\n      </div>\n    </div>\n\n    <div className=\"flex flex-col gap-2\">\n      <span className=\"font-semibold text-primary\">Selected (Active)</span>\n      <div className=\"flex items-center gap-6\">\n        <SplitToolButton\n          items={selectTools}\n          variant=\"outline\"\n          selected={true}\n        />\n        <SplitToolButton items={selectTools} variant=\"fill\" selected={true} />\n        <SplitToolButton\n          items={selectTools}\n          variant=\"ghost\"\n          selected={true}\n        />\n      </div>\n    </div>\n\n    <div className=\"flex flex-col gap-2\">\n      <span className=\"font-semibold text-text-disabled\">Disabled</span>\n      <div className=\"flex items-center gap-6\">\n        <SplitToolButton items={selectTools} variant=\"outline\" disabled />\n        <SplitToolButton items={selectTools} variant=\"fill\" disabled />\n        <SplitToolButton items={selectTools} variant=\"ghost\" disabled />\n      </div>\n    </div>\n  </div>\n);"
+          ]
+        },
+        "components-splittoolbutton--controlled": {
+          "id": "components-splittoolbutton--controlled",
+          "name": "Controlled",
+          "snippet": "const Controlled = () => <ControlledSplitToolButtonDemo\n  onSelect={fn()}\n  onAction={fn()}\n  variant=\"outline\"\n  disabled={false}\n  longPressDelay={450}\n/>;",
+          "template": [
+            "const Controlled = () => <ControlledSplitToolButtonDemo",
+            {
+              "kind": "attr",
+              "arg": "onSelect",
+              "text": "\n  onSelect={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onAction",
+              "text": "\n  onAction={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n  variant=\"outline\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n  disabled={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "longPressDelay",
+              "text": "\n  longPressDelay={450}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onSelect",
+                "onAction",
+                "variant",
+                "disabled",
+                "longPressDelay"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,308 @@
+{
+  "components": {
+    "components-pagination": {
+      "id": "components-pagination",
+      "name": "Pagination",
+      "path": "./src/components/Pagination.stories.tsx",
+      "import": "import { Pagination } from '@openabnr/areo-ui';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "components-pagination--default": {
+          "id": "components-pagination--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <Pagination\n    pageCount={10}\n    length={5}\n    defaultCurrent={1}\n    size=\"md\"\n    align=\"center\"\n    withEllipsis={false}\n    useGotoPage={false}\n    onChange={fn()}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <Pagination",
+            {
+              "kind": "attr",
+              "arg": "pageCount",
+              "text": "\n    pageCount={10}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "length",
+              "text": "\n    length={5}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultCurrent",
+              "text": "\n    defaultCurrent={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"md\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "align",
+              "text": "\n    align=\"center\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "withEllipsis",
+              "text": "\n    withEllipsis={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "useGotoPage",
+              "text": "\n    useGotoPage={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "pageCount",
+                "length",
+                "defaultCurrent",
+                "size",
+                "align",
+                "withEllipsis",
+                "useGotoPage",
+                "onChange"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-pagination--with-ellipsis": {
+          "id": "components-pagination--with-ellipsis",
+          "name": "With Ellipsis",
+          "snippet": "const WithEllipsis = () => <div className=\"flex flex-col items-center gap-4\">\n  <Pagination\n    size=\"md\" align=\"center\" useGotoPage={false} onChange={fn()}\n    pageCount={30}\n    length={5}\n    defaultCurrent={7}\n    withEllipsis\n  />\n  {/* start === 2, end === pageCount - 1 인 경우 양쪽 고정 버튼만 표시되고 말줄임표는 생략 */}\n  <Pagination\n    pageCount={3}\n    length={1}\n    defaultCurrent={2}\n    withEllipsis\n    onChange={fn()}\n  />\n</div>;",
+          "template": [
+            "const WithEllipsis = () => <div className=\"flex flex-col items-center gap-4\">\n  <Pagination",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"md\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "align",
+              "text": " align=\"center\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "useGotoPage",
+              "text": " useGotoPage={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": " onChange={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "pageCount",
+                "length",
+                "defaultCurrent",
+                "withEllipsis",
+                "size",
+                "align",
+                "useGotoPage",
+                "onChange"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n    pageCount={30}\n    length={5}\n    defaultCurrent={7}\n    withEllipsis\n  />\n  {/* start === 2, end === pageCount - 1 인 경우 양쪽 고정 버튼만 표시되고 말줄임표는 생략 */}\n  <Pagination\n    pageCount={3}\n    length={1}\n    defaultCurrent={2}\n    withEllipsis",
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={fn()}",
+              "space": "\n    "
+            },
+            "\n  />\n</div>;"
+          ]
+        },
+        "components-pagination--with-goto-page": {
+          "id": "components-pagination--with-goto-page",
+          "name": "With Goto Page",
+          "snippet": "const WithGotoPage = () => (\n  <Pagination\n    pageCount={50}\n    length={5}\n    defaultCurrent={1}\n    size=\"md\"\n    align=\"center\"\n    withEllipsis\n    useGotoPage\n    onChange={fn()}\n  />\n);",
+          "template": [
+            "const WithGotoPage = () => (\n  <Pagination",
+            {
+              "kind": "attr",
+              "arg": "pageCount",
+              "text": "\n    pageCount={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "length",
+              "text": "\n    length={5}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultCurrent",
+              "text": "\n    defaultCurrent={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"md\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "align",
+              "text": "\n    align=\"center\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "withEllipsis",
+              "text": "\n    withEllipsis",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "useGotoPage",
+              "text": "\n    useGotoPage",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "pageCount",
+                "length",
+                "defaultCurrent",
+                "size",
+                "align",
+                "withEllipsis",
+                "useGotoPage",
+                "onChange"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-pagination--sizes-and-edge-bounds": {
+          "id": "components-pagination--sizes-and-edge-bounds",
+          "name": "Sizes And Edge Bounds",
+          "snippet": "const SizesAndEdgeBounds = () => (\n  <div className=\"flex flex-col gap-6\">\n    <div className=\"flex flex-col items-center gap-1\">\n      <span className=\"text-2xs font-semibold text-neutral-500\">\n        Small (sm)\n      </span>\n      <Pagination\n        size=\"sm\"\n        pageCount={10}\n        length={5}\n        defaultCurrent={3}\n        useGotoPage\n      />\n    </div>\n    <div className=\"flex flex-col items-center gap-1\">\n      <span className=\"text-2xs font-semibold text-neutral-500\">\n        Medium (md)\n      </span>\n      <Pagination\n        size=\"md\"\n        pageCount={10}\n        length={5}\n        defaultCurrent={3}\n        useGotoPage\n      />\n    </div>\n    <div className=\"flex flex-col items-center gap-1\">\n      <span className=\"text-2xs font-semibold text-neutral-500\">\n        NaN 경계값 폴백 (pageCount=1, length=5)\n      </span>\n      <Pagination\n        pageCount={Number.NaN}\n        length={Number.NaN}\n        defaultCurrent={Number.NaN}\n        useGotoPage\n      />\n    </div>\n  </div>\n);",
+          "template": [
+            "const SizesAndEdgeBounds = () => (\n  <div className=\"flex flex-col gap-6\">\n    <div className=\"flex flex-col items-center gap-1\">\n      <span className=\"text-2xs font-semibold text-neutral-500\">\n        Small (sm)\n      </span>\n      <Pagination\n        size=\"sm\"\n        pageCount={10}\n        length={5}\n        defaultCurrent={3}\n        useGotoPage\n      />\n    </div>\n    <div className=\"flex flex-col items-center gap-1\">\n      <span className=\"text-2xs font-semibold text-neutral-500\">\n        Medium (md)\n      </span>\n      <Pagination\n        size=\"md\"\n        pageCount={10}\n        length={5}\n        defaultCurrent={3}\n        useGotoPage\n      />\n    </div>\n    <div className=\"flex flex-col items-center gap-1\">\n      <span className=\"text-2xs font-semibold text-neutral-500\">\n        NaN 경계값 폴백 (pageCount=1, length=5)\n      </span>\n      <Pagination\n        pageCount={Number.NaN}\n        length={Number.NaN}\n        defaultCurrent={Number.NaN}\n        useGotoPage\n      />\n    </div>\n  </div>\n);"
+          ]
+        },
+        "components-pagination--alignment": {
+          "id": "components-pagination--alignment",
+          "name": "Alignment",
+          "snippet": "const Alignment = () => (\n  <div className=\"flex w-140 flex-col gap-6 rounded-sm border border-neutral-200 p-4\">\n    <div>\n      <span className=\"mb-2 block text-2xs font-semibold text-neutral-500\">\n        왼쪽 정렬 (align: left)\n      </span>\n      <Pagination align=\"left\" pageCount={10} defaultCurrent={1} />\n    </div>\n    <div>\n      <span className=\"mb-2 block text-2xs font-semibold text-neutral-500\">\n        가운데 정렬 (align: center)\n      </span>\n      <Pagination align=\"center\" pageCount={10} defaultCurrent={1} />\n    </div>\n    <div>\n      <span className=\"mb-2 block text-2xs font-semibold text-neutral-500\">\n        오른쪽 정렬 (align: right)\n      </span>\n      <Pagination align=\"right\" pageCount={10} defaultCurrent={1} />\n    </div>\n  </div>\n);",
+          "template": [
+            "const Alignment = () => (\n  <div className=\"flex w-140 flex-col gap-6 rounded-sm border border-neutral-200 p-4\">\n    <div>\n      <span className=\"mb-2 block text-2xs font-semibold text-neutral-500\">\n        왼쪽 정렬 (align: left)\n      </span>\n      <Pagination align=\"left\" pageCount={10} defaultCurrent={1} />\n    </div>\n    <div>\n      <span className=\"mb-2 block text-2xs font-semibold text-neutral-500\">\n        가운데 정렬 (align: center)\n      </span>\n      <Pagination align=\"center\" pageCount={10} defaultCurrent={1} />\n    </div>\n    <div>\n      <span className=\"mb-2 block text-2xs font-semibold text-neutral-500\">\n        오른쪽 정렬 (align: right)\n      </span>\n      <Pagination align=\"right\" pageCount={10} defaultCurrent={1} />\n    </div>\n  </div>\n);"
+          ]
+        },
+        "components-pagination--controlled": {
+          "id": "components-pagination--controlled",
+          "name": "Controlled",
+          "snippet": "const Controlled = () => <ControlledPaginationDemo\n  pageCount={20}\n  length={5}\n  defaultCurrent={1}\n  size=\"md\"\n  align=\"center\"\n  withEllipsis={false}\n  useGotoPage={false}\n  onChange={fn()}\n/>;",
+          "template": [
+            "const Controlled = () => <ControlledPaginationDemo",
+            {
+              "kind": "attr",
+              "arg": "pageCount",
+              "text": "\n  pageCount={20}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "length",
+              "text": "\n  length={5}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultCurrent",
+              "text": "\n  defaultCurrent={1}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n  size=\"md\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "align",
+              "text": "\n  align=\"center\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "withEllipsis",
+              "text": "\n  withEllipsis={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "useGotoPage",
+              "text": "\n  useGotoPage={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n  onChange={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "pageCount",
+                "length",
+                "defaultCurrent",
+                "size",
+                "align",
+                "withEllipsis",
+                "useGotoPage",
+                "onChange"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

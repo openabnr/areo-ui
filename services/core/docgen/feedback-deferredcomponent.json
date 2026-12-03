@@ -1,0 +1,89 @@
+{
+  "components": {
+    "feedback-deferredcomponent": {
+      "id": "feedback-deferredcomponent",
+      "path": "./src/components/DeferredComponent.stories.tsx",
+      "name": "DeferredComponent",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "DeferredComponent",
+        "exportName": "DeferredComponent",
+        "filePath": "src/components/DeferredComponent.tsx",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DeferredComponentProps",
+              "fileName": "src/components/DeferredComponent.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DeferredComponentProps",
+                "fileName": "src/components/DeferredComponent.tsx"
+              }
+            ]
+          },
+          "timeout": {
+            "name": "timeout",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "렌더링을 지연시킬 시간 (ms)",
+            "defaultValue": {
+              "value": "300"
+            },
+            "parent": {
+              "name": "DeferredComponentProps",
+              "fileName": "src/components/DeferredComponent.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DeferredComponentProps",
+                "fileName": "src/components/DeferredComponent.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "timeout": {
+          "name": "timeout",
+          "description": "렌더링을 지연시킬 시간 (ms)",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "300"
+            }
+          }
+        }
+      }
+    }
+  }
+}

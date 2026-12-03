@@ -1,0 +1,195 @@
+{
+  "components": {
+    "components-textarea": {
+      "id": "components-textarea",
+      "name": "TextArea",
+      "path": "./src/components/TextArea.stories.tsx",
+      "import": "import { TextArea } from '@openabnr/areo-ui';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "components-textarea--default": {
+          "id": "components-textarea--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <TextArea\n    variant=\"default\"\n    size=\"md\"\n    disabled={false}\n    readOnly={false}\n    placeholder=\"내용을 입력해주세요.\"\n    rows={4}\n    className=\"w-80\"\n    onChange={fn()}\n    defaultValue=\"기본 텍스트 내용입니다.\"\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <TextArea",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"default\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"md\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "readOnly",
+              "text": "\n    readOnly={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"내용을 입력해주세요.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rows",
+              "text": "\n    rows={4}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"w-80\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"기본 텍스트 내용입니다.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "size",
+                "disabled",
+                "readOnly",
+                "placeholder",
+                "rows",
+                "className",
+                "onChange",
+                "defaultValue"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-textarea--sizes": {
+          "id": "components-textarea--sizes",
+          "name": "Sizes",
+          "snippet": "const Sizes = () => (\n  <div className=\"flex w-80 flex-col gap-4\">\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Small (sm)\n      </span>\n      <TextArea size=\"sm\" rows={3} placeholder=\"Small 크기 텍스트영역\" />\n    </div>\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Medium (md - 기본값)\n      </span>\n      <TextArea size=\"md\" rows={3} placeholder=\"Medium 크기 텍스트영역\" />\n    </div>\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Large (lg)\n      </span>\n      <TextArea size=\"lg\" rows={3} placeholder=\"Large 크기 텍스트영역\" />\n    </div>\n  </div>\n);",
+          "template": [
+            "const Sizes = () => (\n  <div className=\"flex w-80 flex-col gap-4\">\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Small (sm)\n      </span>\n      <TextArea size=\"sm\" rows={3} placeholder=\"Small 크기 텍스트영역\" />\n    </div>\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Medium (md - 기본값)\n      </span>\n      <TextArea size=\"md\" rows={3} placeholder=\"Medium 크기 텍스트영역\" />\n    </div>\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Large (lg)\n      </span>\n      <TextArea size=\"lg\" rows={3} placeholder=\"Large 크기 텍스트영역\" />\n    </div>\n  </div>\n);"
+          ]
+        },
+        "components-textarea--variants": {
+          "id": "components-textarea--variants",
+          "name": "Variants",
+          "snippet": "const Variants = () => (\n  <div className=\"flex w-80 flex-col gap-4\">\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Default (테두리 및 흰색 배경)\n      </span>\n      <TextArea\n        variant=\"default\"\n        rows={3}\n        defaultValue=\"테두리가 있는 기본 형태입니다.\"\n      />\n    </div>\n    <div className=\"rounded-sm bg-neutral-100 p-2\">\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Ghost (배경/테두리 투명)\n      </span>\n      <TextArea\n        variant=\"ghost\"\n        rows={3}\n        defaultValue=\"투명한 배경과 테두리를 가진 Ghost 형태입니다.\"\n      />\n    </div>\n  </div>\n);",
+          "template": [
+            "const Variants = () => (\n  <div className=\"flex w-80 flex-col gap-4\">\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Default (테두리 및 흰색 배경)\n      </span>\n      <TextArea\n        variant=\"default\"\n        rows={3}\n        defaultValue=\"테두리가 있는 기본 형태입니다.\"\n      />\n    </div>\n    <div className=\"rounded-sm bg-neutral-100 p-2\">\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Ghost (배경/테두리 투명)\n      </span>\n      <TextArea\n        variant=\"ghost\"\n        rows={3}\n        defaultValue=\"투명한 배경과 테두리를 가진 Ghost 형태입니다.\"\n      />\n    </div>\n  </div>\n);"
+          ]
+        },
+        "components-textarea--states": {
+          "id": "components-textarea--states",
+          "name": "States",
+          "snippet": "const States = () => (\n  <div className=\"flex w-80 flex-col gap-4\">\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        ReadOnly (읽기 전용)\n      </span>\n      <TextArea\n        readOnly\n        rows={3}\n        defaultValue=\"이 텍스트는 수정할 수 없는 읽기 전용 상태입니다.\"\n      />\n    </div>\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Disabled (비활성화)\n      </span>\n      <TextArea\n        disabled\n        rows={3}\n        defaultValue=\"비활성화되어 입력할 수 없습니다.\"\n      />\n    </div>\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Length 0 (바이트 제한 비활성 분기)\n      </span>\n      <TextArea length={0} rows={2} placeholder=\"length=0 테스트\" />\n    </div>\n  </div>\n);",
+          "template": [
+            "const States = () => (\n  <div className=\"flex w-80 flex-col gap-4\">\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        ReadOnly (읽기 전용)\n      </span>\n      <TextArea\n        readOnly\n        rows={3}\n        defaultValue=\"이 텍스트는 수정할 수 없는 읽기 전용 상태입니다.\"\n      />\n    </div>\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Disabled (비활성화)\n      </span>\n      <TextArea\n        disabled\n        rows={3}\n        defaultValue=\"비활성화되어 입력할 수 없습니다.\"\n      />\n    </div>\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Length 0 (바이트 제한 비활성 분기)\n      </span>\n      <TextArea length={0} rows={2} placeholder=\"length=0 테스트\" />\n    </div>\n  </div>\n);"
+          ]
+        },
+        "components-textarea--byte-limit": {
+          "id": "components-textarea--byte-limit",
+          "name": "Byte Limit",
+          "snippet": "const ByteLimit = function Render() {\n  const maxBytes = 20;\n  const [text, setText] = useState('');\n\n  return (\n    <div className=\"flex w-80 flex-col gap-1.5\">\n      <TextArea\n        length={maxBytes}\n        rows={3}\n        value={text}\n        onChange={e => setText(e.target.value)}\n        placeholder={`최대 ${maxBytes}바이트까지만 입력 가능합니다.`}\n      />\n      <div className=\"flex justify-end text-2xs text-neutral-500\">\n        <span>최대 제한: {maxBytes} Bytes (한글 약 6~10자)</span>\n      </div>\n    </div>\n  );\n};",
+          "template": [
+            "const ByteLimit = function Render() {\n  const maxBytes = 20;\n  const [text, setText] = useState('');\n\n  return (\n    <div className=\"flex w-80 flex-col gap-1.5\">\n      <TextArea\n        length={maxBytes}\n        rows={3}\n        value={text}\n        onChange={e => setText(e.target.value)}\n        placeholder={`최대 ${maxBytes}바이트까지만 입력 가능합니다.`}\n      />\n      <div className=\"flex justify-end text-2xs text-neutral-500\">\n        <span>최대 제한: {maxBytes} Bytes (한글 약 6~10자)</span>\n      </div>\n    </div>\n  );\n};"
+          ]
+        },
+        "components-textarea--controlled": {
+          "id": "components-textarea--controlled",
+          "name": "Controlled",
+          "snippet": "const Controlled = (args) => {\n  const [content, setContent] = useState('공간 쿼리 메모 작성');\n\n  return (\n    <div className=\"flex w-80 flex-col items-center gap-3\">\n      <div className=\"w-full rounded-sm border border-secondary-border bg-surface-muted px-3 py-1.5 text-xs\">\n        <strong>현재 글자 수:</strong> {content.length}자\n      </div>\n      <TextArea\n        variant=\"default\" size=\"md\" disabled={false} readOnly={false} placeholder=\"내용을 입력해주세요.\" rows={4} className=\"w-80\"\n        value={content}\n        onChange={e => {\n          setContent(e.target.value);\n          args.onChange?.(e);\n        }}\n      />\n    </div>\n  );\n};",
+          "template": [
+            "const Controlled = (args) => {\n  const [content, setContent] = useState('공간 쿼리 메모 작성');\n\n  return (\n    <div className=\"flex w-80 flex-col items-center gap-3\">\n      <div className=\"w-full rounded-sm border border-secondary-border bg-surface-muted px-3 py-1.5 text-xs\">\n        <strong>현재 글자 수:</strong> {content.length}자\n      </div>\n      <TextArea",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n        variant=\"default\"",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"md\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "readOnly",
+              "text": " readOnly={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": " placeholder=\"내용을 입력해주세요.\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "rows",
+              "text": " rows={4}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": " className=\"w-80\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "onChange",
+                "variant",
+                "size",
+                "disabled",
+                "readOnly",
+                "placeholder",
+                "rows",
+                "className"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n        value={content}\n        onChange={e => {\n          setContent(e.target.value);\n          args.onChange?.(e);\n        }}\n      />\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

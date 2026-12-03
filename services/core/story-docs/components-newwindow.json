@@ -1,0 +1,138 @@
+{
+  "components": {
+    "components-newwindow": {
+      "id": "components-newwindow",
+      "name": "NewWindow",
+      "path": "./src/components/NewWindow.stories.tsx",
+      "import": "import { Button, NewWindow } from '@openabnr/areo-ui';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "components-newwindow--full-lifecycle": {
+          "id": "components-newwindow--full-lifecycle",
+          "name": "Full Lifecycle",
+          "snippet": "const FullLifecycle = () => <NewWindowLifecycleDemo\n  onOpen={fn()}\n  onMount={fn()}\n  onFeaturesChange={fn()}\n  onUnload={fn()}\n/>;",
+          "template": [
+            "const FullLifecycle = () => <NewWindowLifecycleDemo",
+            {
+              "kind": "attr",
+              "arg": "onOpen",
+              "text": "\n  onOpen={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onMount",
+              "text": "\n  onMount={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onFeaturesChange",
+              "text": "\n  onFeaturesChange={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onUnload",
+              "text": "\n  onUnload={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onOpen",
+                "onMount",
+                "onFeaturesChange",
+                "onUnload"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-newwindow--blocked-and-static-snapshot": {
+          "id": "components-newwindow--blocked-and-static-snapshot",
+          "name": "Blocked And Static Snapshot",
+          "snippet": "const BlockedAndStaticSnapshot = () => <BlockedPopupDemo onBlock={fn()} />;",
+          "template": [
+            "const BlockedAndStaticSnapshot = () => <BlockedPopupDemo",
+            {
+              "kind": "attr",
+              "arg": "onBlock",
+              "text": " onBlock={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onBlock"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-newwindow--static-snapshot-on-unmount": {
+          "id": "components-newwindow--static-snapshot-on-unmount",
+          "name": "Static Snapshot On Unmount",
+          "snippet": "const StaticSnapshotOnUnmount = () => <CloseOnUnmountDemo closeOnUnmount={false} onUnload={fn()} />;",
+          "template": [
+            "const StaticSnapshotOnUnmount = () => <CloseOnUnmountDemo closeOnUnmount={false}",
+            {
+              "kind": "attr",
+              "arg": "onUnload",
+              "text": " onUnload={fn()}",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-newwindow--close-while-open-on-unmount": {
+          "id": "components-newwindow--close-while-open-on-unmount",
+          "name": "Close While Open On Unmount",
+          "snippet": "const CloseWhileOpenOnUnmount = () => {\n  const [openSnapshot, setOpenSnapshot] = useState(false);\n  return (\n    <div className=\"flex flex-col gap-2\">\n      <CloseOnUnmountDemo closeOnUnmount />\n      <div className=\"flex gap-2 px-4\">\n        <Button size=\"sm\" onClick={() => setOpenSnapshot(true)}>\n          바디리스 스냅샷 열기\n        </Button>\n        <Button size=\"sm\" onClick={() => setOpenSnapshot(false)}>\n          바디리스 스냅샷 언마운트\n        </Button>\n        {openSnapshot && (\n          <NewWindow closeOnUnmount={false}>\n            <div>바디리스 스냅샷</div>\n          </NewWindow>\n        )}\n      </div>\n    </div>\n  );\n};",
+          "template": [
+            "const CloseWhileOpenOnUnmount = () => {\n  const [openSnapshot, setOpenSnapshot] = useState(false);\n  return (\n    <div className=\"flex flex-col gap-2\">\n      <CloseOnUnmountDemo closeOnUnmount />\n      <div className=\"flex gap-2 px-4\">\n        <Button size=\"sm\" onClick={() => setOpenSnapshot(true)}>\n          바디리스 스냅샷 열기\n        </Button>\n        <Button size=\"sm\" onClick={() => setOpenSnapshot(false)}>\n          바디리스 스냅샷 언마운트\n        </Button>\n        {openSnapshot && (\n          <NewWindow closeOnUnmount={false}>\n            <div>바디리스 스냅샷</div>\n          </NewWindow>\n        )}\n      </div>\n    </div>\n  );\n};"
+          ]
+        },
+        "components-newwindow--initial-url-and-cross-origin-guards": {
+          "id": "components-newwindow--initial-url-and-cross-origin-guards",
+          "name": "Initial Url And Cross Origin Guards",
+          "snippet": "const InitialUrlAndCrossOriginGuards = () => <InitialUrlAndGuardsDemo />;",
+          "template": [
+            "const InitialUrlAndCrossOriginGuards = () => <InitialUrlAndGuardsDemo />;"
+          ]
+        },
+        "components-newwindow--popup-events-and-dynamic-assets": {
+          "id": "components-newwindow--popup-events-and-dynamic-assets",
+          "name": "Popup Events And Dynamic Assets",
+          "snippet": "const PopupEventsAndDynamicAssets = () => <PopupEventsDemo onUnload={fn()} />;",
+          "template": [
+            "const PopupEventsAndDynamicAssets = () => <PopupEventsDemo",
+            {
+              "kind": "attr",
+              "arg": "onUnload",
+              "text": " onUnload={fn()}",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-newwindow--window-geometry-utils": {
+          "id": "components-newwindow--window-geometry-utils",
+          "name": "Window Geometry Utils",
+          "snippet": "const WindowGeometryUtils = () => <div className=\"p-2 text-xs\">Geometry Utils Coverage</div>;",
+          "template": [
+            "const WindowGeometryUtils = () => <div className=\"p-2 text-xs\">Geometry Utils Coverage</div>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

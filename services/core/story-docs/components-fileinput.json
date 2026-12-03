@@ -1,0 +1,53 @@
+{
+  "components": {
+    "components-fileinput": {
+      "id": "components-fileinput",
+      "name": "FileInput",
+      "path": "./src/components/FileInput.stories.tsx",
+      "import": "import { FileInput } from '@openabnr/areo-ui';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "components-fileinput--default": {
+          "id": "components-fileinput--default",
+          "name": "Default",
+          "snippet": "const Default = function Render(args) {\n  const { children, onChange, ...rest } = args;\n  const [selectedName, setSelectedName] = useState<string>('');\n\n  const handleChange = (files: FileList) => {\n    onChange?.(files);\n    const first = files[0];\n    if (first) {\n      setSelectedName(first.name);\n    }\n  };\n\n  let displayLabel = '선택한 파일 없음';\n  if (selectedName.length > 0) {\n    displayLabel = selectedName;\n  }\n\n  return (\n    <div className=\"flex items-center gap-x-2\">\n      <FileInput {...rest} onChange={handleChange}>\n        {children ?? '파일선택'}\n      </FileInput>\n      <span className=\"text-xs text-neutral-600 select-none\">\n        {displayLabel}\n      </span>\n    </div>\n  );\n};",
+          "template": [
+            "const Default = function Render(args) {\n  const { children, onChange, ...rest } = args;\n  const [selectedName, setSelectedName] = useState<string>('');\n\n  const handleChange = (files: FileList) => {\n    onChange?.(files);\n    const first = files[0];\n    if (first) {\n      setSelectedName(first.name);\n    }\n  };\n\n  let displayLabel = '선택한 파일 없음';\n  if (selectedName.length > 0) {\n    displayLabel = selectedName;\n  }\n\n  return (\n    <div className=\"flex items-center gap-x-2\">\n      <FileInput {...rest} onChange={handleChange}>\n        {children ?? '파일선택'}\n      </FileInput>\n      <span className=\"text-xs text-neutral-600 select-none\">\n        {displayLabel}\n      </span>\n    </div>\n  );\n};"
+          ]
+        },
+        "components-fileinput--disabled": {
+          "id": "components-fileinput--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = function Render(args) {\n  const { children, onChange, ...rest } = args;\n  const [selectedName, setSelectedName] = useState<string>('');\n\n  const handleChange = (files: FileList) => {\n    onChange?.(files);\n    const first = files[0];\n    if (first) {\n      setSelectedName(first.name);\n    }\n  };\n\n  let displayLabel = '선택한 파일 없음';\n  if (selectedName.length > 0) {\n    displayLabel = selectedName;\n  }\n\n  return (\n    <div className=\"flex items-center gap-x-2\">\n      <FileInput {...rest} onChange={handleChange}>\n        {children ?? '파일선택'}\n      </FileInput>\n      <span className=\"text-xs text-neutral-600 select-none\">\n        {displayLabel}\n      </span>\n    </div>\n  );\n};",
+          "template": [
+            "const Disabled = function Render(args) {\n  const { children, onChange, ...rest } = args;\n  const [selectedName, setSelectedName] = useState<string>('');\n\n  const handleChange = (files: FileList) => {\n    onChange?.(files);\n    const first = files[0];\n    if (first) {\n      setSelectedName(first.name);\n    }\n  };\n\n  let displayLabel = '선택한 파일 없음';\n  if (selectedName.length > 0) {\n    displayLabel = selectedName;\n  }\n\n  return (\n    <div className=\"flex items-center gap-x-2\">\n      <FileInput {...rest} onChange={handleChange}>\n        {children ?? '파일선택'}\n      </FileInput>\n      <span className=\"text-xs text-neutral-600 select-none\">\n        {displayLabel}\n      </span>\n    </div>\n  );\n};"
+          ]
+        },
+        "components-fileinput--multiple": {
+          "id": "components-fileinput--multiple",
+          "name": "Multiple",
+          "snippet": "const Multiple = function Render(args) {\n  const { children, onChange, ...rest } = args;\n  const [fileCount, setFileCount] = useState<number>(0);\n  const [firstName, setFirstName] = useState<string>('');\n\n  const handleChange = (files: FileList) => {\n    onChange?.(files);\n    setFileCount(files.length);\n    const first = files[0];\n    if (first) {\n      setFirstName(first.name);\n    }\n  };\n\n  let displayText = '선택한 파일 없음';\n  if (fileCount === 1) {\n    displayText = firstName;\n  } else if (fileCount > 1) {\n    displayText = `${firstName} 외 ${fileCount - 1}개 파일`;\n  }\n\n  return (\n    <div className=\"flex items-center gap-x-2\">\n      <FileInput {...rest} onChange={handleChange}>\n        {children ?? '다중 파일선택'}\n      </FileInput>\n      <span className=\"text-xs text-neutral-600 select-none\">\n        {displayText}\n      </span>\n    </div>\n  );\n};",
+          "template": [
+            "const Multiple = function Render(args) {\n  const { children, onChange, ...rest } = args;\n  const [fileCount, setFileCount] = useState<number>(0);\n  const [firstName, setFirstName] = useState<string>('');\n\n  const handleChange = (files: FileList) => {\n    onChange?.(files);\n    setFileCount(files.length);\n    const first = files[0];\n    if (first) {\n      setFirstName(first.name);\n    }\n  };\n\n  let displayText = '선택한 파일 없음';\n  if (fileCount === 1) {\n    displayText = firstName;\n  } else if (fileCount > 1) {\n    displayText = `${firstName} 외 ${fileCount - 1}개 파일`;\n  }\n\n  return (\n    <div className=\"flex items-center gap-x-2\">\n      <FileInput {...rest} onChange={handleChange}>\n        {children ?? '다중 파일선택'}\n      </FileInput>\n      <span className=\"text-xs text-neutral-600 select-none\">\n        {displayText}\n      </span>\n    </div>\n  );\n};"
+          ]
+        },
+        "components-fileinput--folder-select": {
+          "id": "components-fileinput--folder-select",
+          "name": "Folder Select",
+          "snippet": "const FolderSelect = function Render(args) {\n  const { children, onChange, ...rest } = args;\n  const [folderInfo, setFolderInfo] = useState<string>('');\n\n  const handleChange = (files: FileList) => {\n    onChange?.(files);\n    if (files.length > 0) {\n      setFolderInfo(\n        `총 ${files.length}개의 파일이 포함된 폴더가 선택되었습니다.`,\n      );\n    }\n  };\n\n  let displayText = '선택한 폴더 없음';\n  if (folderInfo.length > 0) {\n    displayText = folderInfo;\n  }\n\n  return (\n    <div className=\"flex items-center gap-x-2\">\n      <FileInput\n        {...rest}\n        type=\"folder\"\n        onKeyDown={e => e.preventDefault()}\n        onChange={handleChange}\n      >\n        {children ?? '폴더선택'}\n      </FileInput>\n      <span className=\"text-xs text-neutral-600 select-none\">\n        {displayText}\n      </span>\n    </div>\n  );\n};",
+          "template": [
+            "const FolderSelect = function Render(args) {\n  const { children, onChange, ...rest } = args;\n  const [folderInfo, setFolderInfo] = useState<string>('');\n\n  const handleChange = (files: FileList) => {\n    onChange?.(files);\n    if (files.length > 0) {\n      setFolderInfo(\n        `총 ${files.length}개의 파일이 포함된 폴더가 선택되었습니다.`,\n      );\n    }\n  };\n\n  let displayText = '선택한 폴더 없음';\n  if (folderInfo.length > 0) {\n    displayText = folderInfo;\n  }\n\n  return (\n    <div className=\"flex items-center gap-x-2\">\n      <FileInput\n        {...rest}\n        type=\"folder\"\n        onKeyDown={e => e.preventDefault()}\n        onChange={handleChange}\n      >\n        {children ?? '폴더선택'}\n      </FileInput>\n      <span className=\"text-xs text-neutral-600 select-none\">\n        {displayText}\n      </span>\n    </div>\n  );\n};"
+          ]
+        },
+        "components-fileinput--sizes": {
+          "id": "components-fileinput--sizes",
+          "name": "Sizes",
+          "snippet": "const Sizes = () => (\n  <div className=\"flex flex-col gap-3\">\n    <div className=\"flex items-center gap-2\">\n      <FileInput>파일선택 (기본값)</FileInput>\n      <span className=\"text-2xs text-neutral-500\">Default</span>\n    </div>\n    <div className=\"flex items-center gap-2\">\n      <FileInput size=\"sm\">파일선택 (sm)</FileInput>\n      <span className=\"text-2xs text-neutral-500\">Small</span>\n    </div>\n    <div className=\"flex items-center gap-2\">\n      <FileInput size=\"md\">파일선택 (md)</FileInput>\n      <span className=\"text-2xs text-neutral-500\">Medium</span>\n    </div>\n    <div className=\"flex items-center gap-2\">\n      <FileInput size=\"lg\">파일선택 (lg)</FileInput>\n      <span className=\"text-2xs text-neutral-500\">Large</span>\n    </div>\n  </div>\n);",
+          "template": [
+            "const Sizes = () => (\n  <div className=\"flex flex-col gap-3\">\n    <div className=\"flex items-center gap-2\">\n      <FileInput>파일선택 (기본값)</FileInput>\n      <span className=\"text-2xs text-neutral-500\">Default</span>\n    </div>\n    <div className=\"flex items-center gap-2\">\n      <FileInput size=\"sm\">파일선택 (sm)</FileInput>\n      <span className=\"text-2xs text-neutral-500\">Small</span>\n    </div>\n    <div className=\"flex items-center gap-2\">\n      <FileInput size=\"md\">파일선택 (md)</FileInput>\n      <span className=\"text-2xs text-neutral-500\">Medium</span>\n    </div>\n    <div className=\"flex items-center gap-2\">\n      <FileInput size=\"lg\">파일선택 (lg)</FileInput>\n      <span className=\"text-2xs text-neutral-500\">Large</span>\n    </div>\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

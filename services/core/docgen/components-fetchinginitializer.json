@@ -1,0 +1,122 @@
+{
+  "components": {
+    "components-fetchinginitializer": {
+      "id": "components-fetchinginitializer",
+      "path": "./src/components/FetchingInitializer.stories.tsx",
+      "name": "FetchingInitializer",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "FetchingInitializer",
+        "exportName": "FetchingInitializer",
+        "filePath": "src/components/FetchingInitializer.tsx",
+        "props": {
+          "fetchRenderer": {
+            "name": "fetchRenderer",
+            "required": true,
+            "type": {
+              "name": "() => Promise<ReactNode>"
+            },
+            "description": "비동기 데이터를 패칭한 뒤 렌더링할 ReactNode를 반환하는 비동기 함수",
+            "defaultValue": null,
+            "parent": {
+              "name": "FetchingInitializerProps",
+              "fileName": "src/components/FetchingInitializer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FetchingInitializerProps",
+                "fileName": "src/components/FetchingInitializer.tsx"
+              }
+            ]
+          },
+          "loadingDelay": {
+            "name": "loadingDelay",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "로딩 스피너 표시를 지연시켜 깜빡임을 방지할 대기 시간 (ms)",
+            "defaultValue": {
+              "value": "300"
+            },
+            "parent": {
+              "name": "FetchingInitializerProps",
+              "fileName": "src/components/FetchingInitializer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FetchingInitializerProps",
+                "fileName": "src/components/FetchingInitializer.tsx"
+              }
+            ]
+          },
+          "errorFallback": {
+            "name": "errorFallback",
+            "required": false,
+            "type": {
+              "name": "(retry: () => void, error: unknown) => ReactNode"
+            },
+            "description": "데이터 로드 실패 시 재시도 함수(retry)와 에러 객체를 받아 렌더링할 폴백 UI",
+            "defaultValue": null,
+            "parent": {
+              "name": "FetchingInitializerProps",
+              "fileName": "src/components/FetchingInitializer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FetchingInitializerProps",
+                "fileName": "src/components/FetchingInitializer.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "fetchRenderer": {
+          "name": "fetchRenderer",
+          "description": "비동기 데이터를 패칭한 뒤 렌더링할 ReactNode를 반환하는 비동기 함수",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "() => Promise<ReactNode>"
+          },
+          "table": {
+            "type": {
+              "summary": "() => Promise<ReactNode>"
+            }
+          }
+        },
+        "loadingDelay": {
+          "name": "loadingDelay",
+          "description": "로딩 스피너 표시를 지연시켜 깜빡임을 방지할 대기 시간 (ms)",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "300"
+            }
+          }
+        },
+        "errorFallback": {
+          "name": "errorFallback",
+          "description": "데이터 로드 실패 시 재시도 함수(retry)와 에러 객체를 받아 렌더링할 폴백 UI",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(retry: () => void, error: unknown) => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "(retry: () => void, error: unknown) => ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-loadingarea": {
+      "id": "components-loadingarea",
+      "path": "./src/components/LoadingArea.stories.tsx",
+      "name": "LoadingArea",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "LoadingArea",
+        "exportName": "LoadingArea",
+        "filePath": "src/components/LoadingArea.tsx",
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}
