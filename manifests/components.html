@@ -620,13 +620,13 @@
 <header>
   <div class="wrap">
     <h1>Manifest Debugger</h1>
-    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><a class="filter-pill err" data-k="errors" href="#filter-errors">3/48 API errors</a><a class="filter-pill info" data-k="infos" href="#filter-infos">47/48 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">2/48 without API description</a><span class="filter-pill ok" aria-disabled="true">251 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">13/251 incomplete snippets</a></div>
+    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><a class="filter-pill err" data-k="errors" href="#filter-errors">3/48 API errors</a><a class="filter-pill info" data-k="infos" href="#filter-infos">47/48 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">2/48 without API description</a><span class="filter-pill ok" aria-disabled="true">252 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">13/252 incomplete snippets</a></div>
   </div>
 </header>
 <main>
   <div class="wrap">
     <div class="note ok" style="margin-bottom: 16px;">
-              Using <code>react-component-meta</code>. Generation took <strong>0.0s</strong>.
+              Using <code>react-component-meta</code>. Generation took <strong>0.1s</strong>.
             </div>
     <h2 class="section-title">Components</h2>
     <div class="grid" role="list">
@@ -16289,9 +16289,9 @@ import { Tooltip as TooltipPrimitive } from '@base-ui/react/tooltip';</code></pr
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Tree</h2>
       <div class="badges">
-        <label for="c-45-components-tree-props" class="badge ok as-toggle">17 prop types</label>
+        <label for="c-45-components-tree-props" class="badge ok as-toggle">20 prop types</label>
         <label for="c-45-components-tree-info" class="badge info as-toggle">1 info</label>
-        <label for="c-45-components-tree-stories" class="badge ok as-toggle">7 stories</label>
+        <label for="c-45-components-tree-stories" class="badge ok as-toggle">8 stories</label>
         
         
       </div>
@@ -16325,17 +16325,27 @@ import { Tooltip as TooltipPrimitive } from '@base-ui/react/tooltip';</code></pr
           <div class="note ok">
             <div class="row">
               <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
-              <span class="badge ok">17 prop types</span>
+              <span class="badge ok">20 prop types</span>
             </div>
             <pre><code>Component: src/components/Tree.tsx::Tree</code></pre>
             <pre><code>Props:</code></pre>
             <pre><code>/**
+ * 현재 체크된 아이템 ID 목록 (Controlled, variant=&quot;checkable&quot;)
+ */
+checkedIds?: readonly string[]
+
+/**
+ * 초기 체크될 기본 아이템 ID 목록 (Uncontrolled, variant=&quot;checkable&quot;)
+ */
+defaultCheckedIds?: readonly string[] = []
+
+/**
  * 초기 펼침 상태인 기본 노드 ID 목록 (Uncontrolled)
  */
 defaultExpandedIds?: readonly string[] = []
 
 /**
- * 초기 선택될 기본 아이템 ID (Uncontrolled)
+ * 초기 선택될 기본 아이템 ID (Uncontrolled, variant=&quot;selectable&quot;)
  */
 defaultSelectedId?: string | null | undefined = null
 
@@ -16365,6 +16375,11 @@ filterOnSearch?: boolean = true
 indentSize?: number = 16
 
 /**
+ * 체크된 아이템 목록 변경 시 호출되는 콜백
+ */
+onCheckedIdsChange?: (checkedIds: string[], info: TreeCheckChangeInfo) =&gt; void
+
+/**
  * 펼쳐진 노드 ID 목록 변경 시 호출되는 콜백
  */
 onExpandedIdsChange?: (ids: string[]) =&gt; void
@@ -16392,12 +16407,7 @@ searchDebounceMs?: number = 180
 searchQuery?: string = &#39;&#39;
 
 /**
- * 트리 노드 선택 기능 활성화 여부
- */
-selectable?: boolean = false
-
-/**
- * 현재 선택된 아이템 ID (Controlled)
+ * 현재 선택된 아이템 ID (Controlled, variant=&quot;selectable&quot;)
  */
 selectedId?: string | null | undefined
 
@@ -16406,7 +16416,12 @@ selectedId?: string | null | undefined
  */
 showIndentGuides?: boolean = true
 
-size?: &quot;sm&quot; | &quot;md&quot; | &quot;lg&quot; = &#39;md&#39;</code></pre>
+size?: &quot;sm&quot; | &quot;md&quot; | &quot;lg&quot; = &#39;md&#39;
+
+/**
+ * 트리 상호작용 모드 (&#39;default&#39; | &#39;selectable&#39; | &#39;checkable&#39;)
+ */
+variant?: &quot;default&quot; | &quot;selectable&quot; | &quot;checkable&quot; = &#39;default&#39;</code></pre>
           </div>
         </div>
     
@@ -16420,6 +16435,7 @@ size?: &quot;sm&quot; | &quot;md&quot; | &quot;lg&quot; = &#39;md&#39;</code></p
                 </div>
                 <pre><code>import { Button, SimpleTree, Tree, TreeHighlightText, TreeItem } from '@openabnr/areo-ui';
 import { FolderIcon, LayersIcon } from 'lucide-react';
+import { Fragment } from 'react';
 import { fn } from 'storybook/test';</code></pre>
               </div>
           
@@ -16431,15 +16447,16 @@ import { fn } from 'storybook/test';</code></pre>
               </div>
               
               
-              <pre><code>const Default = () =&gt; &lt;div className=&quot;w-80 rounded-none border border-secondary-border bg-white p-1.5&quot;&gt;
+              <pre><code>const Default = () =&gt; &lt;div className={`w-80 ${CARD_BOX_CLASSES}`}&gt;
   &lt;Tree
     size=&quot;md&quot;
-    selectable={false}
+    variant=&quot;default&quot;
     searchDebounceMs={180}
     filterOnSearch
     indentSize={16}
     showIndentGuides
     onSelectedIdChange={fn()}
+    onCheckedIdsChange={fn()}
     onExpandedIdsChange={fn()}
     onItemClick={fn()}
     defaultExpandedIds={[&#39;gis-workspace&#39;, &#39;vector-layers&#39;]}
@@ -16463,12 +16480,22 @@ import { fn } from 'storybook/test';</code></pre>
             </div>
             <div class="note ok">
               <div class="row">
-                <span class="ex-name">Selectable Comparison</span>
+                <span class="ex-name">Checkable</span>
                 <span class="badge ok">story ok</span>
               </div>
               
               
-              <pre><code>const SelectableComparison = () =&gt; &lt;SelectableModeComparisonDemo /&gt;;</code></pre>
+              <pre><code>const Checkable = () =&gt; &lt;CheckableTreeDemo /&gt;;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Variant Comparison</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const VariantComparison = () =&gt; &lt;VariantComparisonDemo /&gt;;</code></pre>
               
             </div>
             <div class="note ok">
@@ -16479,30 +16506,60 @@ import { fn } from 'storybook/test';</code></pre>
               
               
               <pre><code>const Sizes = () =&gt; (
-  &lt;div className=&quot;flex flex-wrap items-start gap-4&quot;&gt;
-    {SIZE_LIST.map(({ size, title }) =&gt; (
-      &lt;div key={size} className=&quot;flex w-72 flex-col gap-1.5&quot;&gt;
-        &lt;span className=&quot;font-sans text-xs font-medium text-muted-foreground&quot;&gt;
-          {title}
-        &lt;/span&gt;
-        &lt;div className=&quot;rounded-none border border-secondary-border bg-white p-1.5&quot;&gt;
-          &lt;Tree
-            size={size}
-            selectable
-            defaultSelectedId=&quot;road-network&quot;
-            defaultExpandedIds={[&#39;gis-workspace&#39;, &#39;vector-layers&#39;]}
-          &gt;
-            {SAMPLE_TREE_DATA.map(node =&gt;
-              renderSampleTreeItem(node, {
-                selectedId: &#39;road-network&#39;,
-                showIcons: true,
-                showBadges: true,
-              }),
-            )}
-          &lt;/Tree&gt;
+  &lt;div className=&quot;flex flex-col gap-6&quot;&gt;
+    &lt;div className=&quot;flex flex-wrap items-start gap-4&quot;&gt;
+      {SIZE_LIST.map(({ size, title }) =&gt; (
+        &lt;div
+          key={`selectable-${size}`}
+          className=&quot;flex w-72 flex-col gap-1.5&quot;
+        &gt;
+          &lt;span className=&quot;font-sans text-xs font-medium text-muted-foreground&quot;&gt;
+            Selectable - {title}
+          &lt;/span&gt;
+          &lt;div className={CARD_BOX_CLASSES}&gt;
+            &lt;Tree
+              size={size}
+              variant=&quot;selectable&quot;
+              defaultSelectedId=&quot;road-network&quot;
+              defaultExpandedIds={[&#39;gis-workspace&#39;, &#39;vector-layers&#39;]}
+            &gt;
+              {SAMPLE_TREE_DATA.map(node =&gt;
+                renderSampleTreeItem(node, {
+                  selectedId: &#39;road-network&#39;,
+                  showIcons: true,
+                  showBadges: true,
+                }),
+              )}
+            &lt;/Tree&gt;
+          &lt;/div&gt;
         &lt;/div&gt;
-      &lt;/div&gt;
-    ))}
+      ))}
+    &lt;/div&gt;
+
+    &lt;div className=&quot;flex flex-wrap items-start gap-4&quot;&gt;
+      {SIZE_LIST.map(({ size, title }) =&gt; (
+        &lt;div key={`checkable-${size}`} className=&quot;flex w-72 flex-col gap-1.5&quot;&gt;
+          &lt;span className=&quot;font-sans text-xs font-medium text-muted-foreground&quot;&gt;
+            Checkable - {title}
+          &lt;/span&gt;
+          &lt;div className={CARD_BOX_CLASSES}&gt;
+            &lt;Tree
+              size={size}
+              variant=&quot;checkable&quot;
+              defaultCheckedIds={[&#39;road-network&#39;]}
+              defaultExpandedIds={[&#39;gis-workspace&#39;, &#39;vector-layers&#39;]}
+            &gt;
+              {SAMPLE_TREE_DATA.map(node =&gt;
+                renderSampleTreeItem(node, {
+                  showIcons: true,
+                  showBadges: true,
+                }),
+              )}
+            &lt;/Tree&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+      ))}
+    &lt;/div&gt;
   &lt;/div&gt;
 );</code></pre>
               
@@ -16536,19 +16593,19 @@ import { fn } from 'storybook/test';</code></pre>
               
               <pre><code>const SimpleTreeExample = function Render() {
   const [triggerOrphan, setTriggerOrphan] = useState(false);
+  const handleActionClick = fn();
 
   return (
     &lt;div className=&quot;flex flex-col gap-3&quot;&gt;
       &lt;SimpleTreeSearchDemo /&gt;
 
-      {/* actions 슬롯 내부 버튼 클릭/키다운 차단(isInsideTreeActions, Lines 538, 1144) &amp; 빈 query TreeHighlightText(556) */}
-      &lt;div className=&quot;w-80 border border-secondary-border bg-white p-1.5&quot;&gt;
-        &lt;Tree selectable&gt;
+      &lt;div className={`w-80 ${CARD_BOX_CLASSES}`}&gt;
+        &lt;Tree variant=&quot;selectable&quot;&gt;
           &lt;TreeItem
             itemId=&quot;action-item&quot;
             label={&lt;TreeHighlightText text=&quot;액션 포함 아이템&quot; /&gt;}
             actions={
-              &lt;button type=&quot;button&quot; onClick={() =&gt; {}}&gt;
+              &lt;button type=&quot;button&quot; onClick={handleActionClick}&gt;
                 행 액션
               &lt;/button&gt;
             }

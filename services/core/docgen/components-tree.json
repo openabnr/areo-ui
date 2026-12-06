@@ -62,15 +62,27 @@
               }
             ]
           },
-          "selectable": {
-            "name": "selectable",
+          "variant": {
+            "name": "variant",
             "required": false,
             "type": {
-              "name": "boolean"
+              "name": "enum",
+              "raw": "\"default\" | \"selectable\" | \"checkable\"",
+              "value": [
+                {
+                  "value": "\"default\""
+                },
+                {
+                  "value": "\"selectable\""
+                },
+                {
+                  "value": "\"checkable\""
+                }
+              ]
             },
-            "description": "트리 노드 선택 기능 활성화 여부",
+            "description": "트리 상호작용 모드 ('default' | 'selectable' | 'checkable')",
             "defaultValue": {
-              "value": "false"
+              "value": "'default'"
             },
             "parent": {
               "name": "TreeProps",
@@ -89,7 +101,7 @@
             "type": {
               "name": "string | null | undefined"
             },
-            "description": "현재 선택된 아이템 ID (Controlled)",
+            "description": "현재 선택된 아이템 ID (Controlled, variant=\"selectable\")",
             "defaultValue": null,
             "parent": {
               "name": "TreeProps",
@@ -108,7 +120,7 @@
             "type": {
               "name": "string | null | undefined"
             },
-            "description": "초기 선택될 기본 아이템 ID (Uncontrolled)",
+            "description": "초기 선택될 기본 아이템 ID (Uncontrolled, variant=\"selectable\")",
             "defaultValue": {
               "value": "null"
             },
@@ -130,6 +142,71 @@
               "name": "(itemId: string) => void"
             },
             "description": "선택된 아이템 ID 변경 시 호출되는 콜백",
+            "defaultValue": null,
+            "parent": {
+              "name": "TreeProps",
+              "fileName": "src/components/Tree.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TreeProps",
+                "fileName": "src/components/Tree.tsx"
+              }
+            ]
+          },
+          "checkedIds": {
+            "name": "checkedIds",
+            "required": false,
+            "type": {
+              "name": "readonly string[]",
+              "element": {
+                "name": "string"
+              }
+            },
+            "description": "현재 체크된 아이템 ID 목록 (Controlled, variant=\"checkable\")",
+            "defaultValue": null,
+            "parent": {
+              "name": "TreeProps",
+              "fileName": "src/components/Tree.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TreeProps",
+                "fileName": "src/components/Tree.tsx"
+              }
+            ]
+          },
+          "defaultCheckedIds": {
+            "name": "defaultCheckedIds",
+            "required": false,
+            "type": {
+              "name": "readonly string[]",
+              "element": {
+                "name": "string"
+              }
+            },
+            "description": "초기 체크될 기본 아이템 ID 목록 (Uncontrolled, variant=\"checkable\")",
+            "defaultValue": {
+              "value": "[]"
+            },
+            "parent": {
+              "name": "TreeProps",
+              "fileName": "src/components/Tree.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TreeProps",
+                "fileName": "src/components/Tree.tsx"
+              }
+            ]
+          },
+          "onCheckedIdsChange": {
+            "name": "onCheckedIdsChange",
+            "required": false,
+            "type": {
+              "name": "(checkedIds: string[], info: TreeCheckChangeInfo) => void"
+            },
+            "description": "체크된 아이템 목록 변경 시 호출되는 콜백",
             "defaultValue": null,
             "parent": {
               "name": "TreeProps",
@@ -413,25 +490,31 @@
             }
           }
         },
-        "selectable": {
-          "name": "selectable",
-          "description": "트리 노드 선택 기능 활성화 여부",
+        "variant": {
+          "name": "variant",
+          "description": "트리 상호작용 모드 ('default' | 'selectable' | 'checkable')",
           "type": {
             "required": false,
-            "name": "boolean"
+            "raw": "\"default\" | \"selectable\" | \"checkable\"",
+            "name": "enum",
+            "value": [
+              "default",
+              "selectable",
+              "checkable"
+            ]
           },
           "table": {
             "type": {
-              "summary": "boolean"
+              "summary": "\"default\" | \"selectable\" | \"checkable\""
             },
             "defaultValue": {
-              "summary": "false"
+              "summary": "'default'"
             }
           }
         },
         "selectedId": {
           "name": "selectedId",
-          "description": "현재 선택된 아이템 ID (Controlled)",
+          "description": "현재 선택된 아이템 ID (Controlled, variant=\"selectable\")",
           "type": {
             "required": false,
             "name": "other",
@@ -445,7 +528,7 @@
         },
         "defaultSelectedId": {
           "name": "defaultSelectedId",
-          "description": "초기 선택될 기본 아이템 ID (Uncontrolled)",
+          "description": "초기 선택될 기본 아이템 ID (Uncontrolled, variant=\"selectable\")",
           "type": {
             "required": false,
             "name": "other",
@@ -468,6 +551,57 @@
           "table": {
             "type": {
               "summary": "(itemId: string) => void"
+            }
+          }
+        },
+        "checkedIds": {
+          "name": "checkedIds",
+          "description": "현재 체크된 아이템 ID 목록 (Controlled, variant=\"checkable\")",
+          "type": {
+            "required": false,
+            "raw": "readonly string[]",
+            "name": "array",
+            "value": {
+              "name": "string"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "readonly string[]"
+            }
+          }
+        },
+        "defaultCheckedIds": {
+          "name": "defaultCheckedIds",
+          "description": "초기 체크될 기본 아이템 ID 목록 (Uncontrolled, variant=\"checkable\")",
+          "type": {
+            "required": false,
+            "raw": "readonly string[]",
+            "name": "array",
+            "value": {
+              "name": "string"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "readonly string[]"
+            },
+            "defaultValue": {
+              "summary": "[]"
+            }
+          }
+        },
+        "onCheckedIdsChange": {
+          "name": "onCheckedIdsChange",
+          "description": "체크된 아이템 목록 변경 시 호출되는 콜백",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(checkedIds: string[], info: TreeCheckChangeInfo) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(checkedIds: string[], info: TreeCheckChangeInfo) => void"
             }
           }
         },

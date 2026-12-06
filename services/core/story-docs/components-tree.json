@@ -4,14 +4,14 @@
       "id": "components-tree",
       "name": "Tree",
       "path": "./src/components/Tree.stories.tsx",
-      "import": "import { Button, SimpleTree, Tree, TreeHighlightText, TreeItem } from '@openabnr/areo-ui';\nimport { FolderIcon, LayersIcon } from 'lucide-react';\nimport { fn } from 'storybook/test';",
+      "import": "import { Button, SimpleTree, Tree, TreeHighlightText, TreeItem } from '@openabnr/areo-ui';\nimport { FolderIcon, LayersIcon } from 'lucide-react';\nimport { Fragment } from 'react';\nimport { fn } from 'storybook/test';",
       "stories": {
         "components-tree--default": {
           "id": "components-tree--default",
           "name": "Default",
-          "snippet": "const Default = () => <div className=\"w-80 rounded-none border border-secondary-border bg-white p-1.5\">\n  <Tree\n    size=\"md\"\n    selectable={false}\n    searchDebounceMs={180}\n    filterOnSearch\n    indentSize={16}\n    showIndentGuides\n    onSelectedIdChange={fn()}\n    onExpandedIdsChange={fn()}\n    onItemClick={fn()}\n    defaultExpandedIds={['gis-workspace', 'vector-layers']}\n  >\n    {SAMPLE_TREE_DATA.map(node =>\n      renderSampleTreeItem(node, { showIcons: true }),\n    )}\n  </Tree>\n</div>;",
+          "snippet": "const Default = () => <div className={`w-80 ${CARD_BOX_CLASSES}`}>\n  <Tree\n    size=\"md\"\n    variant=\"default\"\n    searchDebounceMs={180}\n    filterOnSearch\n    indentSize={16}\n    showIndentGuides\n    onSelectedIdChange={fn()}\n    onCheckedIdsChange={fn()}\n    onExpandedIdsChange={fn()}\n    onItemClick={fn()}\n    defaultExpandedIds={['gis-workspace', 'vector-layers']}\n  >\n    {SAMPLE_TREE_DATA.map(node =>\n      renderSampleTreeItem(node, { showIcons: true }),\n    )}\n  </Tree>\n</div>;",
           "template": [
-            "const Default = () => <div className=\"w-80 rounded-none border border-secondary-border bg-white p-1.5\">\n  <Tree",
+            "const Default = () => <div className={`w-80 ${CARD_BOX_CLASSES}`}>\n  <Tree",
             {
               "kind": "attr",
               "arg": "size",
@@ -20,8 +20,8 @@
             },
             {
               "kind": "attr",
-              "arg": "selectable",
-              "text": "\n    selectable={false}",
+              "arg": "variant",
+              "text": "\n    variant=\"default\"",
               "space": "\n    "
             },
             {
@@ -56,6 +56,12 @@
             },
             {
               "kind": "attr",
+              "arg": "onCheckedIdsChange",
+              "text": "\n    onCheckedIdsChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
               "arg": "onExpandedIdsChange",
               "text": "\n    onExpandedIdsChange={fn()}",
               "space": "\n    "
@@ -77,12 +83,13 @@
               "spread": true,
               "except": [
                 "size",
-                "selectable",
+                "variant",
                 "searchDebounceMs",
                 "filterOnSearch",
                 "indentSize",
                 "showIndentGuides",
                 "onSelectedIdChange",
+                "onCheckedIdsChange",
                 "onExpandedIdsChange",
                 "onItemClick",
                 "defaultExpandedIds",
@@ -103,20 +110,28 @@
             "const Selectable = () => <SelectableTreeDemo />;"
           ]
         },
-        "components-tree--selectable-comparison": {
-          "id": "components-tree--selectable-comparison",
-          "name": "Selectable Comparison",
-          "snippet": "const SelectableComparison = () => <SelectableModeComparisonDemo />;",
+        "components-tree--checkable": {
+          "id": "components-tree--checkable",
+          "name": "Checkable",
+          "snippet": "const Checkable = () => <CheckableTreeDemo />;",
           "template": [
-            "const SelectableComparison = () => <SelectableModeComparisonDemo />;"
+            "const Checkable = () => <CheckableTreeDemo />;"
+          ]
+        },
+        "components-tree--variant-comparison": {
+          "id": "components-tree--variant-comparison",
+          "name": "Variant Comparison",
+          "snippet": "const VariantComparison = () => <VariantComparisonDemo />;",
+          "template": [
+            "const VariantComparison = () => <VariantComparisonDemo />;"
           ]
         },
         "components-tree--sizes": {
           "id": "components-tree--sizes",
           "name": "Sizes",
-          "snippet": "const Sizes = () => (\n  <div className=\"flex flex-wrap items-start gap-4\">\n    {SIZE_LIST.map(({ size, title }) => (\n      <div key={size} className=\"flex w-72 flex-col gap-1.5\">\n        <span className=\"font-sans text-xs font-medium text-muted-foreground\">\n          {title}\n        </span>\n        <div className=\"rounded-none border border-secondary-border bg-white p-1.5\">\n          <Tree\n            size={size}\n            selectable\n            defaultSelectedId=\"road-network\"\n            defaultExpandedIds={['gis-workspace', 'vector-layers']}\n          >\n            {SAMPLE_TREE_DATA.map(node =>\n              renderSampleTreeItem(node, {\n                selectedId: 'road-network',\n                showIcons: true,\n                showBadges: true,\n              }),\n            )}\n          </Tree>\n        </div>\n      </div>\n    ))}\n  </div>\n);",
+          "snippet": "const Sizes = () => (\n  <div className=\"flex flex-col gap-6\">\n    <div className=\"flex flex-wrap items-start gap-4\">\n      {SIZE_LIST.map(({ size, title }) => (\n        <div\n          key={`selectable-${size}`}\n          className=\"flex w-72 flex-col gap-1.5\"\n        >\n          <span className=\"font-sans text-xs font-medium text-muted-foreground\">\n            Selectable - {title}\n          </span>\n          <div className={CARD_BOX_CLASSES}>\n            <Tree\n              size={size}\n              variant=\"selectable\"\n              defaultSelectedId=\"road-network\"\n              defaultExpandedIds={['gis-workspace', 'vector-layers']}\n            >\n              {SAMPLE_TREE_DATA.map(node =>\n                renderSampleTreeItem(node, {\n                  selectedId: 'road-network',\n                  showIcons: true,\n                  showBadges: true,\n                }),\n              )}\n            </Tree>\n          </div>\n        </div>\n      ))}\n    </div>\n\n    <div className=\"flex flex-wrap items-start gap-4\">\n      {SIZE_LIST.map(({ size, title }) => (\n        <div key={`checkable-${size}`} className=\"flex w-72 flex-col gap-1.5\">\n          <span className=\"font-sans text-xs font-medium text-muted-foreground\">\n            Checkable - {title}\n          </span>\n          <div className={CARD_BOX_CLASSES}>\n            <Tree\n              size={size}\n              variant=\"checkable\"\n              defaultCheckedIds={['road-network']}\n              defaultExpandedIds={['gis-workspace', 'vector-layers']}\n            >\n              {SAMPLE_TREE_DATA.map(node =>\n                renderSampleTreeItem(node, {\n                  showIcons: true,\n                  showBadges: true,\n                }),\n              )}\n            </Tree>\n          </div>\n        </div>\n      ))}\n    </div>\n  </div>\n);",
           "template": [
-            "const Sizes = () => (\n  <div className=\"flex flex-wrap items-start gap-4\">\n    {SIZE_LIST.map(({ size, title }) => (\n      <div key={size} className=\"flex w-72 flex-col gap-1.5\">\n        <span className=\"font-sans text-xs font-medium text-muted-foreground\">\n          {title}\n        </span>\n        <div className=\"rounded-none border border-secondary-border bg-white p-1.5\">\n          <Tree\n            size={size}\n            selectable\n            defaultSelectedId=\"road-network\"\n            defaultExpandedIds={['gis-workspace', 'vector-layers']}\n          >\n            {SAMPLE_TREE_DATA.map(node =>\n              renderSampleTreeItem(node, {\n                selectedId: 'road-network',\n                showIcons: true,\n                showBadges: true,\n              }),\n            )}\n          </Tree>\n        </div>\n      </div>\n    ))}\n  </div>\n);"
+            "const Sizes = () => (\n  <div className=\"flex flex-col gap-6\">\n    <div className=\"flex flex-wrap items-start gap-4\">\n      {SIZE_LIST.map(({ size, title }) => (\n        <div\n          key={`selectable-${size}`}\n          className=\"flex w-72 flex-col gap-1.5\"\n        >\n          <span className=\"font-sans text-xs font-medium text-muted-foreground\">\n            Selectable - {title}\n          </span>\n          <div className={CARD_BOX_CLASSES}>\n            <Tree\n              size={size}\n              variant=\"selectable\"\n              defaultSelectedId=\"road-network\"\n              defaultExpandedIds={['gis-workspace', 'vector-layers']}\n            >\n              {SAMPLE_TREE_DATA.map(node =>\n                renderSampleTreeItem(node, {\n                  selectedId: 'road-network',\n                  showIcons: true,\n                  showBadges: true,\n                }),\n              )}\n            </Tree>\n          </div>\n        </div>\n      ))}\n    </div>\n\n    <div className=\"flex flex-wrap items-start gap-4\">\n      {SIZE_LIST.map(({ size, title }) => (\n        <div key={`checkable-${size}`} className=\"flex w-72 flex-col gap-1.5\">\n          <span className=\"font-sans text-xs font-medium text-muted-foreground\">\n            Checkable - {title}\n          </span>\n          <div className={CARD_BOX_CLASSES}>\n            <Tree\n              size={size}\n              variant=\"checkable\"\n              defaultCheckedIds={['road-network']}\n              defaultExpandedIds={['gis-workspace', 'vector-layers']}\n            >\n              {SAMPLE_TREE_DATA.map(node =>\n                renderSampleTreeItem(node, {\n                  showIcons: true,\n                  showBadges: true,\n                }),\n              )}\n            </Tree>\n          </div>\n        </div>\n      ))}\n    </div>\n  </div>\n);"
           ]
         },
         "components-tree--bulk-expand-collapse": {
@@ -138,9 +153,9 @@
         "components-tree--simple-tree-example": {
           "id": "components-tree--simple-tree-example",
           "name": "Simple Tree Example",
-          "snippet": "const SimpleTreeExample = function Render() {\n  const [triggerOrphan, setTriggerOrphan] = useState(false);\n\n  return (\n    <div className=\"flex flex-col gap-3\">\n      <SimpleTreeSearchDemo />\n\n      {/* actions 슬롯 내부 버튼 클릭/키다운 차단(isInsideTreeActions, Lines 538, 1144) & 빈 query TreeHighlightText(556) */}\n      <div className=\"w-80 border border-secondary-border bg-white p-1.5\">\n        <Tree selectable>\n          <TreeItem\n            itemId=\"action-item\"\n            label={<TreeHighlightText text=\"액션 포함 아이템\" />}\n            actions={\n              <button type=\"button\" onClick={() => {}}>\n                행 액션\n              </button>\n            }\n          />\n        </Tree>\n      </div>\n\n      <Button\n        type=\"button\"\n        size=\"sm\"\n        variant=\"outline-secondary\"\n        onClick={() => setTriggerOrphan(true)}\n      >\n        Tree 외부 에러 트리거\n      </Button>\n\n      {triggerOrphan && (\n        <TreeCatchBoundary label=\"tree-context-error\">\n          <TreeItem itemId=\"orphan\" label=\"Orphan\" />\n        </TreeCatchBoundary>\n      )}\n    </div>\n  );\n};",
+          "snippet": "const SimpleTreeExample = function Render() {\n  const [triggerOrphan, setTriggerOrphan] = useState(false);\n  const handleActionClick = fn();\n\n  return (\n    <div className=\"flex flex-col gap-3\">\n      <SimpleTreeSearchDemo />\n\n      <div className={`w-80 ${CARD_BOX_CLASSES}`}>\n        <Tree variant=\"selectable\">\n          <TreeItem\n            itemId=\"action-item\"\n            label={<TreeHighlightText text=\"액션 포함 아이템\" />}\n            actions={\n              <button type=\"button\" onClick={handleActionClick}>\n                행 액션\n              </button>\n            }\n          />\n        </Tree>\n      </div>\n\n      <Button\n        type=\"button\"\n        size=\"sm\"\n        variant=\"outline-secondary\"\n        onClick={() => setTriggerOrphan(true)}\n      >\n        Tree 외부 에러 트리거\n      </Button>\n\n      {triggerOrphan && (\n        <TreeCatchBoundary label=\"tree-context-error\">\n          <TreeItem itemId=\"orphan\" label=\"Orphan\" />\n        </TreeCatchBoundary>\n      )}\n    </div>\n  );\n};",
           "template": [
-            "const SimpleTreeExample = function Render() {\n  const [triggerOrphan, setTriggerOrphan] = useState(false);\n\n  return (\n    <div className=\"flex flex-col gap-3\">\n      <SimpleTreeSearchDemo />\n\n      {/* actions 슬롯 내부 버튼 클릭/키다운 차단(isInsideTreeActions, Lines 538, 1144) & 빈 query TreeHighlightText(556) */}\n      <div className=\"w-80 border border-secondary-border bg-white p-1.5\">\n        <Tree selectable>\n          <TreeItem\n            itemId=\"action-item\"\n            label={<TreeHighlightText text=\"액션 포함 아이템\" />}\n            actions={\n              <button type=\"button\" onClick={() => {}}>\n                행 액션\n              </button>\n            }\n          />\n        </Tree>\n      </div>\n\n      <Button\n        type=\"button\"\n        size=\"sm\"\n        variant=\"outline-secondary\"\n        onClick={() => setTriggerOrphan(true)}\n      >\n        Tree 외부 에러 트리거\n      </Button>\n\n      {triggerOrphan && (\n        <TreeCatchBoundary label=\"tree-context-error\">\n          <TreeItem itemId=\"orphan\" label=\"Orphan\" />\n        </TreeCatchBoundary>\n      )}\n    </div>\n  );\n};"
+            "const SimpleTreeExample = function Render() {\n  const [triggerOrphan, setTriggerOrphan] = useState(false);\n  const handleActionClick = fn();\n\n  return (\n    <div className=\"flex flex-col gap-3\">\n      <SimpleTreeSearchDemo />\n\n      <div className={`w-80 ${CARD_BOX_CLASSES}`}>\n        <Tree variant=\"selectable\">\n          <TreeItem\n            itemId=\"action-item\"\n            label={<TreeHighlightText text=\"액션 포함 아이템\" />}\n            actions={\n              <button type=\"button\" onClick={handleActionClick}>\n                행 액션\n              </button>\n            }\n          />\n        </Tree>\n      </div>\n\n      <Button\n        type=\"button\"\n        size=\"sm\"\n        variant=\"outline-secondary\"\n        onClick={() => setTriggerOrphan(true)}\n      >\n        Tree 외부 에러 트리거\n      </Button>\n\n      {triggerOrphan && (\n        <TreeCatchBoundary label=\"tree-context-error\">\n          <TreeItem itemId=\"orphan\" label=\"Orphan\" />\n        </TreeCatchBoundary>\n      )}\n    </div>\n  );\n};"
           ]
         }
       }
