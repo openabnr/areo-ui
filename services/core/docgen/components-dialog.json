@@ -389,6 +389,27 @@
               }
             ]
           },
+          "closeOnBackdropClick": {
+            "name": "closeOnBackdropClick",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "배경 딤(Backdrop) 클릭 시 다이얼로그 닫힘 여부 (기본값: true)",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "DialogProps",
+              "fileName": "src/components/Dialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DialogProps",
+                "fileName": "src/components/Dialog.tsx"
+              }
+            ]
+          },
           "noTitle": {
             "name": "noTitle",
             "required": false,
@@ -396,6 +417,27 @@
               "name": "boolean"
             },
             "description": "상단 타이틀 바 숨김 여부",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "DialogProps",
+              "fileName": "src/components/Dialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DialogProps",
+                "fileName": "src/components/Dialog.tsx"
+              }
+            ]
+          },
+          "scoped": {
+            "name": "scoped",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "true일 때 뷰포트(fixed)가 아닌 가장 가까운 relative 부모 영역(absolute) 내부에 한정 표시",
             "defaultValue": {
               "value": "false"
             },
@@ -420,6 +462,25 @@
             "defaultValue": {
               "value": "false"
             },
+            "parent": {
+              "name": "DialogProps",
+              "fileName": "src/components/Dialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DialogProps",
+                "fileName": "src/components/Dialog.tsx"
+              }
+            ]
+          },
+          "container": {
+            "name": "container",
+            "required": false,
+            "type": {
+              "name": "HTMLElement | null | undefined"
+            },
+            "description": "지정 시 해당 DOM 컨테이너 내부로 Portal 렌더링 (자동으로 scoped 적용)",
+            "defaultValue": null,
             "parent": {
               "name": "DialogProps",
               "fileName": "src/components/Dialog.tsx"
@@ -755,9 +816,41 @@
             }
           }
         },
+        "closeOnBackdropClick": {
+          "name": "closeOnBackdropClick",
+          "description": "배경 딤(Backdrop) 클릭 시 다이얼로그 닫힘 여부 (기본값: true)",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
         "noTitle": {
           "name": "noTitle",
           "description": "상단 타이틀 바 숨김 여부",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "scoped": {
+          "name": "scoped",
+          "description": "true일 때 뷰포트(fixed)가 아닌 가장 가까운 relative 부모 영역(absolute) 내부에 한정 표시",
           "type": {
             "required": false,
             "name": "boolean"
@@ -784,6 +877,20 @@
             },
             "defaultValue": {
               "summary": "false"
+            }
+          }
+        },
+        "container": {
+          "name": "container",
+          "description": "지정 시 해당 DOM 컨테이너 내부로 Portal 렌더링 (자동으로 scoped 적용)",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "HTMLElement | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "HTMLElement | null | undefined"
             }
           }
         },

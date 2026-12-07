@@ -9,7 +9,7 @@
         "components-dialog--default": {
           "id": "components-dialog--default",
           "name": "Default",
-          "snippet": "const Default = () => <DefaultDialogDemo\n  title=\"기본 정보\"\n  width={480}\n  height={300}\n  minWidth={240}\n  minHeight={160}\n  resizable={false}\n  hasBackdrop={false}\n  loading={false}\n  allowPopout\n  noTitle={false}\n  usePortal={false}\n  onClose={fn()}\n  onBeforeClose={() => true}\n  onResizeStart={fn()}\n  onResize={fn()}\n  onResizeStop={fn()}\n  onPopoutChange={fn()}\n/>;",
+          "snippet": "const Default = () => <DefaultDialogDemo\n  title=\"기본 정보\"\n  width={480}\n  height={300}\n  minWidth={240}\n  minHeight={160}\n  resizable={false}\n  hasBackdrop={false}\n  loading={false}\n  allowPopout\n  noTitle={false}\n  usePortal={false}\n  onClose={fn()}\n  onBeforeClose={() => true}\n  onResizeStart={fn()}\n  onResize={fn()}\n  onResizeStop={fn()}\n  onPopoutChange={fn()}\n  closeOnBackdropClick\n  scoped={false}\n/>;",
           "template": [
             "const Default = () => <DefaultDialogDemo",
             {
@@ -115,6 +115,18 @@
               "space": "\n  "
             },
             {
+              "kind": "attr",
+              "arg": "closeOnBackdropClick",
+              "text": "\n  closeOnBackdropClick",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "scoped",
+              "text": "\n  scoped={false}",
+              "space": "\n  "
+            },
+            {
               "kind": "attrs",
               "spread": true,
               "except": [
@@ -134,7 +146,9 @@
                 "onResizeStart",
                 "onResize",
                 "onResizeStop",
-                "onPopoutChange"
+                "onPopoutChange",
+                "closeOnBackdropClick",
+                "scoped"
               ],
               "separator": "\n  ",
               "text": "",
@@ -146,7 +160,7 @@
         "components-dialog--resizable": {
           "id": "components-dialog--resizable",
           "name": "Resizable",
-          "snippet": "const Resizable = () => <ResizableDialogDemo\n  title=\"레이어 속성 설정 (Resizable)\"\n  width={560}\n  height={380}\n  minWidth={320}\n  minHeight={220}\n  resizable\n  hasBackdrop={false}\n  loading={false}\n  allowPopout\n  noTitle={false}\n  usePortal={false}\n  onClose={fn()}\n  onBeforeClose={() => true}\n  onResizeStart={fn()}\n  onResize={fn()}\n  onResizeStop={fn()}\n  onPopoutChange={fn()}\n  left={120}\n  top={100}\n/>;",
+          "snippet": "const Resizable = () => <ResizableDialogDemo\n  title=\"레이어 속성 설정 (Resizable)\"\n  width={560}\n  height={380}\n  minWidth={320}\n  minHeight={220}\n  resizable\n  hasBackdrop={false}\n  loading={false}\n  allowPopout\n  noTitle={false}\n  usePortal={false}\n  onClose={fn()}\n  onBeforeClose={() => true}\n  onResizeStart={fn()}\n  onResize={fn()}\n  onResizeStop={fn()}\n  onPopoutChange={fn()}\n  closeOnBackdropClick\n  scoped={false}\n  left={120}\n  top={100}\n/>;",
           "template": [
             "const Resizable = () => <ResizableDialogDemo",
             {
@@ -253,6 +267,18 @@
             },
             {
               "kind": "attr",
+              "arg": "closeOnBackdropClick",
+              "text": "\n  closeOnBackdropClick",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "scoped",
+              "text": "\n  scoped={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
               "arg": "left",
               "text": "\n  left={120}",
               "space": "\n  "
@@ -284,6 +310,8 @@
                 "onResize",
                 "onResizeStop",
                 "onPopoutChange",
+                "closeOnBackdropClick",
+                "scoped",
                 "left",
                 "top"
               ],
@@ -297,7 +325,7 @@
         "components-dialog--with-backdrop": {
           "id": "components-dialog--with-backdrop",
           "name": "With Backdrop",
-          "snippet": "const WithBackdrop = () => <WithBackdropDialogDemo\n  title=\"작업 확인\"\n  width={440}\n  height={220}\n  minWidth={240}\n  minHeight={160}\n  resizable={false}\n  hasBackdrop\n  loading={false}\n  allowPopout\n  noTitle={false}\n  usePortal={false}\n  onClose={fn()}\n  onBeforeClose={() => true}\n  onResizeStart={fn()}\n  onResize={fn()}\n  onResizeStop={fn()}\n  onPopoutChange={fn()}\n  backdropColor=\"rgba(15, 23, 42, 0.45)\"\n/>;",
+          "snippet": "const WithBackdrop = () => <WithBackdropDialogDemo\n  title=\"작업 확인\"\n  width={440}\n  height={220}\n  minWidth={240}\n  minHeight={160}\n  resizable={false}\n  hasBackdrop\n  loading={false}\n  allowPopout\n  noTitle={false}\n  usePortal={false}\n  onClose={fn()}\n  onBeforeClose={() => true}\n  onResizeStart={fn()}\n  onResize={fn()}\n  onResizeStop={fn()}\n  onPopoutChange={fn()}\n  closeOnBackdropClick\n  scoped={false}\n  backdropColor=\"rgba(15, 23, 42, 0.45)\"\n/>;",
           "template": [
             "const WithBackdrop = () => <WithBackdropDialogDemo",
             {
@@ -404,6 +432,18 @@
             },
             {
               "kind": "attr",
+              "arg": "closeOnBackdropClick",
+              "text": "\n  closeOnBackdropClick",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "scoped",
+              "text": "\n  scoped={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
               "arg": "backdropColor",
               "text": "\n  backdropColor=\"rgba(15, 23, 42, 0.45)\"",
               "space": "\n  "
@@ -429,6 +469,8 @@
                 "onResize",
                 "onResizeStop",
                 "onPopoutChange",
+                "closeOnBackdropClick",
+                "scoped",
                 "backdropColor"
               ],
               "separator": "\n  ",
@@ -449,7 +491,7 @@
         "components-dialog--loading": {
           "id": "components-dialog--loading",
           "name": "Loading",
-          "snippet": "const Loading = () => <LoadingDialogDemo\n  title=\"데이터 로딩 중\"\n  width={420}\n  height={240}\n  minWidth={240}\n  minHeight={160}\n  resizable={false}\n  hasBackdrop={false}\n  loading\n  allowPopout\n  noTitle={false}\n  usePortal={false}\n  onClose={fn()}\n  onBeforeClose={() => true}\n  onResizeStart={fn()}\n  onResize={fn()}\n  onResizeStop={fn()}\n  onPopoutChange={fn()}\n/>;",
+          "snippet": "const Loading = () => <LoadingDialogDemo\n  title=\"데이터 로딩 중\"\n  width={420}\n  height={240}\n  minWidth={240}\n  minHeight={160}\n  resizable={false}\n  hasBackdrop={false}\n  loading\n  allowPopout\n  noTitle={false}\n  usePortal={false}\n  onClose={fn()}\n  onBeforeClose={() => true}\n  onResizeStart={fn()}\n  onResize={fn()}\n  onResizeStop={fn()}\n  onPopoutChange={fn()}\n  closeOnBackdropClick\n  scoped={false}\n/>;",
           "template": [
             "const Loading = () => <LoadingDialogDemo",
             {
@@ -555,6 +597,18 @@
               "space": "\n  "
             },
             {
+              "kind": "attr",
+              "arg": "closeOnBackdropClick",
+              "text": "\n  closeOnBackdropClick",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "scoped",
+              "text": "\n  scoped={false}",
+              "space": "\n  "
+            },
+            {
               "kind": "attrs",
               "spread": true,
               "except": [
@@ -574,7 +628,9 @@
                 "onResizeStart",
                 "onResize",
                 "onResizeStop",
-                "onPopoutChange"
+                "onPopoutChange",
+                "closeOnBackdropClick",
+                "scoped"
               ],
               "separator": "\n  ",
               "text": "",
@@ -594,7 +650,7 @@
         "components-dialog--controlled-popout": {
           "id": "components-dialog--controlled-popout",
           "name": "Controlled Popout",
-          "snippet": "const ControlledPopout = () => <ControlledPopoutDemo\n  title=\"제어형 다이얼로그\"\n  width={460}\n  height={280}\n  minWidth={240}\n  minHeight={160}\n  resizable={false}\n  hasBackdrop={false}\n  loading={false}\n  allowPopout\n  noTitle={false}\n  usePortal={false}\n  onClose={fn()}\n  onBeforeClose={() => true}\n  onResizeStart={fn()}\n  onResize={fn()}\n  onResizeStop={fn()}\n  onPopoutChange={fn()}\n/>;",
+          "snippet": "const ControlledPopout = () => <ControlledPopoutDemo\n  title=\"제어형 다이얼로그\"\n  width={460}\n  height={280}\n  minWidth={240}\n  minHeight={160}\n  resizable={false}\n  hasBackdrop={false}\n  loading={false}\n  allowPopout\n  noTitle={false}\n  usePortal={false}\n  onClose={fn()}\n  onBeforeClose={() => true}\n  onResizeStart={fn()}\n  onResize={fn()}\n  onResizeStop={fn()}\n  onPopoutChange={fn()}\n  closeOnBackdropClick\n  scoped={false}\n/>;",
           "template": [
             "const ControlledPopout = () => <ControlledPopoutDemo",
             {
@@ -700,6 +756,18 @@
               "space": "\n  "
             },
             {
+              "kind": "attr",
+              "arg": "closeOnBackdropClick",
+              "text": "\n  closeOnBackdropClick",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "scoped",
+              "text": "\n  scoped={false}",
+              "space": "\n  "
+            },
+            {
               "kind": "attrs",
               "spread": true,
               "except": [
@@ -719,7 +787,9 @@
                 "onResizeStart",
                 "onResize",
                 "onResizeStop",
-                "onPopoutChange"
+                "onPopoutChange",
+                "closeOnBackdropClick",
+                "scoped"
               ],
               "separator": "\n  ",
               "text": "",
@@ -742,6 +812,22 @@
           "snippet": "const PortalRootAndMinFallback = () => {\n  let rootEl = document.querySelector('#areoDialogRoot');\n  if (!rootEl) {\n    rootEl = document.createElement('div');\n    rootEl.id = 'areoDialogRoot';\n    document.body.appendChild(rootEl);\n  }\n\n  return (\n    <div className=\"relative h-screen w-screen bg-neutral-100\">\n      <Dialog\n        usePortal\n        title=\"포털 루트 및 최소 크기 폴백\"\n        minWidth={Number.NaN}\n        minHeight={null as unknown as number}\n        width={360}\n        height={220}\n      >\n        <div>#areoDialogRoot 내부 렌더링</div>\n      </Dialog>\n\n      <Dialog\n        isPoppedOut\n        title=\"초기 팝아웃 다이얼로그\"\n        width={360}\n        height={220}\n      >\n        <div>초기 팝아웃 본문</div>\n      </Dialog>\n    </div>\n  );\n};",
           "template": [
             "const PortalRootAndMinFallback = () => {\n  let rootEl = document.querySelector('#areoDialogRoot');\n  if (!rootEl) {\n    rootEl = document.createElement('div');\n    rootEl.id = 'areoDialogRoot';\n    document.body.appendChild(rootEl);\n  }\n\n  return (\n    <div className=\"relative h-screen w-screen bg-neutral-100\">\n      <Dialog\n        usePortal\n        title=\"포털 루트 및 최소 크기 폴백\"\n        minWidth={Number.NaN}\n        minHeight={null as unknown as number}\n        width={360}\n        height={220}\n      >\n        <div>#areoDialogRoot 내부 렌더링</div>\n      </Dialog>\n\n      <Dialog\n        isPoppedOut\n        title=\"초기 팝아웃 다이얼로그\"\n        width={360}\n        height={220}\n      >\n        <div>초기 팝아웃 본문</div>\n      </Dialog>\n    </div>\n  );\n};"
+          ]
+        },
+        "components-dialog--scoped-nested-modal": {
+          "id": "components-dialog--scoped-nested-modal",
+          "name": "Scoped Nested Modal",
+          "snippet": "const ScopedNestedModal = () => <ScopedNestedModalDemo />;",
+          "template": [
+            "const ScopedNestedModal = () => <ScopedNestedModalDemo />;"
+          ]
+        },
+        "components-dialog--container-portal-scoped": {
+          "id": "components-dialog--container-portal-scoped",
+          "name": "Container Portal Scoped",
+          "snippet": "const ContainerPortalScoped = () => <ContainerPortalScopedDemo />;",
+          "template": [
+            "const ContainerPortalScoped = () => <ContainerPortalScopedDemo />;"
           ]
         }
       }

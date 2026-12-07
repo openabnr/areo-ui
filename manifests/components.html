@@ -620,7 +620,7 @@
 <header>
   <div class="wrap">
     <h1>Manifest Debugger</h1>
-    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><a class="filter-pill err" data-k="errors" href="#filter-errors">3/48 API errors</a><a class="filter-pill info" data-k="infos" href="#filter-infos">47/48 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">2/48 without API description</a><span class="filter-pill ok" aria-disabled="true">252 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">13/252 incomplete snippets</a></div>
+    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><a class="filter-pill err" data-k="errors" href="#filter-errors">3/48 API errors</a><a class="filter-pill info" data-k="infos" href="#filter-infos">47/48 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">2/48 without API description</a><span class="filter-pill ok" aria-disabled="true">254 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">13/254 incomplete snippets</a></div>
   </div>
 </header>
 <main>
@@ -5961,9 +5961,9 @@ import { Loader2 } from 'lucide-react';</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Dialog</h2>
       <div class="badges">
-        <label for="c-15-components-dialog-props" class="badge ok as-toggle">23 prop types</label>
+        <label for="c-15-components-dialog-props" class="badge ok as-toggle">26 prop types</label>
         <label for="c-15-components-dialog-info" class="badge info as-toggle">1 info</label>
-        <label for="c-15-components-dialog-stories" class="badge ok as-toggle">9 stories</label>
+        <label for="c-15-components-dialog-stories" class="badge ok as-toggle">11 stories</label>
         
         
       </div>
@@ -5997,7 +5997,7 @@ import { Loader2 } from 'lucide-react';</code></pre>
           <div class="note ok">
             <div class="row">
               <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
-              <span class="badge ok">23 prop types</span>
+              <span class="badge ok">26 prop types</span>
             </div>
             <pre><code>Component: src/components/Dialog.tsx::Dialog</code></pre>
             <pre><code>Props:</code></pre>
@@ -6015,6 +6015,16 @@ backdropColor?: string
  * 다이얼로그 본문(Body) 영역 커스텀 CSS 클래스
  */
 bodyClassName?: string
+
+/**
+ * 배경 딤(Backdrop) 클릭 시 다이얼로그 닫힘 여부 (기본값: true)
+ */
+closeOnBackdropClick?: boolean = true
+
+/**
+ * 지정 시 해당 DOM 컨테이너 내부로 Portal 렌더링 (자동으로 scoped 적용)
+ */
+container?: HTMLElement | null | undefined
 
 /**
  * 배경 딤(Backdrop) 오버레이 표시 여부
@@ -6075,6 +6085,11 @@ resizable?: boolean = false
  */
 resizeHandleClasses?: HandleClassName
 
+/**
+ * true일 때 뷰포트(fixed)가 아닌 가장 가까운 relative 부모 영역(absolute) 내부에 한정 표시
+ */
+scoped?: boolean = false
+
 title?: string = &#39;대화상자&#39;
 
 /**
@@ -6129,6 +6144,8 @@ import { fn } from 'storybook/test';</code></pre>
   onResize={fn()}
   onResizeStop={fn()}
   onPopoutChange={fn()}
+  closeOnBackdropClick
+  scoped={false}
 /&gt;;</code></pre>
               
             </div>
@@ -6157,6 +6174,8 @@ import { fn } from 'storybook/test';</code></pre>
   onResize={fn()}
   onResizeStop={fn()}
   onPopoutChange={fn()}
+  closeOnBackdropClick
+  scoped={false}
   left={120}
   top={100}
 /&gt;;</code></pre>
@@ -6187,6 +6206,8 @@ import { fn } from 'storybook/test';</code></pre>
   onResize={fn()}
   onResizeStop={fn()}
   onPopoutChange={fn()}
+  closeOnBackdropClick
+  scoped={false}
   backdropColor=&quot;rgba(15, 23, 42, 0.45)&quot;
 /&gt;;</code></pre>
               
@@ -6243,6 +6264,8 @@ import { fn } from 'storybook/test';</code></pre>
   onResize={fn()}
   onResizeStop={fn()}
   onPopoutChange={fn()}
+  closeOnBackdropClick
+  scoped={false}
 /&gt;;</code></pre>
               
             </div>
@@ -6281,6 +6304,8 @@ import { fn } from 'storybook/test';</code></pre>
   onResize={fn()}
   onResizeStop={fn()}
   onPopoutChange={fn()}
+  closeOnBackdropClick
+  scoped={false}
 /&gt;;</code></pre>
               
             </div>
@@ -6345,6 +6370,26 @@ import { fn } from 'storybook/test';</code></pre>
     &lt;/div&gt;
   );
 };</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Scoped Nested Modal</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const ScopedNestedModal = () =&gt; &lt;ScopedNestedModalDemo /&gt;;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Container Portal Scoped</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const ContainerPortalScoped = () =&gt; &lt;ContainerPortalScopedDemo /&gt;;</code></pre>
               
             </div>
         </div>
