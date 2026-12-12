@@ -1,0 +1,163 @@
+{
+  "components": {
+    "components-alertdialog": {
+      "id": "components-alertdialog",
+      "name": "AlertDialog",
+      "path": "./src/components/AlertDialog.stories.tsx",
+      "import": "import { AlertDialog, AlertDialogProvider, Button, Dialog } from '@openabnr/areo-ui';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "components-alertdialog--default": {
+          "id": "components-alertdialog--default",
+          "name": "Default",
+          "snippet": "const Default = () => <div className={PREVIEW_FRAME_CLASSES}>\n  <div className=\"p-4 font-sans text-xs text-muted-foreground\">\n    컨트롤 패널에서 type, width, height, closeOnBackdropClick 옵션을 변경할\n    수 있습니다.\n  </div>\n  <AlertDialog\n    open\n    type=\"OKCANCEL\"\n    title=\"레이어 삭제 확인\"\n    message=\"선택한 벡터 레이어를 작업공간에서 제거하시겠습니까?\"\n    width={360}\n    height={160}\n    closeOnEscape\n    closeOnBackdropClick={false}\n    scoped\n    onOK={fn()}\n    onCancel={fn()}\n    onClose={fn()}\n  />\n</div>;",
+          "template": [
+            "const Default = () => <div className={PREVIEW_FRAME_CLASSES}>\n  <div className=\"p-4 font-sans text-xs text-muted-foreground\">\n    컨트롤 패널에서 type, width, height, closeOnBackdropClick 옵션을 변경할\n    수 있습니다.\n  </div>\n  <AlertDialog",
+            {
+              "kind": "attr",
+              "arg": "open",
+              "text": "\n    open",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": "\n    type=\"OKCANCEL\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"레이어 삭제 확인\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "message",
+              "text": "\n    message=\"선택한 벡터 레이어를 작업공간에서 제거하시겠습니까?\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={360}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={160}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "closeOnEscape",
+              "text": "\n    closeOnEscape",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "closeOnBackdropClick",
+              "text": "\n    closeOnBackdropClick={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "scoped",
+              "text": "\n    scoped",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onOK",
+              "text": "\n    onOK={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onCancel",
+              "text": "\n    onCancel={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": "\n    onClose={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "open",
+                "type",
+                "title",
+                "message",
+                "width",
+                "height",
+                "closeOnEscape",
+                "closeOnBackdropClick",
+                "scoped",
+                "onOK",
+                "onCancel",
+                "onClose"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</div>;"
+          ]
+        },
+        "components-alertdialog--all-types": {
+          "id": "components-alertdialog--all-types",
+          "name": "All Types",
+          "snippet": "const AllTypes = () => <AllTypesDemo />;",
+          "template": [
+            "const AllTypes = () => <AllTypesDemo />;"
+          ]
+        },
+        "components-alertdialog--page-portal-modal": {
+          "id": "components-alertdialog--page-portal-modal",
+          "name": "Page Portal Modal",
+          "snippet": "const PagePortalModal = () => <PagePortalModalDemo />;",
+          "template": [
+            "const PagePortalModal = () => <PagePortalModalDemo />;"
+          ]
+        },
+        "components-alertdialog--context-provider-workflow": {
+          "id": "components-alertdialog--context-provider-workflow",
+          "name": "Context Provider Workflow",
+          "snippet": "const ContextProviderWorkflow = () => <ContextProviderWorkflowDemo />;",
+          "template": [
+            "const ContextProviderWorkflow = () => <ContextProviderWorkflowDemo />;"
+          ]
+        },
+        "components-alertdialog--inside-dialog": {
+          "id": "components-alertdialog--inside-dialog",
+          "name": "Inside Dialog",
+          "snippet": "const InsideDialog = () => <InsideDialogDemo />;",
+          "template": [
+            "const InsideDialog = () => <InsideDialogDemo />;"
+          ]
+        },
+        "components-alertdialog--inside-popout-window": {
+          "id": "components-alertdialog--inside-popout-window",
+          "name": "Inside Popout Window",
+          "snippet": "const InsidePopoutWindow = () => <PopoutDialogAlertDemo />;",
+          "template": [
+            "const InsidePopoutWindow = () => <PopoutDialogAlertDemo />;"
+          ]
+        },
+        "components-alertdialog--custom-container-and-options": {
+          "id": "components-alertdialog--custom-container-and-options",
+          "name": "Custom Container And Options",
+          "snippet": "const CustomContainerAndOptions = () => <CustomContainerAndOptionsDemo />;",
+          "template": [
+            "const CustomContainerAndOptions = () => <CustomContainerAndOptionsDemo />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

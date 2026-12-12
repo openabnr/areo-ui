@@ -1,0 +1,690 @@
+{
+  "components": {
+    "components-alertdialog": {
+      "id": "components-alertdialog",
+      "path": "./src/components/AlertDialog.stories.tsx",
+      "name": "AlertDialog",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "AlertDialog",
+        "exportName": "AlertDialog",
+        "filePath": "src/components/AlertDialog.tsx",
+        "props": {
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLDivElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AlertDialogProps",
+              "fileName": "src/components/AlertDialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AlertDialogProps",
+                "fileName": "src/components/AlertDialog.tsx"
+              }
+            ]
+          },
+          "open": {
+            "name": "open",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "표시 여부 (기본값: true, 조건부 렌더링과 제어 모드 모두 지원)",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "AlertDialogProps",
+              "fileName": "src/components/AlertDialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AlertDialogProps",
+                "fileName": "src/components/AlertDialog.tsx"
+              }
+            ]
+          },
+          "type": {
+            "name": "type",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"OK\" | \"YESNO\" | \"OKCANCEL\" | \"YESNOCANCEL\"",
+              "value": [
+                {
+                  "value": "\"OK\""
+                },
+                {
+                  "value": "\"YESNO\""
+                },
+                {
+                  "value": "\"OKCANCEL\""
+                },
+                {
+                  "value": "\"YESNOCANCEL\""
+                }
+              ]
+            },
+            "description": "버튼 구성 타입",
+            "defaultValue": {
+              "value": "'OK'"
+            },
+            "parent": {
+              "name": "AlertDialogProps",
+              "fileName": "src/components/AlertDialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AlertDialogProps",
+                "fileName": "src/components/AlertDialog.tsx"
+              }
+            ]
+          },
+          "title": {
+            "name": "title",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "알림 제목",
+            "defaultValue": null,
+            "parent": {
+              "name": "AlertDialogProps",
+              "fileName": "src/components/AlertDialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AlertDialogProps",
+                "fileName": "src/components/AlertDialog.tsx"
+              }
+            ]
+          },
+          "message": {
+            "name": "message",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "알림 본문 메시지",
+            "defaultValue": null,
+            "parent": {
+              "name": "AlertDialogProps",
+              "fileName": "src/components/AlertDialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AlertDialogProps",
+                "fileName": "src/components/AlertDialog.tsx"
+              }
+            ]
+          },
+          "onOK": {
+            "name": "onOK",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "확인 / 예 버튼 클릭 콜백",
+            "defaultValue": null,
+            "parent": {
+              "name": "AlertDialogProps",
+              "fileName": "src/components/AlertDialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AlertDialogProps",
+                "fileName": "src/components/AlertDialog.tsx"
+              }
+            ]
+          },
+          "onCancel": {
+            "name": "onCancel",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "취소(OKCANCEL) / 아니오(YESNO, YESNOCANCEL) 버튼 클릭 콜백",
+            "defaultValue": null,
+            "parent": {
+              "name": "AlertDialogProps",
+              "fileName": "src/components/AlertDialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AlertDialogProps",
+                "fileName": "src/components/AlertDialog.tsx"
+              }
+            ]
+          },
+          "onClose": {
+            "name": "onClose",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "닫기 / 취소(YESNOCANCEL) / Escape / 백드랍 클릭 시 호출되는 콜백",
+            "defaultValue": null,
+            "parent": {
+              "name": "AlertDialogProps",
+              "fileName": "src/components/AlertDialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AlertDialogProps",
+                "fileName": "src/components/AlertDialog.tsx"
+              }
+            ]
+          },
+          "okText": {
+            "name": "okText",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "확인/예 버튼 텍스트 오버라이드",
+            "defaultValue": null,
+            "parent": {
+              "name": "AlertDialogProps",
+              "fileName": "src/components/AlertDialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AlertDialogProps",
+                "fileName": "src/components/AlertDialog.tsx"
+              }
+            ]
+          },
+          "cancelText": {
+            "name": "cancelText",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "취소/아니오 버튼 텍스트 오버라이드",
+            "defaultValue": null,
+            "parent": {
+              "name": "AlertDialogProps",
+              "fileName": "src/components/AlertDialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AlertDialogProps",
+                "fileName": "src/components/AlertDialog.tsx"
+              }
+            ]
+          },
+          "closeText": {
+            "name": "closeText",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "YESNOCANCEL의 닫기(취소) 버튼 텍스트 오버라이드",
+            "defaultValue": null,
+            "parent": {
+              "name": "AlertDialogProps",
+              "fileName": "src/components/AlertDialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AlertDialogProps",
+                "fileName": "src/components/AlertDialog.tsx"
+              }
+            ]
+          },
+          "width": {
+            "name": "width",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "다이얼로그 너비 (px, 기본값: 360)",
+            "defaultValue": {
+              "value": "360"
+            },
+            "parent": {
+              "name": "AlertDialogProps",
+              "fileName": "src/components/AlertDialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AlertDialogProps",
+                "fileName": "src/components/AlertDialog.tsx"
+              }
+            ]
+          },
+          "height": {
+            "name": "height",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "다이얼로그 최소 높이 (px, 기본값: 160)",
+            "defaultValue": {
+              "value": "160"
+            },
+            "parent": {
+              "name": "AlertDialogProps",
+              "fileName": "src/components/AlertDialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AlertDialogProps",
+                "fileName": "src/components/AlertDialog.tsx"
+              }
+            ]
+          },
+          "closeOnEscape": {
+            "name": "closeOnEscape",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Escape 키로 닫기 허용 여부 (기본값: true)",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "AlertDialogProps",
+              "fileName": "src/components/AlertDialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AlertDialogProps",
+                "fileName": "src/components/AlertDialog.tsx"
+              }
+            ]
+          },
+          "closeOnBackdropClick": {
+            "name": "closeOnBackdropClick",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "백드랍 클릭으로 닫기 허용 여부 (기본값: false)",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "AlertDialogProps",
+              "fileName": "src/components/AlertDialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AlertDialogProps",
+                "fileName": "src/components/AlertDialog.tsx"
+              }
+            ]
+          },
+          "backdropColor": {
+            "name": "backdropColor",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "배경 딤(Backdrop) 커스텀 색상",
+            "defaultValue": null,
+            "parent": {
+              "name": "AlertDialogProps",
+              "fileName": "src/components/AlertDialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AlertDialogProps",
+                "fileName": "src/components/AlertDialog.tsx"
+              }
+            ]
+          },
+          "scoped": {
+            "name": "scoped",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "true일 때 가장 가까운 positioned 부모 내부(absolute)에 강제 한정 표시",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "AlertDialogProps",
+              "fileName": "src/components/AlertDialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AlertDialogProps",
+                "fileName": "src/components/AlertDialog.tsx"
+              }
+            ]
+          },
+          "container": {
+            "name": "container",
+            "required": false,
+            "type": {
+              "name": "HTMLElement | null | undefined"
+            },
+            "description": "지정 시 해당 DOM 컨테이너 내부로 Portal 렌더링",
+            "defaultValue": null,
+            "parent": {
+              "name": "AlertDialogProps",
+              "fileName": "src/components/AlertDialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AlertDialogProps",
+                "fileName": "src/components/AlertDialog.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AlertDialogProps",
+              "fileName": "src/components/AlertDialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AlertDialogProps",
+                "fileName": "src/components/AlertDialog.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLDivElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLDivElement> | undefined"
+            }
+          }
+        },
+        "open": {
+          "name": "open",
+          "description": "표시 여부 (기본값: true, 조건부 렌더링과 제어 모드 모두 지원)",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "type": {
+          "name": "type",
+          "description": "버튼 구성 타입",
+          "type": {
+            "required": false,
+            "raw": "\"OK\" | \"YESNO\" | \"OKCANCEL\" | \"YESNOCANCEL\"",
+            "name": "enum",
+            "value": [
+              "OK",
+              "YESNO",
+              "OKCANCEL",
+              "YESNOCANCEL"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"OK\" | \"YESNO\" | \"OKCANCEL\" | \"YESNOCANCEL\""
+            },
+            "defaultValue": {
+              "summary": "'OK'"
+            }
+          }
+        },
+        "title": {
+          "name": "title",
+          "description": "알림 제목",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "message": {
+          "name": "message",
+          "description": "알림 본문 메시지",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "onOK": {
+          "name": "onOK",
+          "description": "확인 / 예 버튼 클릭 콜백",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onCancel": {
+          "name": "onCancel",
+          "description": "취소(OKCANCEL) / 아니오(YESNO, YESNOCANCEL) 버튼 클릭 콜백",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onClose": {
+          "name": "onClose",
+          "description": "닫기 / 취소(YESNOCANCEL) / Escape / 백드랍 클릭 시 호출되는 콜백",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "okText": {
+          "name": "okText",
+          "description": "확인/예 버튼 텍스트 오버라이드",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "cancelText": {
+          "name": "cancelText",
+          "description": "취소/아니오 버튼 텍스트 오버라이드",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "closeText": {
+          "name": "closeText",
+          "description": "YESNOCANCEL의 닫기(취소) 버튼 텍스트 오버라이드",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "width": {
+          "name": "width",
+          "description": "다이얼로그 너비 (px, 기본값: 360)",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "360"
+            }
+          }
+        },
+        "height": {
+          "name": "height",
+          "description": "다이얼로그 최소 높이 (px, 기본값: 160)",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "160"
+            }
+          }
+        },
+        "closeOnEscape": {
+          "name": "closeOnEscape",
+          "description": "Escape 키로 닫기 허용 여부 (기본값: true)",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "closeOnBackdropClick": {
+          "name": "closeOnBackdropClick",
+          "description": "백드랍 클릭으로 닫기 허용 여부 (기본값: false)",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "backdropColor": {
+          "name": "backdropColor",
+          "description": "배경 딤(Backdrop) 커스텀 색상",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "scoped": {
+          "name": "scoped",
+          "description": "true일 때 가장 가까운 positioned 부모 내부(absolute)에 강제 한정 표시",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "container": {
+          "name": "container",
+          "description": "지정 시 해당 DOM 컨테이너 내부로 Portal 렌더링",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "HTMLElement | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "HTMLElement | null | undefined"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

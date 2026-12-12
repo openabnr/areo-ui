@@ -11,6 +11,16 @@
         "$ref": "../services/core/story-docs/components-alert.json#/components/components-alert"
       }
     },
+    "components-alertdialog": {
+      "id": "components-alertdialog",
+      "name": "AlertDialog",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-alertdialog.json#/components/components-alertdialog"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-alertdialog.json#/components/components-alertdialog"
+      }
+    },
     "components-badge": {
       "id": "components-badge",
       "name": "Badge",

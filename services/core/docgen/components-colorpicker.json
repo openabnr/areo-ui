@@ -304,6 +304,25 @@
               }
             ]
           },
+          "container": {
+            "name": "container",
+            "required": false,
+            "type": {
+              "name": "HTMLElement | ShadowRoot | RefObject<HTMLElement | ShadowRoot | null> | null | undefined"
+            },
+            "description": "A parent element to render the portal element into.",
+            "defaultValue": null,
+            "parent": {
+              "name": "PopoverPortalProps",
+              "fileName": "node_modules/@base-ui/react/popover/portal/PopoverPortal.d.mts"
+            },
+            "declarations": [
+              {
+                "name": "PopoverPortalProps",
+                "fileName": "node_modules/@base-ui/react/popover/portal/PopoverPortal.d.mts"
+              }
+            ]
+          },
           "side": {
             "name": "side",
             "required": false,
@@ -376,25 +395,6 @@
               {
                 "name": "UseAnchorPositioningSharedParameters",
                 "fileName": "node_modules/@base-ui/react/internals/useAnchorPositioning.d.mts"
-              }
-            ]
-          },
-          "container": {
-            "name": "container",
-            "required": false,
-            "type": {
-              "name": "HTMLElement | ShadowRoot | RefObject<HTMLElement | ShadowRoot | null> | null | undefined"
-            },
-            "description": "A parent element to render the portal element into.",
-            "defaultValue": null,
-            "parent": {
-              "name": "PopoverPortalProps",
-              "fileName": "node_modules/@base-ui/react/popover/portal/PopoverPortal.d.mts"
-            },
-            "declarations": [
-              {
-                "name": "PopoverPortalProps",
-                "fileName": "node_modules/@base-ui/react/popover/portal/PopoverPortal.d.mts"
               }
             ]
           },
@@ -713,6 +713,20 @@
             }
           }
         },
+        "container": {
+          "name": "container",
+          "description": "A parent element to render the portal element into.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "HTMLElement | ShadowRoot | RefObject<HTMLElement | ShadowRoot | null> | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "HTMLElement | ShadowRoot | RefObject<HTMLElement | ShadowRoot | null> | null | undefined"
+            }
+          }
+        },
         "side": {
           "name": "side",
           "description": "Which side of the anchor element to align the popup against.\nMay automatically change to avoid collisions.",
@@ -757,20 +771,6 @@
             },
             "defaultValue": {
               "summary": "'start'"
-            }
-          }
-        },
-        "container": {
-          "name": "container",
-          "description": "A parent element to render the portal element into.",
-          "type": {
-            "required": false,
-            "name": "other",
-            "value": "HTMLElement | ShadowRoot | RefObject<HTMLElement | ShadowRoot | null> | null | undefined"
-          },
-          "table": {
-            "type": {
-              "summary": "HTMLElement | ShadowRoot | RefObject<HTMLElement | ShadowRoot | null> | null | undefined"
             }
           }
         },
