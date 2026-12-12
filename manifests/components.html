@@ -6665,7 +6665,7 @@ import { fn } from 'storybook/test';</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> DockPanel</h2>
       <div class="badges">
-        <label for="c-17-layout-dockpanel-props" class="badge ok as-toggle">27 prop types</label>
+        <label for="c-17-layout-dockpanel-props" class="badge ok as-toggle">29 prop types</label>
         <label for="c-17-layout-dockpanel-info" class="badge info as-toggle">1 info</label>
         <label for="c-17-layout-dockpanel-stories" class="badge ok as-toggle">9 stories</label>
         
@@ -6701,7 +6701,7 @@ import { fn } from 'storybook/test';</code></pre>
           <div class="note ok">
             <div class="row">
               <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
-              <span class="badge ok">27 prop types</span>
+              <span class="badge ok">29 prop types</span>
             </div>
             <pre><code>Component: src/components/DockPanel.tsx::DockPanel</code></pre>
             <pre><code>Props:</code></pre>
@@ -6737,6 +6737,11 @@ minHeight?: SizeValue | undefined
 minWidth?: SizeValue | undefined
 
 /**
+ * 부모 팝업 창이 popin 복귀하여 메인 창 종속으로 전환될 때 호출
+ */
+onOwnerRelease?: () =&gt; void
+
+/**
  * 브라우저 팝업 차단으로 새 창 열기에 실패했을 때 호출되는 콜백
  */
 onPopoutBlock?: () =&gt; void
@@ -6761,6 +6766,11 @@ onResizeStop?: (width: number, height: number) =&gt; void
  * 분리된 팝아웃 창이 닫힐 때 마지막 창 위치·크기와 함께 호출되는 콜백
  */
 onWindowClose?: (features: WindowFeatures) =&gt; void
+
+/**
+ * 종속될 부모 팝업 창 (미지정 시 메인 창 종속)
+ */
+ownerWindow?: Window | null | undefined
 
 /**
  * 팝아웃 상태일 때 기존 도킹 영역에 대신 표시할 안내 UI
@@ -9466,7 +9476,7 @@ export const AllSizesComparison: Story = {
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> NewWindow</h2>
       <div class="badges">
-        <label for="c-23-components-newwindow-props" class="badge ok as-toggle">14 prop types</label>
+        <label for="c-23-components-newwindow-props" class="badge ok as-toggle">16 prop types</label>
         <label for="c-23-components-newwindow-info" class="badge info as-toggle">1 info</label>
         <label for="c-23-components-newwindow-stories" class="badge ok as-toggle">7 stories</label>
         
@@ -9502,7 +9512,7 @@ export const AllSizesComparison: Story = {
           <div class="note ok">
             <div class="row">
               <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
-              <span class="badge ok">14 prop types</span>
+              <span class="badge ok">16 prop types</span>
             </div>
             <pre><code>Component: src/components/NewWindow.tsx::NewWindow</code></pre>
             <pre><code>Props:</code></pre>
@@ -9559,9 +9569,19 @@ onMount?: () =&gt; void
 onOpen?: (popup: Window) =&gt; void
 
 /**
+ * ownerWindow가 popin으로 복귀하면서 메인 창 종속으로 전환될 때 호출
+ */
+onOwnerRelease?: () =&gt; void
+
+/**
  * 새 창이 닫힐 때 언로드 원인 및 마지막 창 상태와 함께 호출되는 콜백
  */
 onUnload?: (mainWindowUnloaded: boolean, features: WindowFeatures, reason: WindowCloseReason) =&gt; void
+
+/**
+ * 종속될 부모 팝업 창 (미지정 시 메인 창 종속)
+ */
+ownerWindow?: Window | null | undefined = null
 
 /**
  * 새 브라우저 창의 문서 제목

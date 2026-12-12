@@ -289,6 +289,46 @@
                 "fileName": "src/components/NewWindow.tsx"
               }
             ]
+          },
+          "ownerWindow": {
+            "name": "ownerWindow",
+            "required": false,
+            "type": {
+              "name": "Window | null | undefined"
+            },
+            "description": "종속될 부모 팝업 창 (미지정 시 메인 창 종속)",
+            "defaultValue": {
+              "value": "null"
+            },
+            "parent": {
+              "name": "NewWindowProps",
+              "fileName": "src/components/NewWindow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NewWindowProps",
+                "fileName": "src/components/NewWindow.tsx"
+              }
+            ]
+          },
+          "onOwnerRelease": {
+            "name": "onOwnerRelease",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "ownerWindow가 popin으로 복귀하면서 메인 창 종속으로 전환될 때 호출",
+            "defaultValue": null,
+            "parent": {
+              "name": "NewWindowProps",
+              "fileName": "src/components/NewWindow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NewWindowProps",
+                "fileName": "src/components/NewWindow.tsx"
+              }
+            ]
           }
         }
       },
@@ -501,6 +541,34 @@
           "table": {
             "type": {
               "summary": "ReactNode"
+            }
+          }
+        },
+        "ownerWindow": {
+          "name": "ownerWindow",
+          "description": "종속될 부모 팝업 창 (미지정 시 메인 창 종속)",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Window | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Window | null | undefined"
+            }
+          }
+        },
+        "onOwnerRelease": {
+          "name": "onOwnerRelease",
+          "description": "ownerWindow가 popin으로 복귀하면서 메인 창 종속으로 전환될 때 호출",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
             }
           }
         }

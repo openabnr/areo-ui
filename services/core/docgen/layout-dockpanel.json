@@ -225,6 +225,44 @@
               }
             ]
           },
+          "ownerWindow": {
+            "name": "ownerWindow",
+            "required": false,
+            "type": {
+              "name": "Window | null | undefined"
+            },
+            "description": "종속될 부모 팝업 창 (미지정 시 메인 창 종속)",
+            "defaultValue": null,
+            "parent": {
+              "name": "DockPanelProps",
+              "fileName": "src/components/DockPanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DockPanelProps",
+                "fileName": "src/components/DockPanel.tsx"
+              }
+            ]
+          },
+          "onOwnerRelease": {
+            "name": "onOwnerRelease",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "부모 팝업 창이 popin 복귀하여 메인 창 종속으로 전환될 때 호출",
+            "defaultValue": null,
+            "parent": {
+              "name": "DockPanelProps",
+              "fileName": "src/components/DockPanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DockPanelProps",
+                "fileName": "src/components/DockPanel.tsx"
+              }
+            ]
+          },
           "children": {
             "name": "children",
             "required": false,
@@ -692,6 +730,34 @@
             },
             "defaultValue": {
               "summary": "false"
+            }
+          }
+        },
+        "ownerWindow": {
+          "name": "ownerWindow",
+          "description": "종속될 부모 팝업 창 (미지정 시 메인 창 종속)",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Window | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Window | null | undefined"
+            }
+          }
+        },
+        "onOwnerRelease": {
+          "name": "onOwnerRelease",
+          "description": "부모 팝업 창이 popin 복귀하여 메인 창 종속으로 전환될 때 호출",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
             }
           }
         },
