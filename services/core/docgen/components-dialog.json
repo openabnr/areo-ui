@@ -191,6 +191,27 @@
               }
             ]
           },
+          "showPopoutHeader": {
+            "name": "showPopoutHeader",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "팝아웃 새 창 내부에 제목 표시줄(제목, 본 창으로 복귀, 닫기) 표시 여부",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "DialogProps",
+              "fileName": "src/components/Dialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DialogProps",
+                "fileName": "src/components/Dialog.tsx"
+              }
+            ]
+          },
           "onResizeStart": {
             "name": "onResizeStart",
             "required": false,
@@ -665,6 +686,22 @@
             },
             "defaultValue": {
               "summary": "true"
+            }
+          }
+        },
+        "showPopoutHeader": {
+          "name": "showPopoutHeader",
+          "description": "팝아웃 새 창 내부에 제목 표시줄(제목, 본 창으로 복귀, 닫기) 표시 여부",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
             }
           }
         },

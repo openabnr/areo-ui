@@ -134,7 +134,7 @@
             "name": "variant",
             "required": false,
             "type": {
-              "name": "\"destructive\" | \"secondary\" | \"primary\" | \"outline-primary\" | \"outline-secondary\" | \"outline-destructive\" | \"ghost\" | null | undefined"
+              "name": "\"destructive\" | \"primary\" | \"secondary\" | \"outline-primary\" | \"outline-secondary\" | \"outline-destructive\" | \"ghost\" | null | undefined"
             },
             "description": "",
             "defaultValue": {
@@ -272,11 +272,11 @@
           "type": {
             "required": false,
             "name": "other",
-            "value": "\"destructive\" | \"secondary\" | \"primary\" | \"outline-primary\" | \"outline-secondary\" | \"outline-destructive\" | \"ghost\" | null | undefined"
+            "value": "\"destructive\" | \"primary\" | \"secondary\" | \"outline-primary\" | \"outline-secondary\" | \"outline-destructive\" | \"ghost\" | null | undefined"
           },
           "table": {
             "type": {
-              "summary": "\"destructive\" | \"secondary\" | \"primary\" | \"outline-primary\" | \"outline-secondary\" | \"outline-destructive\" | \"ghost\" | null | undefined"
+              "summary": "\"destructive\" | \"primary\" | \"secondary\" | \"outline-primary\" | \"outline-secondary\" | \"outline-destructive\" | \"ghost\" | null | undefined"
             },
             "defaultValue": {
               "summary": "'primary'"

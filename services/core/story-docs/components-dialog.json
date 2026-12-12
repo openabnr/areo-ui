@@ -9,7 +9,7 @@
         "components-dialog--default": {
           "id": "components-dialog--default",
           "name": "Default",
-          "snippet": "const Default = () => <DefaultDialogDemo\n  title=\"기본 정보\"\n  width={480}\n  height={300}\n  minWidth={240}\n  minHeight={160}\n  resizable={false}\n  hasBackdrop={false}\n  loading={false}\n  allowPopout\n  noTitle={false}\n  usePortal={false}\n  onClose={fn()}\n  onBeforeClose={() => true}\n  onResizeStart={fn()}\n  onResize={fn()}\n  onResizeStop={fn()}\n  onPopoutChange={fn()}\n  closeOnBackdropClick\n  scoped={false}\n/>;",
+          "snippet": "const Default = () => <DefaultDialogDemo\n  title=\"기본 정보\"\n  width={480}\n  height={300}\n  minWidth={240}\n  minHeight={160}\n  resizable={false}\n  hasBackdrop={false}\n  loading={false}\n  allowPopout\n  showPopoutHeader={false}\n  noTitle={false}\n  usePortal={false}\n  onClose={fn()}\n  onBeforeClose={() => true}\n  onResizeStart={fn()}\n  onResize={fn()}\n  onResizeStop={fn()}\n  onPopoutChange={fn()}\n  closeOnBackdropClick\n  scoped={false}\n/>;",
           "template": [
             "const Default = () => <DefaultDialogDemo",
             {
@@ -64,6 +64,12 @@
               "kind": "attr",
               "arg": "allowPopout",
               "text": "\n  allowPopout",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "showPopoutHeader",
+              "text": "\n  showPopoutHeader={false}",
               "space": "\n  "
             },
             {
@@ -139,6 +145,7 @@
                 "hasBackdrop",
                 "loading",
                 "allowPopout",
+                "showPopoutHeader",
                 "noTitle",
                 "usePortal",
                 "onClose",
@@ -160,7 +167,7 @@
         "components-dialog--resizable": {
           "id": "components-dialog--resizable",
           "name": "Resizable",
-          "snippet": "const Resizable = () => <ResizableDialogDemo\n  title=\"레이어 속성 설정 (Resizable)\"\n  width={560}\n  height={380}\n  minWidth={320}\n  minHeight={220}\n  resizable\n  hasBackdrop={false}\n  loading={false}\n  allowPopout\n  noTitle={false}\n  usePortal={false}\n  onClose={fn()}\n  onBeforeClose={() => true}\n  onResizeStart={fn()}\n  onResize={fn()}\n  onResizeStop={fn()}\n  onPopoutChange={fn()}\n  closeOnBackdropClick\n  scoped={false}\n  left={120}\n  top={100}\n/>;",
+          "snippet": "const Resizable = () => <ResizableDialogDemo\n  title=\"레이어 속성 설정 (Resizable)\"\n  width={560}\n  height={380}\n  minWidth={320}\n  minHeight={220}\n  resizable\n  hasBackdrop={false}\n  loading={false}\n  allowPopout\n  showPopoutHeader={false}\n  noTitle={false}\n  usePortal={false}\n  onClose={fn()}\n  onBeforeClose={() => true}\n  onResizeStart={fn()}\n  onResize={fn()}\n  onResizeStop={fn()}\n  onPopoutChange={fn()}\n  closeOnBackdropClick\n  scoped={false}\n  left={120}\n  top={100}\n/>;",
           "template": [
             "const Resizable = () => <ResizableDialogDemo",
             {
@@ -215,6 +222,12 @@
               "kind": "attr",
               "arg": "allowPopout",
               "text": "\n  allowPopout",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "showPopoutHeader",
+              "text": "\n  showPopoutHeader={false}",
               "space": "\n  "
             },
             {
@@ -302,6 +315,7 @@
                 "hasBackdrop",
                 "loading",
                 "allowPopout",
+                "showPopoutHeader",
                 "noTitle",
                 "usePortal",
                 "onClose",
@@ -325,7 +339,7 @@
         "components-dialog--with-backdrop": {
           "id": "components-dialog--with-backdrop",
           "name": "With Backdrop",
-          "snippet": "const WithBackdrop = () => <WithBackdropDialogDemo\n  title=\"작업 확인\"\n  width={440}\n  height={220}\n  minWidth={240}\n  minHeight={160}\n  resizable={false}\n  hasBackdrop\n  loading={false}\n  allowPopout\n  noTitle={false}\n  usePortal={false}\n  onClose={fn()}\n  onBeforeClose={() => true}\n  onResizeStart={fn()}\n  onResize={fn()}\n  onResizeStop={fn()}\n  onPopoutChange={fn()}\n  closeOnBackdropClick\n  scoped={false}\n  backdropColor=\"rgba(15, 23, 42, 0.45)\"\n/>;",
+          "snippet": "const WithBackdrop = () => <WithBackdropDialogDemo\n  title=\"작업 확인\"\n  width={440}\n  height={220}\n  minWidth={240}\n  minHeight={160}\n  resizable={false}\n  hasBackdrop\n  loading={false}\n  allowPopout\n  showPopoutHeader={false}\n  noTitle={false}\n  usePortal={false}\n  onClose={fn()}\n  onBeforeClose={() => true}\n  onResizeStart={fn()}\n  onResize={fn()}\n  onResizeStop={fn()}\n  onPopoutChange={fn()}\n  closeOnBackdropClick\n  scoped={false}\n  backdropColor=\"rgba(15, 23, 42, 0.45)\"\n/>;",
           "template": [
             "const WithBackdrop = () => <WithBackdropDialogDemo",
             {
@@ -380,6 +394,12 @@
               "kind": "attr",
               "arg": "allowPopout",
               "text": "\n  allowPopout",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "showPopoutHeader",
+              "text": "\n  showPopoutHeader={false}",
               "space": "\n  "
             },
             {
@@ -461,6 +481,7 @@
                 "hasBackdrop",
                 "loading",
                 "allowPopout",
+                "showPopoutHeader",
                 "noTitle",
                 "usePortal",
                 "onClose",
@@ -491,7 +512,7 @@
         "components-dialog--loading": {
           "id": "components-dialog--loading",
           "name": "Loading",
-          "snippet": "const Loading = () => <LoadingDialogDemo\n  title=\"데이터 로딩 중\"\n  width={420}\n  height={240}\n  minWidth={240}\n  minHeight={160}\n  resizable={false}\n  hasBackdrop={false}\n  loading\n  allowPopout\n  noTitle={false}\n  usePortal={false}\n  onClose={fn()}\n  onBeforeClose={() => true}\n  onResizeStart={fn()}\n  onResize={fn()}\n  onResizeStop={fn()}\n  onPopoutChange={fn()}\n  closeOnBackdropClick\n  scoped={false}\n/>;",
+          "snippet": "const Loading = () => <LoadingDialogDemo\n  title=\"데이터 로딩 중\"\n  width={420}\n  height={240}\n  minWidth={240}\n  minHeight={160}\n  resizable={false}\n  hasBackdrop={false}\n  loading\n  allowPopout\n  showPopoutHeader={false}\n  noTitle={false}\n  usePortal={false}\n  onClose={fn()}\n  onBeforeClose={() => true}\n  onResizeStart={fn()}\n  onResize={fn()}\n  onResizeStop={fn()}\n  onPopoutChange={fn()}\n  closeOnBackdropClick\n  scoped={false}\n/>;",
           "template": [
             "const Loading = () => <LoadingDialogDemo",
             {
@@ -550,6 +571,12 @@
             },
             {
               "kind": "attr",
+              "arg": "showPopoutHeader",
+              "text": "\n  showPopoutHeader={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
               "arg": "noTitle",
               "text": "\n  noTitle={false}",
               "space": "\n  "
@@ -621,6 +648,7 @@
                 "hasBackdrop",
                 "loading",
                 "allowPopout",
+                "showPopoutHeader",
                 "noTitle",
                 "usePortal",
                 "onClose",
@@ -650,7 +678,7 @@
         "components-dialog--controlled-popout": {
           "id": "components-dialog--controlled-popout",
           "name": "Controlled Popout",
-          "snippet": "const ControlledPopout = () => <ControlledPopoutDemo\n  title=\"제어형 다이얼로그\"\n  width={460}\n  height={280}\n  minWidth={240}\n  minHeight={160}\n  resizable={false}\n  hasBackdrop={false}\n  loading={false}\n  allowPopout\n  noTitle={false}\n  usePortal={false}\n  onClose={fn()}\n  onBeforeClose={() => true}\n  onResizeStart={fn()}\n  onResize={fn()}\n  onResizeStop={fn()}\n  onPopoutChange={fn()}\n  closeOnBackdropClick\n  scoped={false}\n/>;",
+          "snippet": "const ControlledPopout = () => <ControlledPopoutDemo\n  title=\"제어형 다이얼로그\"\n  width={460}\n  height={280}\n  minWidth={240}\n  minHeight={160}\n  resizable={false}\n  hasBackdrop={false}\n  loading={false}\n  allowPopout\n  showPopoutHeader={false}\n  noTitle={false}\n  usePortal={false}\n  onClose={fn()}\n  onBeforeClose={() => true}\n  onResizeStart={fn()}\n  onResize={fn()}\n  onResizeStop={fn()}\n  onPopoutChange={fn()}\n  closeOnBackdropClick\n  scoped={false}\n/>;",
           "template": [
             "const ControlledPopout = () => <ControlledPopoutDemo",
             {
@@ -709,6 +737,12 @@
             },
             {
               "kind": "attr",
+              "arg": "showPopoutHeader",
+              "text": "\n  showPopoutHeader={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
               "arg": "noTitle",
               "text": "\n  noTitle={false}",
               "space": "\n  "
@@ -780,6 +814,7 @@
                 "hasBackdrop",
                 "loading",
                 "allowPopout",
+                "showPopoutHeader",
                 "noTitle",
                 "usePortal",
                 "onClose",
@@ -828,6 +863,164 @@
           "snippet": "const ContainerPortalScoped = () => <ContainerPortalScopedDemo />;",
           "template": [
             "const ContainerPortalScoped = () => <ContainerPortalScopedDemo />;"
+          ]
+        },
+        "components-dialog--popout-with-header": {
+          "id": "components-dialog--popout-with-header",
+          "name": "Popout With Header",
+          "snippet": "const PopoutWithHeader = () => <PopoutWithHeaderDemo\n  title=\"팝아웃 헤더 다이얼로그\"\n  width={460}\n  height={280}\n  minWidth={240}\n  minHeight={160}\n  resizable={false}\n  hasBackdrop={false}\n  loading={false}\n  allowPopout\n  showPopoutHeader\n  noTitle={false}\n  usePortal={false}\n  onClose={fn()}\n  onBeforeClose={() => true}\n  onResizeStart={fn()}\n  onResize={fn()}\n  onResizeStop={fn()}\n  onPopoutChange={fn()}\n  closeOnBackdropClick\n  scoped={false}\n/>;",
+          "template": [
+            "const PopoutWithHeader = () => <PopoutWithHeaderDemo",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n  title=\"팝아웃 헤더 다이얼로그\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n  width={460}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n  height={280}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "minWidth",
+              "text": "\n  minWidth={240}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "minHeight",
+              "text": "\n  minHeight={160}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "resizable",
+              "text": "\n  resizable={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "hasBackdrop",
+              "text": "\n  hasBackdrop={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": "\n  loading={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "allowPopout",
+              "text": "\n  allowPopout",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "showPopoutHeader",
+              "text": "\n  showPopoutHeader",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "noTitle",
+              "text": "\n  noTitle={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "usePortal",
+              "text": "\n  usePortal={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": "\n  onClose={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onBeforeClose",
+              "text": "\n  onBeforeClose={() => true}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onResizeStart",
+              "text": "\n  onResizeStart={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onResize",
+              "text": "\n  onResize={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onResizeStop",
+              "text": "\n  onResizeStop={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPopoutChange",
+              "text": "\n  onPopoutChange={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "closeOnBackdropClick",
+              "text": "\n  closeOnBackdropClick",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "scoped",
+              "text": "\n  scoped={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "width",
+                "height",
+                "minWidth",
+                "minHeight",
+                "resizable",
+                "hasBackdrop",
+                "loading",
+                "allowPopout",
+                "showPopoutHeader",
+                "noTitle",
+                "usePortal",
+                "onClose",
+                "onBeforeClose",
+                "onResizeStart",
+                "onResize",
+                "onResizeStop",
+                "onPopoutChange",
+                "closeOnBackdropClick",
+                "scoped"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
           ]
         }
       }

@@ -86,6 +86,36 @@
               }
             ]
           },
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"primary\" | \"destructive\"",
+              "value": [
+                {
+                  "value": "\"primary\""
+                },
+                {
+                  "value": "\"destructive\""
+                }
+              ]
+            },
+            "description": "강조 색상 변형 ('primary' | 'destructive')",
+            "defaultValue": {
+              "value": "'primary'"
+            },
+            "parent": {
+              "name": "AlertDialogProps",
+              "fileName": "src/components/AlertDialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AlertDialogProps",
+                "fileName": "src/components/AlertDialog.tsx"
+              }
+            ]
+          },
           "title": {
             "name": "title",
             "required": true,
@@ -453,6 +483,27 @@
             },
             "defaultValue": {
               "summary": "'OK'"
+            }
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "description": "강조 색상 변형 ('primary' | 'destructive')",
+          "type": {
+            "required": false,
+            "raw": "\"primary\" | \"destructive\"",
+            "name": "enum",
+            "value": [
+              "primary",
+              "destructive"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"primary\" | \"destructive\""
+            },
+            "defaultValue": {
+              "summary": "'primary'"
             }
           }
         },

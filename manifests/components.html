@@ -620,7 +620,7 @@
 <header>
   <div class="wrap">
     <h1>Manifest Debugger</h1>
-    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><a class="filter-pill err" data-k="errors" href="#filter-errors">3/49 API errors</a><a class="filter-pill info" data-k="infos" href="#filter-infos">48/49 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">2/49 without API description</a><span class="filter-pill ok" aria-disabled="true">262 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">13/262 incomplete snippets</a></div>
+    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><a class="filter-pill err" data-k="errors" href="#filter-errors">3/49 API errors</a><a class="filter-pill info" data-k="infos" href="#filter-infos">48/49 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">2/49 without API description</a><span class="filter-pill ok" aria-disabled="true">264 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">13/264 incomplete snippets</a></div>
   </div>
 </header>
 <main>
@@ -889,9 +889,9 @@ variant?: &quot;info&quot; | &quot;success&quot; | &quot;warning&quot; | &quot;d
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> AlertDialog</h2>
       <div class="badges">
-        <label for="c-1-components-alertdialog-props" class="badge ok as-toggle">19 prop types</label>
+        <label for="c-1-components-alertdialog-props" class="badge ok as-toggle">20 prop types</label>
         <label for="c-1-components-alertdialog-info" class="badge info as-toggle">1 info</label>
-        <label for="c-1-components-alertdialog-stories" class="badge ok as-toggle">7 stories</label>
+        <label for="c-1-components-alertdialog-stories" class="badge ok as-toggle">8 stories</label>
         
         
       </div>
@@ -925,7 +925,7 @@ variant?: &quot;info&quot; | &quot;success&quot; | &quot;warning&quot; | &quot;d
           <div class="note ok">
             <div class="row">
               <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
-              <span class="badge ok">19 prop types</span>
+              <span class="badge ok">20 prop types</span>
             </div>
             <pre><code>Component: src/components/AlertDialog.tsx::AlertDialog</code></pre>
             <pre><code>Props:</code></pre>
@@ -1014,6 +1014,11 @@ title: string
 type?: &quot;OK&quot; | &quot;YESNO&quot; | &quot;OKCANCEL&quot; | &quot;YESNOCANCEL&quot; = &#39;OK&#39;
 
 /**
+ * 강조 색상 변형 (&#39;primary&#39; | &#39;destructive&#39;)
+ */
+variant?: &quot;primary&quot; | &quot;destructive&quot; = &#39;primary&#39;
+
+/**
  * 다이얼로그 너비 (px, 기본값: 360)
  */
 width?: number = 360</code></pre>
@@ -1042,12 +1047,13 @@ import { fn } from 'storybook/test';</code></pre>
               
               <pre><code>const Default = () =&gt; &lt;div className={PREVIEW_FRAME_CLASSES}&gt;
   &lt;div className=&quot;p-4 font-sans text-xs text-muted-foreground&quot;&gt;
-    컨트롤 패널에서 type, width, height, closeOnBackdropClick 옵션을 변경할
-    수 있습니다.
+    컨트롤 패널에서 type, variant, width, height, closeOnBackdropClick
+    옵션을 변경할 수 있습니다.
   &lt;/div&gt;
   &lt;AlertDialog
     open
     type=&quot;OKCANCEL&quot;
+    variant=&quot;primary&quot;
     title=&quot;레이어 삭제 확인&quot;
     message=&quot;선택한 벡터 레이어를 작업공간에서 제거하시겠습니까?&quot;
     width={360}
@@ -1058,6 +1064,33 @@ import { fn } from 'storybook/test';</code></pre>
     onOK={fn()}
     onCancel={fn()}
     onClose={fn()}
+  /&gt;
+&lt;/div&gt;;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Destructive</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Destructive = () =&gt; &lt;div className={PREVIEW_FRAME_CLASSES}&gt;
+  &lt;AlertDialog
+    open
+    type=&quot;OKCANCEL&quot;
+    variant=&quot;destructive&quot;
+    title=&quot;영구 삭제 확인&quot;
+    message=&quot;선택한 항목을 영구 삭제합니다. 이 작업은 되돌릴 수 없습니다.&quot;
+    width={360}
+    height={160}
+    closeOnEscape
+    closeOnBackdropClick={false}
+    scoped
+    onOK={fn()}
+    onCancel={fn()}
+    onClose={fn()}
+    okText=&quot;삭제&quot;
   /&gt;
 &lt;/div&gt;;</code></pre>
               
@@ -1537,7 +1570,7 @@ size?: &quot;lg&quot; | &quot;md&quot; | &quot;sm&quot; | null | undefined = &#3
  */
 style?: CSSProperties | ((state: ButtonState) =&gt; CSSProperties | undefined) | undefined
 
-variant?: &quot;destructive&quot; | &quot;secondary&quot; | &quot;primary&quot; | &quot;outline-primary&quot; | &quot;outline-secondary&quot; | &quot;outline-destructive&quot; | &quot;ghost&quot; | null | undefined = &#39;primary&#39;</code></pre>
+variant?: &quot;destructive&quot; | &quot;primary&quot; | &quot;secondary&quot; | &quot;outline-primary&quot; | &quot;outline-secondary&quot; | &quot;outline-destructive&quot; | &quot;ghost&quot; | null | undefined = &#39;primary&#39;</code></pre>
           </div>
         </div>
     
@@ -2370,7 +2403,7 @@ label?: string = &#39;로딩 중...&#39;
 
 size?: &quot;lg&quot; | &quot;md&quot; | &quot;sm&quot; | null | undefined = &#39;md&#39;
 
-variant?: &quot;destructive&quot; | &quot;secondary&quot; | &quot;primary&quot; | null | undefined = &#39;primary&#39;</code></pre>
+variant?: &quot;destructive&quot; | &quot;primary&quot; | &quot;secondary&quot; | null | undefined = &#39;primary&#39;</code></pre>
           </div>
         </div>
     
@@ -6214,9 +6247,9 @@ import { Loader2 } from 'lucide-react';</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Dialog</h2>
       <div class="badges">
-        <label for="c-16-components-dialog-props" class="badge ok as-toggle">26 prop types</label>
+        <label for="c-16-components-dialog-props" class="badge ok as-toggle">27 prop types</label>
         <label for="c-16-components-dialog-info" class="badge info as-toggle">1 info</label>
-        <label for="c-16-components-dialog-stories" class="badge ok as-toggle">11 stories</label>
+        <label for="c-16-components-dialog-stories" class="badge ok as-toggle">12 stories</label>
         
         
       </div>
@@ -6250,7 +6283,7 @@ import { Loader2 } from 'lucide-react';</code></pre>
           <div class="note ok">
             <div class="row">
               <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
-              <span class="badge ok">26 prop types</span>
+              <span class="badge ok">27 prop types</span>
             </div>
             <pre><code>Component: src/components/Dialog.tsx::Dialog</code></pre>
             <pre><code>Props:</code></pre>
@@ -6343,6 +6376,11 @@ resizeHandleClasses?: HandleClassName
  */
 scoped?: boolean = false
 
+/**
+ * 팝아웃 새 창 내부에 제목 표시줄(제목, 본 창으로 복귀, 닫기) 표시 여부
+ */
+showPopoutHeader?: boolean = false
+
 title?: string = &#39;대화상자&#39;
 
 /**
@@ -6389,6 +6427,7 @@ import { fn } from 'storybook/test';</code></pre>
   hasBackdrop={false}
   loading={false}
   allowPopout
+  showPopoutHeader={false}
   noTitle={false}
   usePortal={false}
   onClose={fn()}
@@ -6419,6 +6458,7 @@ import { fn } from 'storybook/test';</code></pre>
   hasBackdrop={false}
   loading={false}
   allowPopout
+  showPopoutHeader={false}
   noTitle={false}
   usePortal={false}
   onClose={fn()}
@@ -6451,6 +6491,7 @@ import { fn } from 'storybook/test';</code></pre>
   hasBackdrop
   loading={false}
   allowPopout
+  showPopoutHeader={false}
   noTitle={false}
   usePortal={false}
   onClose={fn()}
@@ -6509,6 +6550,7 @@ import { fn } from 'storybook/test';</code></pre>
   hasBackdrop={false}
   loading
   allowPopout
+  showPopoutHeader={false}
   noTitle={false}
   usePortal={false}
   onClose={fn()}
@@ -6549,6 +6591,7 @@ import { fn } from 'storybook/test';</code></pre>
   hasBackdrop={false}
   loading={false}
   allowPopout
+  showPopoutHeader={false}
   noTitle={false}
   usePortal={false}
   onClose={fn()}
@@ -6643,6 +6686,37 @@ import { fn } from 'storybook/test';</code></pre>
               
               
               <pre><code>const ContainerPortalScoped = () =&gt; &lt;ContainerPortalScopedDemo /&gt;;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Popout With Header</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const PopoutWithHeader = () =&gt; &lt;PopoutWithHeaderDemo
+  title=&quot;팝아웃 헤더 다이얼로그&quot;
+  width={460}
+  height={280}
+  minWidth={240}
+  minHeight={160}
+  resizable={false}
+  hasBackdrop={false}
+  loading={false}
+  allowPopout
+  showPopoutHeader
+  noTitle={false}
+  usePortal={false}
+  onClose={fn()}
+  onBeforeClose={() =&gt; true}
+  onResizeStart={fn()}
+  onResize={fn()}
+  onResizeStop={fn()}
+  onPopoutChange={fn()}
+  closeOnBackdropClick
+  scoped={false}
+/&gt;;</code></pre>
               
             </div>
         </div>
@@ -10898,7 +10972,7 @@ progress?: number = 0
 
 size?: &quot;lg&quot; | &quot;md&quot; | &quot;sm&quot; | null | undefined = &#39;md&#39;
 
-variant?: &quot;destructive&quot; | &quot;secondary&quot; | &quot;primary&quot; | null | undefined = &#39;primary&#39;</code></pre>
+variant?: &quot;destructive&quot; | &quot;primary&quot; | &quot;secondary&quot; | null | undefined = &#39;primary&#39;</code></pre>
           </div>
         </div>
     
@@ -13762,7 +13836,7 @@ thumbCollisionBehavior?: &quot;push&quot; | &quot;swap&quot; | &quot;none&quot; 
 
 value?: number
 
-variant?: &quot;destructive&quot; | &quot;secondary&quot; | &quot;primary&quot; | null | undefined = &#39;primary&#39;</code></pre>
+variant?: &quot;destructive&quot; | &quot;primary&quot; | &quot;secondary&quot; | null | undefined = &#39;primary&#39;</code></pre>
           </div>
         </div>
     

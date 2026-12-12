@@ -67,7 +67,7 @@
             "name": "variant",
             "required": false,
             "type": {
-              "name": "\"destructive\" | \"secondary\" | \"primary\" | null | undefined"
+              "name": "\"destructive\" | \"primary\" | \"secondary\" | null | undefined"
             },
             "description": "",
             "defaultValue": {
@@ -132,11 +132,11 @@
           "type": {
             "required": false,
             "name": "other",
-            "value": "\"destructive\" | \"secondary\" | \"primary\" | null | undefined"
+            "value": "\"destructive\" | \"primary\" | \"secondary\" | null | undefined"
           },
           "table": {
             "type": {
-              "summary": "\"destructive\" | \"secondary\" | \"primary\" | null | undefined"
+              "summary": "\"destructive\" | \"primary\" | \"secondary\" | null | undefined"
             },
             "defaultValue": {
               "summary": "'primary'"
