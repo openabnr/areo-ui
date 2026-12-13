@@ -95,6 +95,27 @@
               }
             ]
           },
+          "readOnly": {
+            "name": "readOnly",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "읽기 전용 여부 (탐색 및 펼침/접힘은 허용하되 선택/체크 변경 차단)",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "TreeProps",
+              "fileName": "src/components/Tree.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TreeProps",
+                "fileName": "src/components/Tree.tsx"
+              }
+            ]
+          },
           "selectedId": {
             "name": "selectedId",
             "required": false,
@@ -509,6 +530,22 @@
             },
             "defaultValue": {
               "summary": "'default'"
+            }
+          }
+        },
+        "readOnly": {
+          "name": "readOnly",
+          "description": "읽기 전용 여부 (탐색 및 펼침/접힘은 허용하되 선택/체크 변경 차단)",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
             }
           }
         },

@@ -550,6 +550,93 @@
                 "fileName": "src/components/Dialog.tsx"
               }
             ]
+          },
+          "ownerWindow": {
+            "name": "ownerWindow",
+            "required": false,
+            "type": {
+              "name": "Window | null | undefined"
+            },
+            "description": "팝아웃 새 창이 종속될 부모 팝업 창 (미지정 시 메인 창 종속)",
+            "defaultValue": null,
+            "parent": {
+              "name": "DialogProps",
+              "fileName": "src/components/Dialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DialogProps",
+                "fileName": "src/components/Dialog.tsx"
+              }
+            ]
+          },
+          "onOwnerRelease": {
+            "name": "onOwnerRelease",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "부모 팝업 창이 popin 복귀하여 메인 창 종속으로 전환될 때 호출",
+            "defaultValue": null,
+            "parent": {
+              "name": "DialogProps",
+              "fileName": "src/components/Dialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DialogProps",
+                "fileName": "src/components/Dialog.tsx"
+              }
+            ]
+          },
+          "popoutWindowCloseBehavior": {
+            "name": "popoutWindowCloseBehavior",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"popin\" | \"close\"",
+              "value": [
+                {
+                  "value": "\"popin\""
+                },
+                {
+                  "value": "\"close\""
+                }
+              ]
+            },
+            "description": "팝아웃 새 창을 닫았을 때 동작 ('popin': 본 창 복귀, 'close': 대화상자 닫기)",
+            "defaultValue": {
+              "value": "'popin'"
+            },
+            "parent": {
+              "name": "DialogProps",
+              "fileName": "src/components/Dialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DialogProps",
+                "fileName": "src/components/Dialog.tsx"
+              }
+            ]
+          },
+          "onPopoutBlock": {
+            "name": "onPopoutBlock",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "브라우저 팝업 차단으로 새 창 열기에 실패했을 때 호출",
+            "defaultValue": null,
+            "parent": {
+              "name": "DialogProps",
+              "fileName": "src/components/Dialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DialogProps",
+                "fileName": "src/components/Dialog.tsx"
+              }
+            ]
           }
         }
       },
@@ -954,6 +1041,69 @@
           "table": {
             "type": {
               "summary": "string"
+            }
+          }
+        },
+        "ownerWindow": {
+          "name": "ownerWindow",
+          "description": "팝아웃 새 창이 종속될 부모 팝업 창 (미지정 시 메인 창 종속)",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Window | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Window | null | undefined"
+            }
+          }
+        },
+        "onOwnerRelease": {
+          "name": "onOwnerRelease",
+          "description": "부모 팝업 창이 popin 복귀하여 메인 창 종속으로 전환될 때 호출",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "popoutWindowCloseBehavior": {
+          "name": "popoutWindowCloseBehavior",
+          "description": "팝아웃 새 창을 닫았을 때 동작 ('popin': 본 창 복귀, 'close': 대화상자 닫기)",
+          "type": {
+            "required": false,
+            "raw": "\"popin\" | \"close\"",
+            "name": "enum",
+            "value": [
+              "popin",
+              "close"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"popin\" | \"close\""
+            },
+            "defaultValue": {
+              "summary": "'popin'"
+            }
+          }
+        },
+        "onPopoutBlock": {
+          "name": "onPopoutBlock",
+          "description": "브라우저 팝업 차단으로 새 창 열기에 실패했을 때 호출",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
             }
           }
         }

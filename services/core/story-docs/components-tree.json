@@ -9,7 +9,7 @@
         "components-tree--default": {
           "id": "components-tree--default",
           "name": "Default",
-          "snippet": "const Default = () => <div className={`w-80 ${CARD_BOX_CLASSES}`}>\n  <Tree\n    size=\"md\"\n    variant=\"default\"\n    searchDebounceMs={180}\n    filterOnSearch\n    indentSize={16}\n    showIndentGuides\n    onSelectedIdChange={fn()}\n    onCheckedIdsChange={fn()}\n    onExpandedIdsChange={fn()}\n    onItemClick={fn()}\n    defaultExpandedIds={['gis-workspace', 'vector-layers']}\n  >\n    {SAMPLE_TREE_DATA.map(node =>\n      renderSampleTreeItem(node, { showIcons: true }),\n    )}\n  </Tree>\n</div>;",
+          "snippet": "const Default = () => <div className={`w-80 ${CARD_BOX_CLASSES}`}>\n  <Tree\n    size=\"md\"\n    variant=\"default\"\n    readOnly={false}\n    searchDebounceMs={180}\n    filterOnSearch\n    indentSize={16}\n    showIndentGuides\n    onSelectedIdChange={fn()}\n    onCheckedIdsChange={fn()}\n    onExpandedIdsChange={fn()}\n    onItemClick={fn()}\n    defaultExpandedIds={['gis-workspace', 'vector-layers']}\n  >\n    {SAMPLE_TREE_DATA.map(node =>\n      renderSampleTreeItem(node, { showIcons: true }),\n    )}\n  </Tree>\n</div>;",
           "template": [
             "const Default = () => <div className={`w-80 ${CARD_BOX_CLASSES}`}>\n  <Tree",
             {
@@ -22,6 +22,12 @@
               "kind": "attr",
               "arg": "variant",
               "text": "\n    variant=\"default\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "readOnly",
+              "text": "\n    readOnly={false}",
               "space": "\n    "
             },
             {
@@ -84,6 +90,7 @@
               "except": [
                 "size",
                 "variant",
+                "readOnly",
                 "searchDebounceMs",
                 "filterOnSearch",
                 "indentSize",
@@ -164,6 +171,14 @@
           "snippet": "const LeadingSlot = () => <LeadingSlotDemo />;",
           "template": [
             "const LeadingSlot = () => <LeadingSlotDemo />;"
+          ]
+        },
+        "components-tree--read-only": {
+          "id": "components-tree--read-only",
+          "name": "Read Only",
+          "snippet": "const ReadOnly = () => <ReadOnlyTreeDemo />;",
+          "template": [
+            "const ReadOnly = () => <ReadOnlyTreeDemo />;"
           ]
         }
       }

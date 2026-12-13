@@ -620,7 +620,7 @@
 <header>
   <div class="wrap">
     <h1>Manifest Debugger</h1>
-    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><a class="filter-pill err" data-k="errors" href="#filter-errors">3/49 API errors</a><a class="filter-pill info" data-k="infos" href="#filter-infos">48/49 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">2/49 without API description</a><span class="filter-pill ok" aria-disabled="true">264 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">13/264 incomplete snippets</a></div>
+    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><a class="filter-pill err" data-k="errors" href="#filter-errors">3/49 API errors</a><a class="filter-pill info" data-k="infos" href="#filter-infos">48/49 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">2/49 without API description</a><span class="filter-pill ok" aria-disabled="true">265 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">13/265 incomplete snippets</a></div>
   </div>
 </header>
 <main>
@@ -6247,7 +6247,7 @@ import { Loader2 } from 'lucide-react';</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Dialog</h2>
       <div class="badges">
-        <label for="c-16-components-dialog-props" class="badge ok as-toggle">27 prop types</label>
+        <label for="c-16-components-dialog-props" class="badge ok as-toggle">31 prop types</label>
         <label for="c-16-components-dialog-info" class="badge info as-toggle">1 info</label>
         <label for="c-16-components-dialog-stories" class="badge ok as-toggle">12 stories</label>
         
@@ -6283,7 +6283,7 @@ import { Loader2 } from 'lucide-react';</code></pre>
           <div class="note ok">
             <div class="row">
               <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
-              <span class="badge ok">27 prop types</span>
+              <span class="badge ok">31 prop types</span>
             </div>
             <pre><code>Component: src/components/Dialog.tsx::Dialog</code></pre>
             <pre><code>Props:</code></pre>
@@ -6351,6 +6351,16 @@ onBeforeClose?: () =&gt; boolean
 onClose?: (closeState: DialogCloseState) =&gt; void
 
 /**
+ * 부모 팝업 창이 popin 복귀하여 메인 창 종속으로 전환될 때 호출
+ */
+onOwnerRelease?: () =&gt; void
+
+/**
+ * 브라우저 팝업 차단으로 새 창 열기에 실패했을 때 호출
+ */
+onPopoutBlock?: () =&gt; void
+
+/**
  * 팝아웃 창 분리/복귀 상태 변경 시 호출되는 콜백
  */
 onPopoutChange?: (popped: boolean) =&gt; void
@@ -6360,6 +6370,16 @@ onResize?: (width: number, height: number) =&gt; void
 onResizeStart?: () =&gt; void
 
 onResizeStop?: (width: number, height: number) =&gt; void
+
+/**
+ * 팝아웃 새 창이 종속될 부모 팝업 창 (미지정 시 메인 창 종속)
+ */
+ownerWindow?: Window | null | undefined
+
+/**
+ * 팝아웃 새 창을 닫았을 때 동작 (&#39;popin&#39;: 본 창 복귀, &#39;close&#39;: 대화상자 닫기)
+ */
+popoutWindowCloseBehavior?: &quot;popin&quot; | &quot;close&quot; = &#39;popin&#39;
 
 /**
  * 드래그를 통한 다이얼로그 크기 조절 허용 여부
@@ -16681,9 +16701,9 @@ import { Tooltip as TooltipPrimitive } from '@base-ui/react/tooltip';</code></pr
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Tree</h2>
       <div class="badges">
-        <label for="c-46-components-tree-props" class="badge ok as-toggle">20 prop types</label>
+        <label for="c-46-components-tree-props" class="badge ok as-toggle">21 prop types</label>
         <label for="c-46-components-tree-info" class="badge info as-toggle">1 info</label>
-        <label for="c-46-components-tree-stories" class="badge ok as-toggle">9 stories</label>
+        <label for="c-46-components-tree-stories" class="badge ok as-toggle">10 stories</label>
         
         
       </div>
@@ -16717,7 +16737,7 @@ import { Tooltip as TooltipPrimitive } from '@base-ui/react/tooltip';</code></pr
           <div class="note ok">
             <div class="row">
               <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
-              <span class="badge ok">20 prop types</span>
+              <span class="badge ok">21 prop types</span>
             </div>
             <pre><code>Component: src/components/Tree.tsx::Tree</code></pre>
             <pre><code>Props:</code></pre>
@@ -16786,6 +16806,11 @@ onItemClick?: (itemId: string) =&gt; void
  */
 onSelectedIdChange?: (itemId: string) =&gt; void
 
+/**
+ * 읽기 전용 여부 (탐색 및 펼침/접힘은 허용하되 선택/체크 변경 차단)
+ */
+readOnly?: boolean = false
+
 ref?: Ref&lt;TreeHandle&gt; | undefined
 
 /**
@@ -16843,6 +16868,7 @@ import { fn } from 'storybook/test';</code></pre>
   &lt;Tree
     size=&quot;md&quot;
     variant=&quot;default&quot;
+    readOnly={false}
     searchDebounceMs={180}
     filterOnSearch
     indentSize={16}
@@ -17032,6 +17058,16 @@ import { fn } from 'storybook/test';</code></pre>
               
               
               <pre><code>const LeadingSlot = () =&gt; &lt;LeadingSlotDemo /&gt;;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Read Only</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const ReadOnly = () =&gt; &lt;ReadOnlyTreeDemo /&gt;;</code></pre>
               
             </div>
         </div>
