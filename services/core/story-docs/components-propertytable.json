@@ -4,7 +4,7 @@
       "id": "components-propertytable",
       "name": "PropertyTable",
       "path": "./src/components/PropertyTable.stories.tsx",
-      "import": "import { Checkbox, PropertyTable, TextField } from '@openabnr/areo-ui';\nimport { fn } from 'storybook/test';",
+      "import": "import { Checkbox, Combobox, PropertyTable, SimpleSelect, TextField } from '@openabnr/areo-ui';\nimport { fn } from 'storybook/test';",
       "stories": {
         "components-propertytable--default": {
           "id": "components-propertytable--default",

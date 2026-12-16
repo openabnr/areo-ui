@@ -14,7 +14,7 @@
             "name": "headers",
             "required": true,
             "type": {
-              "name": "PropTableHeader[]",
+              "name": "readonly PropTableHeader[]",
               "element": {
                 "name": "PropTableHeader"
               }
@@ -289,7 +289,7 @@
           "description": "테이블 헤더 컬럼 정의 배열",
           "type": {
             "required": true,
-            "raw": "PropTableHeader[]",
+            "raw": "readonly PropTableHeader[]",
             "name": "array",
             "value": {
               "name": "other",
@@ -298,7 +298,7 @@
           },
           "table": {
             "type": {
-              "summary": "PropTableHeader[]"
+              "summary": "readonly PropTableHeader[]"
             }
           }
         },

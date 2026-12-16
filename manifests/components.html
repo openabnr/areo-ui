@@ -620,13 +620,13 @@
 <header>
   <div class="wrap">
     <h1>Manifest Debugger</h1>
-    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><a class="filter-pill err" data-k="errors" href="#filter-errors">3/49 API errors</a><a class="filter-pill info" data-k="infos" href="#filter-infos">48/49 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">2/49 without API description</a><span class="filter-pill ok" aria-disabled="true">265 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">13/265 incomplete snippets</a></div>
+    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><a class="filter-pill err" data-k="errors" href="#filter-errors">3/49 API errors</a><a class="filter-pill info" data-k="infos" href="#filter-infos">48/49 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">2/49 without API description</a><span class="filter-pill ok" aria-disabled="true">270 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">15/270 incomplete snippets</a></div>
   </div>
 </header>
 <main>
   <div class="wrap">
     <div class="note ok" style="margin-bottom: 16px;">
-              Using <code>react-component-meta</code>. Generation took <strong>0.0s</strong>.
+              Using <code>react-component-meta</code>. Generation took <strong>0.2s</strong>.
             </div>
     <h2 class="section-title">Components</h2>
     <div class="grid" role="list">
@@ -3357,9 +3357,9 @@ import { fn } from 'storybook/test';</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Combobox</h2>
       <div class="badges">
-        <label for="c-11-components-combobox-props" class="badge ok as-toggle">40 prop types</label>
+        <label for="c-11-components-combobox-props" class="badge ok as-toggle">41 prop types</label>
         <label for="c-11-components-combobox-info" class="badge info as-toggle">1 info</label>
-        <label for="c-11-components-combobox-stories" class="badge ok as-toggle">7 stories</label>
+        <label for="c-11-components-combobox-stories" class="badge ok as-toggle">8 stories</label>
         
         
       </div>
@@ -3393,7 +3393,7 @@ import { fn } from 'storybook/test';</code></pre>
           <div class="note ok">
             <div class="row">
               <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
-              <span class="badge ok">40 prop types</span>
+              <span class="badge ok">41 prop types</span>
             </div>
             <pre><code>Component: src/components/Combobox.tsx::Combobox</code></pre>
             <pre><code>Props:</code></pre>
@@ -3474,6 +3474,11 @@ inline?: boolean = false
  * A ref to the hidden input element.
  */
 inputRef?: Ref&lt;HTMLInputElement&gt; | undefined
+
+/**
+ * 입력값 유효성 검증 실패(에러) 상태 표시 여부
+ */
+invalid?: boolean = false
 
 /**
  * Custom comparison logic used to determine if a combobox item value matches the current selected value. Useful when item values are objects without matching referentially.
@@ -3596,7 +3601,7 @@ value?: string | null | undefined
  */
 valueOnly?: boolean = false
 
-variant?: &quot;default&quot; | &quot;ghost&quot; = &#39;default&#39;
+variant?: &quot;default&quot; | &quot;ghost&quot; | &quot;outline-ghost&quot; = &#39;default&#39;
 
 /**
  * Whether the items are being externally virtualized.
@@ -3639,6 +3644,7 @@ import { fn } from 'storybook/test';</code></pre>
   placeholder=&quot;선택 또는 입력...&quot;
   size=&quot;md&quot;
   variant=&quot;default&quot;
+  invalid={false}
   labelOnly={false}
   valueOnly={false}
   autoHighlight
@@ -3671,6 +3677,7 @@ import { fn } from 'storybook/test';</code></pre>
   placeholder=&quot;선택 또는 입력...&quot;
   size=&quot;md&quot;
   variant=&quot;default&quot;
+  invalid={false}
   labelOnly
   valueOnly={false}
   autoHighlight
@@ -3703,6 +3710,7 @@ import { fn } from 'storybook/test';</code></pre>
   placeholder=&quot;선택 또는 입력...&quot;
   size=&quot;md&quot;
   variant=&quot;default&quot;
+  invalid={false}
   labelOnly={false}
   valueOnly
   autoHighlight
@@ -3735,6 +3743,7 @@ import { fn } from 'storybook/test';</code></pre>
   placeholder=&quot;선택 또는 입력...&quot;
   size=&quot;md&quot;
   variant=&quot;default&quot;
+  invalid={false}
   labelOnly={false}
   valueOnly={false}
   autoHighlight
@@ -3767,6 +3776,7 @@ import { fn } from 'storybook/test';</code></pre>
   placeholder=&quot;선택 또는 입력...&quot;
   size=&quot;md&quot;
   variant=&quot;default&quot;
+  invalid={false}
   labelOnly={false}
   valueOnly={false}
   autoHighlight
@@ -3800,6 +3810,7 @@ import { fn } from 'storybook/test';</code></pre>
     placeholder=&quot;선택 또는 입력...&quot;
     size=&quot;md&quot;
     variant=&quot;default&quot;
+    invalid={false}
     labelOnly={false}
     valueOnly={false}
     autoHighlight
@@ -3838,6 +3849,7 @@ import { fn } from 'storybook/test';</code></pre>
       placeholder=&quot;선택 또는 입력...&quot;
       size=&quot;md&quot;
       variant=&quot;default&quot;
+      invalid={false}
       labelOnly={false}
       valueOnly={false}
       autoHighlight
@@ -3867,6 +3879,7 @@ import { fn } from 'storybook/test';</code></pre>
       placeholder=&quot;선택 또는 입력...&quot;
       size=&quot;md&quot;
       variant=&quot;default&quot;
+      invalid={false}
       labelOnly={false}
       valueOnly={false}
       autoHighlight
@@ -3879,6 +3892,39 @@ import { fn } from 'storybook/test';</code></pre>
     /&gt;
   &lt;/div&gt;
 &lt;/div&gt;;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Invalid</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Invalid = () =&gt; &lt;InvalidComboboxDemo
+  items={[
+    { value: &#39;EPSG:5179&#39;, label: &#39;Korea 2000 / Central Belt 2010&#39; },
+    { value: &#39;EPSG:4326&#39;, label: &#39;WGS 84 (GPS 위경도)&#39; },
+    { value: &#39;EPSG:3857&#39;, label: &#39;WGS 84 / Pseudo-Mercator (웹 지도)&#39; },
+    { value: &#39;EPSG:5181&#39;, label: &#39;Korea 2000 / Central Belt (Kakao)&#39; },
+    { value: &#39;EPSG:5186&#39;, label: &#39;Korea 2000 / East Belt (동부원점)&#39; },
+    { value: &#39;EPSG:5174&#39;, label: &#39;Bessel 1841 / Korea Central Belt (구 지적도)&#39; },
+    { value: &#39;EPSG:900913&#39;, label: &#39;Google Mercator (레거시)&#39;, readonly: true },
+    { value: &#39;EPSG:0000&#39;, label: &#39;숨겨진 좌표계&#39;, visible: false },
+  ]}
+  placeholder=&quot;선택 또는 입력...&quot;
+  size=&quot;md&quot;
+  variant=&quot;default&quot;
+  invalid={false}
+  labelOnly={false}
+  valueOnly={false}
+  autoHighlight
+  disabled={false}
+  readOnly={false}
+  emptyText=&quot;항목이 없습니다&quot;
+  onValueChange={fn()}
+  onEnterKeyDown={fn()}
+/&gt;;</code></pre>
               
             </div>
         </div>
@@ -5001,7 +5047,7 @@ style?: CSSProperties | ((state: MenuPopupState) =&gt; CSSProperties | undefined
       <div class="badges">
         <label for="c-13-components-datagrid-props" class="badge ok as-toggle">21 prop types</label>
         
-        <label for="c-13-components-datagrid-stories" class="badge ok as-toggle">6 stories · 6 incomplete</label>
+        <label for="c-13-components-datagrid-stories" class="badge ok as-toggle">8 stories · 8 incomplete</label>
         
         
       </div>
@@ -5661,6 +5707,26 @@ import { fn } from 'storybook/test';</code></pre>
               <pre><code>const EdgeBranchesAndSelectColumn = () =&gt; &lt;EdgeBranchesDemo /&gt;;</code></pre>
               <div class="snippet-warning">Incomplete snippet: `EPSG_5179`, `EPSG_4326` could not be resolved statically.</div>
             </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Cell Editing</span>
+                <span class="badge info">incomplete example</span>
+              </div>
+              
+              
+              <pre><code>const CellEditing = () =&gt; &lt;CellEditingDemo /&gt;;</code></pre>
+              <div class="snippet-warning">Incomplete snippet: `EPSG_5179`, `EPSG_4326` could not be resolved statically.</div>
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Double Click Only Editing</span>
+                <span class="badge info">incomplete example</span>
+              </div>
+              
+              
+              <pre><code>const DoubleClickOnlyEditing = () =&gt; &lt;DoubleClickOnlyEditingDemo /&gt;;</code></pre>
+              <div class="snippet-warning">Incomplete snippet: `EPSG_5179`, `EPSG_4326` could not be resolved statically.</div>
+            </div>
         </div>
     
     
@@ -5681,7 +5747,7 @@ import { fn } from 'storybook/test';</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> DateInput</h2>
       <div class="badges">
-        <label for="c-14-components-dateinput-props" class="badge ok as-toggle">21 prop types</label>
+        <label for="c-14-components-dateinput-props" class="badge ok as-toggle">22 prop types</label>
         <label for="c-14-components-dateinput-info" class="badge info as-toggle">1 info</label>
         <label for="c-14-components-dateinput-stories" class="badge ok as-toggle">6 stories</label>
         
@@ -5717,7 +5783,7 @@ import { fn } from 'storybook/test';</code></pre>
           <div class="note ok">
             <div class="row">
               <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
-              <span class="badge ok">21 prop types</span>
+              <span class="badge ok">22 prop types</span>
             </div>
             <pre><code>Component: src/components/DateInput.tsx::DateInput</code></pre>
             <pre><code>Props:</code></pre>
@@ -5747,6 +5813,11 @@ defaultValue?: string = &#39;&#39;
  * 허용할 입력 값 형식 (&#39;string&#39;: 일반 텍스트, &#39;integer&#39;: 정수, &#39;double&#39;: 실수)
  */
 inputType?: &quot;string&quot; | &quot;integer&quot; | &quot;double&quot;
+
+/**
+ * 입력값 유효성 검증 실패(에러) 상태 표시 여부
+ */
+invalid?: boolean
 
 /**
  * 최대 입력 가능 글자 수
@@ -11247,7 +11318,7 @@ content?: ReactNode | (() =&gt; ReactNode)
 /**
  * 테이블 헤더 컬럼 정의 배열
  */
-headers: PropTableHeader[]
+headers: readonly PropTableHeader[]
 
 /**
  * 헤더 영역에 적용할 인라인 스타일
@@ -11313,7 +11384,7 @@ visibleHeaders?: boolean = true</code></pre>
                 <div class="row">
                   <span class="ex-name">Imports</span>
                 </div>
-                <pre><code>import { Checkbox, PropertyTable, TextField } from '@openabnr/areo-ui';
+                <pre><code>import { Checkbox, Combobox, PropertyTable, SimpleSelect, TextField } from '@openabnr/areo-ui';
 import { fn } from 'storybook/test';</code></pre>
               </div>
           
@@ -13255,9 +13326,9 @@ import { LayersIcon, SettingsIcon, SlidersIcon } from 'lucide-react';</code></pr
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> SimpleSelect</h2>
       <div class="badges">
-        <label for="c-36-components-select-props" class="badge ok as-toggle">32 prop types</label>
+        <label for="c-36-components-select-props" class="badge ok as-toggle">33 prop types</label>
         <label for="c-36-components-select-info" class="badge info as-toggle">1 info</label>
-        <label for="c-36-components-select-stories" class="badge ok as-toggle">8 stories</label>
+        <label for="c-36-components-select-stories" class="badge ok as-toggle">9 stories</label>
         
         
       </div>
@@ -13291,7 +13362,7 @@ import { LayersIcon, SettingsIcon, SlidersIcon } from 'lucide-react';</code></pr
           <div class="note ok">
             <div class="row">
               <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
-              <span class="badge ok">32 prop types</span>
+              <span class="badge ok">33 prop types</span>
             </div>
             <pre><code>Component: src/components/Select.tsx::SimpleSelect</code></pre>
             <pre><code>Props:</code></pre>
@@ -13355,6 +13426,11 @@ id?: string
  * A ref to access the hidden input element.
  */
 inputRef?: Ref&lt;HTMLInputElement&gt; | undefined
+
+/**
+ * 입력값 유효성 검증 실패(에러) 상태 표시 여부
+ */
+invalid?: boolean = false
 
 /**
  * Custom comparison logic used to determine if a select item value matches the current selected value. Useful when item values are objects without matching referentially.
@@ -13436,7 +13512,7 @@ size?: &quot;sm&quot; | &quot;md&quot; | &quot;lg&quot; = &#39;md&#39;
 
 value?: string
 
-variant?: &quot;default&quot; | &quot;ghost&quot; = &#39;default&#39;
+variant?: &quot;default&quot; | &quot;ghost&quot; | &quot;outline-ghost&quot; = &#39;default&#39;
 
 /**
  * 선택 항목 우측에 실제 value 코드를 보조 텍스트로 함께 표시할지 여부
@@ -13477,6 +13553,7 @@ import { fn } from 'storybook/test';</code></pre>
   placeholder=&quot;좌표계를 선택하세요&quot;
   size=&quot;md&quot;
   variant=&quot;default&quot;
+  invalid={false}
   withValue
   disabled={false}
   readOnly={false}
@@ -13504,6 +13581,7 @@ import { fn } from 'storybook/test';</code></pre>
   placeholder=&quot;좌표계를 선택하세요&quot;
   size=&quot;md&quot;
   variant=&quot;default&quot;
+  invalid={false}
   withValue={false}
   disabled={false}
   readOnly={false}
@@ -13531,6 +13609,7 @@ import { fn } from 'storybook/test';</code></pre>
   placeholder=&quot;좌표계를 선택하세요&quot;
   size=&quot;md&quot;
   variant=&quot;default&quot;
+  invalid={false}
   withValue
   disabled={false}
   readOnly={false}
@@ -13558,6 +13637,7 @@ import { fn } from 'storybook/test';</code></pre>
   placeholder=&quot;좌표계를 선택하세요&quot;
   size=&quot;md&quot;
   variant=&quot;ghost&quot;
+  invalid={false}
   withValue
   disabled={false}
   readOnly={false}
@@ -13575,7 +13655,7 @@ import { fn } from 'storybook/test';</code></pre>
               
               <pre><code>const EmptyItems = () =&gt; &lt;div className=&quot;flex w-72 flex-col gap-2&quot;&gt;
   &lt;SimpleSelect
-    placeholder=&quot;좌표계를 선택하세요&quot; size=&quot;md&quot; variant=&quot;default&quot; withValue disabled={false} readOnly={false} onValueChange={fn()}
+    placeholder=&quot;좌표계를 선택하세요&quot; size=&quot;md&quot; variant=&quot;default&quot; invalid={false} withValue disabled={false} readOnly={false} onValueChange={fn()}
     items={[]}
     emptyItem=&quot;선택 가능한 레이어가 없습니다&quot;
   /&gt;
@@ -13606,6 +13686,7 @@ import { fn } from 'storybook/test';</code></pre>
       placeholder=&quot;좌표계를 선택하세요&quot;
       size=&quot;md&quot;
       variant=&quot;default&quot;
+      invalid={false}
       withValue
       readOnly={false}
       emptyItem=&quot;선택&quot;
@@ -13630,6 +13711,7 @@ import { fn } from 'storybook/test';</code></pre>
       placeholder=&quot;좌표계를 선택하세요&quot;
       size=&quot;md&quot;
       variant=&quot;default&quot;
+      invalid={false}
       withValue
       disabled={false}
       emptyItem=&quot;선택&quot;
@@ -13661,6 +13743,7 @@ import { fn } from 'storybook/test';</code></pre>
     placeholder=&quot;좌표계를 선택하세요&quot;
     size=&quot;md&quot;
     variant=&quot;default&quot;
+    invalid={false}
     withValue
     disabled={false}
     readOnly={false}
@@ -13679,6 +13762,34 @@ import { fn } from 'storybook/test';</code></pre>
               
               
               <pre><code>const CompoundPattern = () =&gt; &lt;CompoundPatternStory /&gt;;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Invalid</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Invalid = () =&gt; &lt;InvalidStory
+  items={[
+    { value: &#39;EPSG:5179&#39;, title: &#39;Korea 2000 / Central Belt 2010&#39; },
+    { value: &#39;EPSG:4326&#39;, title: &#39;WGS 84 (GPS 위경도)&#39; },
+    { value: &#39;EPSG:3857&#39;, title: &#39;WGS 84 / Pseudo-Mercator (웹 지도)&#39; },
+    { value: &#39;EPSG:5181&#39;, title: &#39;Korea 2000 / Central Belt (Kakao)&#39; },
+    { value: &#39;EPSG:5186&#39;, title: &#39;Korea 2000 / East Belt (동부원점)&#39; },
+    { value: &#39;EPSG:5174&#39;, title: &#39;Bessel 1841 / Korea Central Belt&#39; },
+  ]}
+  placeholder=&quot;좌표계를 선택하세요&quot;
+  size=&quot;md&quot;
+  variant=&quot;default&quot;
+  invalid={false}
+  withValue
+  disabled={false}
+  readOnly={false}
+  emptyItem=&quot;선택&quot;
+  onValueChange={fn()}
+/&gt;;</code></pre>
               
             </div>
         </div>
@@ -15411,9 +15522,9 @@ import { fn } from 'storybook/test';</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> TextField</h2>
       <div class="badges">
-        <label for="c-42-components-textfield-props" class="badge ok as-toggle">12 prop types</label>
+        <label for="c-42-components-textfield-props" class="badge ok as-toggle">13 prop types</label>
         <label for="c-42-components-textfield-info" class="badge info as-toggle">1 info</label>
-        <label for="c-42-components-textfield-stories" class="badge ok as-toggle">10 stories</label>
+        <label for="c-42-components-textfield-stories" class="badge ok as-toggle">11 stories</label>
         
         
       </div>
@@ -15447,7 +15558,7 @@ import { fn } from 'storybook/test';</code></pre>
           <div class="note ok">
             <div class="row">
               <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
-              <span class="badge ok">12 prop types</span>
+              <span class="badge ok">13 prop types</span>
             </div>
             <pre><code>Component: src/components/TextField.tsx::TextField</code></pre>
             <pre><code>Props:</code></pre>
@@ -15460,6 +15571,11 @@ clearable?: boolean = false
  * 허용할 입력 값 형식 (&#39;string&#39;: 일반 텍스트, &#39;integer&#39;: 정수, &#39;double&#39;: 실수)
  */
 inputType?: &quot;string&quot; | &quot;integer&quot; | &quot;double&quot; = &#39;string&#39;
+
+/**
+ * 입력값 유효성 검증 실패(에러) 상태 표시 여부
+ */
+invalid?: boolean = false
 
 /**
  * 최대 입력 가능 글자 수
@@ -15495,7 +15611,7 @@ size?: &quot;lg&quot; | &quot;md&quot; | &quot;sm&quot; | null | undefined = &#3
 
 value?: string | number | undefined
 
-variant?: &quot;search&quot; | &quot;date&quot; | &quot;default&quot; | &quot;ghost&quot; | null | undefined = &#39;default&#39;
+variant?: &quot;search&quot; | &quot;date&quot; | &quot;default&quot; | &quot;ghost&quot; | &quot;outline-ghost&quot; | null | undefined = &#39;default&#39;
 
 wrapperClassName?: string</code></pre>
           </div>
@@ -15525,6 +15641,7 @@ import { fn } from 'storybook/test';</code></pre>
   &lt;TextField
     variant=&quot;default&quot;
     size=&quot;md&quot;
+    invalid={false}
     inputType=&quot;string&quot;
     clearable={false}
     showPasswordToggle={false}
@@ -15551,6 +15668,7 @@ import { fn } from 'storybook/test';</code></pre>
   &lt;TextField
     variant=&quot;search&quot;
     size=&quot;md&quot;
+    invalid={false}
     inputType=&quot;string&quot;
     clearable
     showPasswordToggle={false}
@@ -15576,6 +15694,7 @@ import { fn } from 'storybook/test';</code></pre>
   &lt;TextField
     variant=&quot;default&quot;
     size=&quot;md&quot;
+    invalid={false}
     inputType=&quot;string&quot;
     clearable
     showPasswordToggle
@@ -15603,6 +15722,7 @@ import { fn } from 'storybook/test';</code></pre>
   &lt;TextField
     variant=&quot;date&quot;
     size=&quot;md&quot;
+    invalid={false}
     inputType=&quot;string&quot;
     clearable={false}
     showPasswordToggle={false}
@@ -15626,30 +15746,74 @@ import { fn } from 'storybook/test';</code></pre>
               
               
               <pre><code>const Variants = () =&gt; (
-  &lt;div className=&quot;flex w-64 flex-col gap-4&quot;&gt;
+  &lt;div className=&quot;flex w-130 flex-col gap-4&quot;&gt;
     &lt;div&gt;
       &lt;span className=&quot;mb-1 block text-2xs font-semibold text-neutral-500&quot;&gt;
         Default
       &lt;/span&gt;
-      &lt;TextField variant=&quot;default&quot; defaultValue=&quot;일반 텍스트필드&quot; /&gt;
+      &lt;div className=&quot;flex gap-2&quot;&gt;
+        &lt;TextField variant=&quot;default&quot; defaultValue=&quot;일반 텍스트필드&quot; /&gt;
+        &lt;TextField
+          variant=&quot;default&quot;
+          defaultValue=&quot;일반 텍스트필드&quot;
+          readOnly
+        /&gt;
+        &lt;TextField
+          variant=&quot;default&quot;
+          defaultValue=&quot;일반 텍스트필드&quot;
+          disabled
+        /&gt;
+      &lt;/div&gt;
     &lt;/div&gt;
     &lt;div&gt;
       &lt;span className=&quot;mb-1 block text-2xs font-semibold text-neutral-500&quot;&gt;
         Search
       &lt;/span&gt;
-      &lt;TextField variant=&quot;search&quot; placeholder=&quot;검색어 입력...&quot; /&gt;
+      &lt;div className=&quot;flex gap-2&quot;&gt;
+        &lt;TextField variant=&quot;search&quot; placeholder=&quot;검색어 입력...&quot; /&gt;
+        &lt;TextField variant=&quot;search&quot; placeholder=&quot;검색어 입력...&quot; readOnly /&gt;
+        &lt;TextField variant=&quot;search&quot; placeholder=&quot;검색어 입력...&quot; disabled /&gt;
+      &lt;/div&gt;
     &lt;/div&gt;
     &lt;div&gt;
       &lt;span className=&quot;mb-1 block text-2xs font-semibold text-neutral-500&quot;&gt;
         Date
       &lt;/span&gt;
-      &lt;TextField variant=&quot;date&quot; defaultValue=&quot;2026-11-01&quot; /&gt;
+      &lt;div className=&quot;flex gap-2&quot;&gt;
+        &lt;TextField variant=&quot;date&quot; defaultValue=&quot;2026-11-01&quot; /&gt;
+        &lt;TextField variant=&quot;date&quot; defaultValue=&quot;2026-11-01&quot; readOnly /&gt;
+        &lt;TextField variant=&quot;date&quot; defaultValue=&quot;2026-11-01&quot; disabled /&gt;
+      &lt;/div&gt;
     &lt;/div&gt;
     &lt;div className=&quot;rounded-sm bg-neutral-100 p-2&quot;&gt;
       &lt;span className=&quot;mb-1 block text-2xs font-semibold text-neutral-500&quot;&gt;
         Ghost
       &lt;/span&gt;
-      &lt;TextField variant=&quot;ghost&quot; defaultValue=&quot;Ghost 텍스트필드&quot; /&gt;
+      &lt;div className=&quot;flex gap-2&quot;&gt;
+        &lt;TextField variant=&quot;ghost&quot; defaultValue=&quot;Ghost 텍스트필드&quot; /&gt;
+        &lt;TextField variant=&quot;ghost&quot; defaultValue=&quot;Ghost 텍스트필드&quot; readOnly /&gt;
+        &lt;TextField variant=&quot;ghost&quot; defaultValue=&quot;Ghost 텍스트필드&quot; disabled /&gt;
+      &lt;/div&gt;
+
+      &lt;span className=&quot;mb-1 block text-2xs font-semibold text-neutral-500&quot;&gt;
+        Outline Ghost
+      &lt;/span&gt;
+      &lt;div className=&quot;flex gap-2&quot;&gt;
+        &lt;TextField
+          variant=&quot;outline-ghost&quot;
+          defaultValue=&quot;Outline Ghost 텍스트필드&quot;
+        /&gt;
+        &lt;TextField
+          variant=&quot;outline-ghost&quot;
+          defaultValue=&quot;Outline Ghost 텍스트필드&quot;
+          readOnly
+        /&gt;
+        &lt;TextField
+          variant=&quot;outline-ghost&quot;
+          defaultValue=&quot;Outline Ghost 텍스트필드&quot;
+          disabled
+        /&gt;
+      &lt;/div&gt;
     &lt;/div&gt;
   &lt;/div&gt;
 );</code></pre>
@@ -15732,6 +15896,7 @@ import { fn } from 'storybook/test';</code></pre>
   &lt;TextField
     variant=&quot;default&quot;
     size=&quot;md&quot;
+    invalid={false}
     inputType=&quot;string&quot;
     clearable={false}
     showPasswordToggle={false}
@@ -15803,7 +15968,7 @@ import { fn } from 'storybook/test';</code></pre>
         &lt;strong&gt;입력값:&lt;/strong&gt; {text || &#39;(빈 값)&#39;}
       &lt;/div&gt;
       &lt;TextField
-        variant=&quot;default&quot; size=&quot;md&quot; inputType=&quot;string&quot; showPasswordToggle={false} disabled={false} readOnly={false} placeholder=&quot;텍스트를 입력하세요&quot; className=&quot;w-64&quot; onEnterKeyDown={fn()}
+        variant=&quot;default&quot; size=&quot;md&quot; invalid={false} inputType=&quot;string&quot; showPasswordToggle={false} disabled={false} readOnly={false} placeholder=&quot;텍스트를 입력하세요&quot; className=&quot;w-64&quot; onEnterKeyDown={fn()}
         value={text}
         clearable
         onChange={e =&gt; {
@@ -15815,6 +15980,110 @@ import { fn } from 'storybook/test';</code></pre>
           args.onClear?.();
         }}
       /&gt;
+    &lt;/div&gt;
+  );
+};</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Invalid</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Invalid = (args) =&gt; {
+  const [layerName, setLayerName] = useState(&#39;&#39;);
+  const isLayerNameInvalid = layerName.trim().length &lt; 2;
+
+  return (
+    &lt;div className=&quot;flex w-80 flex-col gap-4&quot;&gt;
+      &lt;div&gt;
+        &lt;label
+          htmlFor=&quot;invalid-live-input&quot;
+          className=&quot;mb-1 block text-2xs font-semibold text-muted-foreground&quot;
+        &gt;
+          실시간 검증 (2글자 이상 입력)
+        &lt;/label&gt;
+        &lt;TextField
+          variant=&quot;default&quot; size=&quot;md&quot; inputType=&quot;string&quot; showPasswordToggle={false} disabled={false} readOnly={false} onEnterKeyDown={fn()}
+          id=&quot;invalid-live-input&quot;
+          className=&quot;w-full&quot;
+          value={layerName}
+          invalid={isLayerNameInvalid}
+          clearable
+          placeholder=&quot;레이어 이름을 2글자 이상 입력하세요&quot;
+          aria-describedby={
+            isLayerNameInvalid ? &#39;invalid-live-error&#39; : undefined
+          }
+          onChange={e =&gt; {
+            setLayerName(e.target.value);
+            args.onChange?.(e);
+          }}
+          onClear={() =&gt; {
+            setLayerName(&#39;&#39;);
+            args.onClear?.();
+          }}
+        /&gt;
+        {isLayerNameInvalid &amp;&amp; (
+          &lt;p
+            id=&quot;invalid-live-error&quot;
+            className=&quot;mt-1 text-2xs text-destructive&quot;
+          &gt;
+            {LAYER_NAME_ERROR_MESSAGE}
+          &lt;/p&gt;
+        )}
+      &lt;/div&gt;
+
+      &lt;div className=&quot;flex flex-col gap-2&quot;&gt;
+        &lt;span className=&quot;block text-2xs font-semibold text-muted-foreground&quot;&gt;
+          Variant 조합 (Search / Date / Ghost / Outline Ghost)
+        &lt;/span&gt;
+        &lt;TextField
+          variant=&quot;search&quot;
+          invalid
+          defaultValue=&quot;잘못된 검색식&quot;
+          className=&quot;w-full&quot;
+        /&gt;
+        &lt;TextField
+          variant=&quot;date&quot;
+          invalid
+          defaultValue=&quot;2026-99-99&quot;
+          className=&quot;w-full&quot;
+        /&gt;
+        &lt;div className=&quot;flex flex-col gap-2 rounded-sm bg-surface-muted p-2&quot;&gt;
+          &lt;TextField
+            variant=&quot;ghost&quot;
+            invalid
+            defaultValue=&quot;Ghost 오류 상태&quot;
+            className=&quot;w-full&quot;
+          /&gt;
+          &lt;TextField
+            variant=&quot;outline-ghost&quot;
+            invalid
+            defaultValue=&quot;Outline Ghost 오류 상태&quot;
+            className=&quot;w-full&quot;
+          /&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+
+      &lt;div className=&quot;flex flex-col gap-2&quot;&gt;
+        &lt;span className=&quot;block text-2xs font-semibold text-muted-foreground&quot;&gt;
+          ReadOnly / Disabled 조합
+        &lt;/span&gt;
+        &lt;TextField
+          invalid
+          readOnly
+          defaultValue=&quot;읽기 전용 오류 값&quot;
+          className=&quot;w-full&quot;
+        /&gt;
+        &lt;TextField
+          invalid
+          disabled
+          defaultValue=&quot;비활성 오류 값&quot;
+          className=&quot;w-full&quot;
+        /&gt;
+      &lt;/div&gt;
     &lt;/div&gt;
   );
 };</code></pre>

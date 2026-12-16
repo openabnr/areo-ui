@@ -9,7 +9,7 @@
         "components-textfield--default": {
           "id": "components-textfield--default",
           "name": "Default",
-          "snippet": "const Default = () => (\n  <TextField\n    variant=\"default\"\n    size=\"md\"\n    inputType=\"string\"\n    clearable={false}\n    showPasswordToggle={false}\n    disabled={false}\n    readOnly={false}\n    placeholder=\"텍스트를 입력하세요\"\n    className=\"w-64\"\n    onChange={fn()}\n    onClear={fn()}\n    onEnterKeyDown={fn()}\n    defaultValue=\"기본 텍스트\"\n  />\n);",
+          "snippet": "const Default = () => (\n  <TextField\n    variant=\"default\"\n    size=\"md\"\n    invalid={false}\n    inputType=\"string\"\n    clearable={false}\n    showPasswordToggle={false}\n    disabled={false}\n    readOnly={false}\n    placeholder=\"텍스트를 입력하세요\"\n    className=\"w-64\"\n    onChange={fn()}\n    onClear={fn()}\n    onEnterKeyDown={fn()}\n    defaultValue=\"기본 텍스트\"\n  />\n);",
           "template": [
             "const Default = () => (\n  <TextField",
             {
@@ -22,6 +22,12 @@
               "kind": "attr",
               "arg": "size",
               "text": "\n    size=\"md\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "invalid",
+              "text": "\n    invalid={false}",
               "space": "\n    "
             },
             {
@@ -96,6 +102,7 @@
               "except": [
                 "variant",
                 "size",
+                "invalid",
                 "inputType",
                 "clearable",
                 "showPasswordToggle",
@@ -118,7 +125,7 @@
         "components-textfield--search": {
           "id": "components-textfield--search",
           "name": "Search",
-          "snippet": "const Search = () => (\n  <TextField\n    variant=\"search\"\n    size=\"md\"\n    inputType=\"string\"\n    clearable\n    showPasswordToggle={false}\n    disabled={false}\n    readOnly={false}\n    placeholder=\"피처 및 레이어 검색...\"\n    className=\"w-64\"\n    onChange={fn()}\n    onClear={fn()}\n    onEnterKeyDown={fn()}\n  />\n);",
+          "snippet": "const Search = () => (\n  <TextField\n    variant=\"search\"\n    size=\"md\"\n    invalid={false}\n    inputType=\"string\"\n    clearable\n    showPasswordToggle={false}\n    disabled={false}\n    readOnly={false}\n    placeholder=\"피처 및 레이어 검색...\"\n    className=\"w-64\"\n    onChange={fn()}\n    onClear={fn()}\n    onEnterKeyDown={fn()}\n  />\n);",
           "template": [
             "const Search = () => (\n  <TextField",
             {
@@ -131,6 +138,12 @@
               "kind": "attr",
               "arg": "size",
               "text": "\n    size=\"md\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "invalid",
+              "text": "\n    invalid={false}",
               "space": "\n    "
             },
             {
@@ -199,6 +212,7 @@
               "except": [
                 "variant",
                 "size",
+                "invalid",
                 "inputType",
                 "clearable",
                 "showPasswordToggle",
@@ -220,7 +234,7 @@
         "components-textfield--password": {
           "id": "components-textfield--password",
           "name": "Password",
-          "snippet": "const Password = () => (\n  <TextField\n    variant=\"default\"\n    size=\"md\"\n    inputType=\"string\"\n    clearable\n    showPasswordToggle\n    disabled={false}\n    readOnly={false}\n    placeholder=\"텍스트를 입력하세요\"\n    className=\"w-64\"\n    onChange={fn()}\n    onClear={fn()}\n    onEnterKeyDown={fn()}\n    type=\"password\"\n    defaultValue=\"secretP@ssw0rd\"\n  />\n);",
+          "snippet": "const Password = () => (\n  <TextField\n    variant=\"default\"\n    size=\"md\"\n    invalid={false}\n    inputType=\"string\"\n    clearable\n    showPasswordToggle\n    disabled={false}\n    readOnly={false}\n    placeholder=\"텍스트를 입력하세요\"\n    className=\"w-64\"\n    onChange={fn()}\n    onClear={fn()}\n    onEnterKeyDown={fn()}\n    type=\"password\"\n    defaultValue=\"secretP@ssw0rd\"\n  />\n);",
           "template": [
             "const Password = () => (\n  <TextField",
             {
@@ -233,6 +247,12 @@
               "kind": "attr",
               "arg": "size",
               "text": "\n    size=\"md\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "invalid",
+              "text": "\n    invalid={false}",
               "space": "\n    "
             },
             {
@@ -313,6 +333,7 @@
               "except": [
                 "variant",
                 "size",
+                "invalid",
                 "inputType",
                 "clearable",
                 "showPasswordToggle",
@@ -336,7 +357,7 @@
         "components-textfield--date-variant": {
           "id": "components-textfield--date-variant",
           "name": "Date Variant",
-          "snippet": "const DateVariant = () => (\n  <TextField\n    variant=\"date\"\n    size=\"md\"\n    inputType=\"string\"\n    clearable={false}\n    showPasswordToggle={false}\n    disabled={false}\n    readOnly={false}\n    placeholder=\"YYYY-MM-DD\"\n    className=\"w-64\"\n    onChange={fn()}\n    onClear={fn()}\n    onEnterKeyDown={fn()}\n    defaultValue=\"2026-11-01\"\n  />\n);",
+          "snippet": "const DateVariant = () => (\n  <TextField\n    variant=\"date\"\n    size=\"md\"\n    invalid={false}\n    inputType=\"string\"\n    clearable={false}\n    showPasswordToggle={false}\n    disabled={false}\n    readOnly={false}\n    placeholder=\"YYYY-MM-DD\"\n    className=\"w-64\"\n    onChange={fn()}\n    onClear={fn()}\n    onEnterKeyDown={fn()}\n    defaultValue=\"2026-11-01\"\n  />\n);",
           "template": [
             "const DateVariant = () => (\n  <TextField",
             {
@@ -349,6 +370,12 @@
               "kind": "attr",
               "arg": "size",
               "text": "\n    size=\"md\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "invalid",
+              "text": "\n    invalid={false}",
               "space": "\n    "
             },
             {
@@ -423,6 +450,7 @@
               "except": [
                 "variant",
                 "size",
+                "invalid",
                 "inputType",
                 "clearable",
                 "showPasswordToggle",
@@ -445,9 +473,9 @@
         "components-textfield--variants": {
           "id": "components-textfield--variants",
           "name": "Variants",
-          "snippet": "const Variants = () => (\n  <div className=\"flex w-64 flex-col gap-4\">\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Default\n      </span>\n      <TextField variant=\"default\" defaultValue=\"일반 텍스트필드\" />\n    </div>\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Search\n      </span>\n      <TextField variant=\"search\" placeholder=\"검색어 입력...\" />\n    </div>\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Date\n      </span>\n      <TextField variant=\"date\" defaultValue=\"2026-11-01\" />\n    </div>\n    <div className=\"rounded-sm bg-neutral-100 p-2\">\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Ghost\n      </span>\n      <TextField variant=\"ghost\" defaultValue=\"Ghost 텍스트필드\" />\n    </div>\n  </div>\n);",
+          "snippet": "const Variants = () => (\n  <div className=\"flex w-130 flex-col gap-4\">\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Default\n      </span>\n      <div className=\"flex gap-2\">\n        <TextField variant=\"default\" defaultValue=\"일반 텍스트필드\" />\n        <TextField\n          variant=\"default\"\n          defaultValue=\"일반 텍스트필드\"\n          readOnly\n        />\n        <TextField\n          variant=\"default\"\n          defaultValue=\"일반 텍스트필드\"\n          disabled\n        />\n      </div>\n    </div>\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Search\n      </span>\n      <div className=\"flex gap-2\">\n        <TextField variant=\"search\" placeholder=\"검색어 입력...\" />\n        <TextField variant=\"search\" placeholder=\"검색어 입력...\" readOnly />\n        <TextField variant=\"search\" placeholder=\"검색어 입력...\" disabled />\n      </div>\n    </div>\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Date\n      </span>\n      <div className=\"flex gap-2\">\n        <TextField variant=\"date\" defaultValue=\"2026-11-01\" />\n        <TextField variant=\"date\" defaultValue=\"2026-11-01\" readOnly />\n        <TextField variant=\"date\" defaultValue=\"2026-11-01\" disabled />\n      </div>\n    </div>\n    <div className=\"rounded-sm bg-neutral-100 p-2\">\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Ghost\n      </span>\n      <div className=\"flex gap-2\">\n        <TextField variant=\"ghost\" defaultValue=\"Ghost 텍스트필드\" />\n        <TextField variant=\"ghost\" defaultValue=\"Ghost 텍스트필드\" readOnly />\n        <TextField variant=\"ghost\" defaultValue=\"Ghost 텍스트필드\" disabled />\n      </div>\n\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Outline Ghost\n      </span>\n      <div className=\"flex gap-2\">\n        <TextField\n          variant=\"outline-ghost\"\n          defaultValue=\"Outline Ghost 텍스트필드\"\n        />\n        <TextField\n          variant=\"outline-ghost\"\n          defaultValue=\"Outline Ghost 텍스트필드\"\n          readOnly\n        />\n        <TextField\n          variant=\"outline-ghost\"\n          defaultValue=\"Outline Ghost 텍스트필드\"\n          disabled\n        />\n      </div>\n    </div>\n  </div>\n);",
           "template": [
-            "const Variants = () => (\n  <div className=\"flex w-64 flex-col gap-4\">\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Default\n      </span>\n      <TextField variant=\"default\" defaultValue=\"일반 텍스트필드\" />\n    </div>\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Search\n      </span>\n      <TextField variant=\"search\" placeholder=\"검색어 입력...\" />\n    </div>\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Date\n      </span>\n      <TextField variant=\"date\" defaultValue=\"2026-11-01\" />\n    </div>\n    <div className=\"rounded-sm bg-neutral-100 p-2\">\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Ghost\n      </span>\n      <TextField variant=\"ghost\" defaultValue=\"Ghost 텍스트필드\" />\n    </div>\n  </div>\n);"
+            "const Variants = () => (\n  <div className=\"flex w-130 flex-col gap-4\">\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Default\n      </span>\n      <div className=\"flex gap-2\">\n        <TextField variant=\"default\" defaultValue=\"일반 텍스트필드\" />\n        <TextField\n          variant=\"default\"\n          defaultValue=\"일반 텍스트필드\"\n          readOnly\n        />\n        <TextField\n          variant=\"default\"\n          defaultValue=\"일반 텍스트필드\"\n          disabled\n        />\n      </div>\n    </div>\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Search\n      </span>\n      <div className=\"flex gap-2\">\n        <TextField variant=\"search\" placeholder=\"검색어 입력...\" />\n        <TextField variant=\"search\" placeholder=\"검색어 입력...\" readOnly />\n        <TextField variant=\"search\" placeholder=\"검색어 입력...\" disabled />\n      </div>\n    </div>\n    <div>\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Date\n      </span>\n      <div className=\"flex gap-2\">\n        <TextField variant=\"date\" defaultValue=\"2026-11-01\" />\n        <TextField variant=\"date\" defaultValue=\"2026-11-01\" readOnly />\n        <TextField variant=\"date\" defaultValue=\"2026-11-01\" disabled />\n      </div>\n    </div>\n    <div className=\"rounded-sm bg-neutral-100 p-2\">\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Ghost\n      </span>\n      <div className=\"flex gap-2\">\n        <TextField variant=\"ghost\" defaultValue=\"Ghost 텍스트필드\" />\n        <TextField variant=\"ghost\" defaultValue=\"Ghost 텍스트필드\" readOnly />\n        <TextField variant=\"ghost\" defaultValue=\"Ghost 텍스트필드\" disabled />\n      </div>\n\n      <span className=\"mb-1 block text-2xs font-semibold text-neutral-500\">\n        Outline Ghost\n      </span>\n      <div className=\"flex gap-2\">\n        <TextField\n          variant=\"outline-ghost\"\n          defaultValue=\"Outline Ghost 텍스트필드\"\n        />\n        <TextField\n          variant=\"outline-ghost\"\n          defaultValue=\"Outline Ghost 텍스트필드\"\n          readOnly\n        />\n        <TextField\n          variant=\"outline-ghost\"\n          defaultValue=\"Outline Ghost 텍스트필드\"\n          disabled\n        />\n      </div>\n    </div>\n  </div>\n);"
           ]
         },
         "components-textfield--sizes": {
@@ -469,7 +497,7 @@
         "components-textfield--byte-limit": {
           "id": "components-textfield--byte-limit",
           "name": "Byte Limit",
-          "snippet": "const ByteLimit = () => (\n  <TextField\n    variant=\"default\"\n    size=\"md\"\n    inputType=\"string\"\n    clearable={false}\n    showPasswordToggle={false}\n    disabled={false}\n    readOnly={false}\n    placeholder=\"최대 10바이트 입력\"\n    className=\"w-64\"\n    onChange={fn()}\n    onClear={fn()}\n    onEnterKeyDown={fn()}\n    length={10}\n  />\n);",
+          "snippet": "const ByteLimit = () => (\n  <TextField\n    variant=\"default\"\n    size=\"md\"\n    invalid={false}\n    inputType=\"string\"\n    clearable={false}\n    showPasswordToggle={false}\n    disabled={false}\n    readOnly={false}\n    placeholder=\"최대 10바이트 입력\"\n    className=\"w-64\"\n    onChange={fn()}\n    onClear={fn()}\n    onEnterKeyDown={fn()}\n    length={10}\n  />\n);",
           "template": [
             "const ByteLimit = () => (\n  <TextField",
             {
@@ -482,6 +510,12 @@
               "kind": "attr",
               "arg": "size",
               "text": "\n    size=\"md\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "invalid",
+              "text": "\n    invalid={false}",
               "space": "\n    "
             },
             {
@@ -556,6 +590,7 @@
               "except": [
                 "variant",
                 "size",
+                "invalid",
                 "inputType",
                 "clearable",
                 "showPasswordToggle",
@@ -586,7 +621,7 @@
         "components-textfield--controlled": {
           "id": "components-textfield--controlled",
           "name": "Controlled",
-          "snippet": "const Controlled = (args) => {\n  const [text, setText] = useState('레이어 명칭');\n\n  return (\n    <div className=\"flex w-64 flex-col items-center gap-3\">\n      <div className=\"w-full rounded-sm border border-secondary-border bg-surface-muted px-3 py-1.5 text-xs\">\n        <strong>입력값:</strong> {text || '(빈 값)'}\n      </div>\n      <TextField\n        variant=\"default\" size=\"md\" inputType=\"string\" showPasswordToggle={false} disabled={false} readOnly={false} placeholder=\"텍스트를 입력하세요\" className=\"w-64\" onEnterKeyDown={fn()}\n        value={text}\n        clearable\n        onChange={e => {\n          setText(e.target.value);\n          args.onChange?.(e);\n        }}\n        onClear={() => {\n          setText('');\n          args.onClear?.();\n        }}\n      />\n    </div>\n  );\n};",
+          "snippet": "const Controlled = (args) => {\n  const [text, setText] = useState('레이어 명칭');\n\n  return (\n    <div className=\"flex w-64 flex-col items-center gap-3\">\n      <div className=\"w-full rounded-sm border border-secondary-border bg-surface-muted px-3 py-1.5 text-xs\">\n        <strong>입력값:</strong> {text || '(빈 값)'}\n      </div>\n      <TextField\n        variant=\"default\" size=\"md\" invalid={false} inputType=\"string\" showPasswordToggle={false} disabled={false} readOnly={false} placeholder=\"텍스트를 입력하세요\" className=\"w-64\" onEnterKeyDown={fn()}\n        value={text}\n        clearable\n        onChange={e => {\n          setText(e.target.value);\n          args.onChange?.(e);\n        }}\n        onClear={() => {\n          setText('');\n          args.onClear?.();\n        }}\n      />\n    </div>\n  );\n};",
           "template": [
             "const Controlled = (args) => {\n  const [text, setText] = useState('레이어 명칭');\n\n  return (\n    <div className=\"flex w-64 flex-col items-center gap-3\">\n      <div className=\"w-full rounded-sm border border-secondary-border bg-surface-muted px-3 py-1.5 text-xs\">\n        <strong>입력값:</strong> {text || '(빈 값)'}\n      </div>\n      <TextField",
             {
@@ -599,6 +634,12 @@
               "kind": "attr",
               "arg": "size",
               "text": " size=\"md\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "invalid",
+              "text": " invalid={false}",
               "space": " "
             },
             {
@@ -653,6 +694,7 @@
                 "onClear",
                 "variant",
                 "size",
+                "invalid",
                 "inputType",
                 "showPasswordToggle",
                 "disabled",
@@ -666,6 +708,82 @@
               "space": " "
             },
             "\n        value={text}\n        clearable\n        onChange={e => {\n          setText(e.target.value);\n          args.onChange?.(e);\n        }}\n        onClear={() => {\n          setText('');\n          args.onClear?.();\n        }}\n      />\n    </div>\n  );\n};"
+          ]
+        },
+        "components-textfield--invalid": {
+          "id": "components-textfield--invalid",
+          "name": "Invalid",
+          "snippet": "const Invalid = (args) => {\n  const [layerName, setLayerName] = useState('');\n  const isLayerNameInvalid = layerName.trim().length < 2;\n\n  return (\n    <div className=\"flex w-80 flex-col gap-4\">\n      <div>\n        <label\n          htmlFor=\"invalid-live-input\"\n          className=\"mb-1 block text-2xs font-semibold text-muted-foreground\"\n        >\n          실시간 검증 (2글자 이상 입력)\n        </label>\n        <TextField\n          variant=\"default\" size=\"md\" inputType=\"string\" showPasswordToggle={false} disabled={false} readOnly={false} onEnterKeyDown={fn()}\n          id=\"invalid-live-input\"\n          className=\"w-full\"\n          value={layerName}\n          invalid={isLayerNameInvalid}\n          clearable\n          placeholder=\"레이어 이름을 2글자 이상 입력하세요\"\n          aria-describedby={\n            isLayerNameInvalid ? 'invalid-live-error' : undefined\n          }\n          onChange={e => {\n            setLayerName(e.target.value);\n            args.onChange?.(e);\n          }}\n          onClear={() => {\n            setLayerName('');\n            args.onClear?.();\n          }}\n        />\n        {isLayerNameInvalid && (\n          <p\n            id=\"invalid-live-error\"\n            className=\"mt-1 text-2xs text-destructive\"\n          >\n            {LAYER_NAME_ERROR_MESSAGE}\n          </p>\n        )}\n      </div>\n\n      <div className=\"flex flex-col gap-2\">\n        <span className=\"block text-2xs font-semibold text-muted-foreground\">\n          Variant 조합 (Search / Date / Ghost / Outline Ghost)\n        </span>\n        <TextField\n          variant=\"search\"\n          invalid\n          defaultValue=\"잘못된 검색식\"\n          className=\"w-full\"\n        />\n        <TextField\n          variant=\"date\"\n          invalid\n          defaultValue=\"2026-99-99\"\n          className=\"w-full\"\n        />\n        <div className=\"flex flex-col gap-2 rounded-sm bg-surface-muted p-2\">\n          <TextField\n            variant=\"ghost\"\n            invalid\n            defaultValue=\"Ghost 오류 상태\"\n            className=\"w-full\"\n          />\n          <TextField\n            variant=\"outline-ghost\"\n            invalid\n            defaultValue=\"Outline Ghost 오류 상태\"\n            className=\"w-full\"\n          />\n        </div>\n      </div>\n\n      <div className=\"flex flex-col gap-2\">\n        <span className=\"block text-2xs font-semibold text-muted-foreground\">\n          ReadOnly / Disabled 조합\n        </span>\n        <TextField\n          invalid\n          readOnly\n          defaultValue=\"읽기 전용 오류 값\"\n          className=\"w-full\"\n        />\n        <TextField\n          invalid\n          disabled\n          defaultValue=\"비활성 오류 값\"\n          className=\"w-full\"\n        />\n      </div>\n    </div>\n  );\n};",
+          "template": [
+            "const Invalid = (args) => {\n  const [layerName, setLayerName] = useState('');\n  const isLayerNameInvalid = layerName.trim().length < 2;\n\n  return (\n    <div className=\"flex w-80 flex-col gap-4\">\n      <div>\n        <label\n          htmlFor=\"invalid-live-input\"\n          className=\"mb-1 block text-2xs font-semibold text-muted-foreground\"\n        >\n          실시간 검증 (2글자 이상 입력)\n        </label>\n        <TextField",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n          variant=\"default\"",
+              "space": "\n          "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"md\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "inputType",
+              "text": " inputType=\"string\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "showPasswordToggle",
+              "text": " showPasswordToggle={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "readOnly",
+              "text": " readOnly={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onEnterKeyDown",
+              "text": " onEnterKeyDown={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "id",
+                "className",
+                "value",
+                "invalid",
+                "clearable",
+                "placeholder",
+                "aria-describedby",
+                "onChange",
+                "onClear",
+                "variant",
+                "size",
+                "inputType",
+                "showPasswordToggle",
+                "disabled",
+                "readOnly",
+                "onEnterKeyDown"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n          id=\"invalid-live-input\"\n          className=\"w-full\"\n          value={layerName}\n          invalid={isLayerNameInvalid}\n          clearable\n          placeholder=\"레이어 이름을 2글자 이상 입력하세요\"\n          aria-describedby={\n            isLayerNameInvalid ? 'invalid-live-error' : undefined\n          }\n          onChange={e => {\n            setLayerName(e.target.value);\n            args.onChange?.(e);\n          }}\n          onClear={() => {\n            setLayerName('');\n            args.onClear?.();\n          }}\n        />\n        {isLayerNameInvalid && (\n          <p\n            id=\"invalid-live-error\"\n            className=\"mt-1 text-2xs text-destructive\"\n          >\n            {LAYER_NAME_ERROR_MESSAGE}\n          </p>\n        )}\n      </div>\n\n      <div className=\"flex flex-col gap-2\">\n        <span className=\"block text-2xs font-semibold text-muted-foreground\">\n          Variant 조합 (Search / Date / Ghost / Outline Ghost)\n        </span>\n        <TextField\n          variant=\"search\"\n          invalid\n          defaultValue=\"잘못된 검색식\"\n          className=\"w-full\"\n        />\n        <TextField\n          variant=\"date\"\n          invalid\n          defaultValue=\"2026-99-99\"\n          className=\"w-full\"\n        />\n        <div className=\"flex flex-col gap-2 rounded-sm bg-surface-muted p-2\">\n          <TextField\n            variant=\"ghost\"\n            invalid\n            defaultValue=\"Ghost 오류 상태\"\n            className=\"w-full\"\n          />\n          <TextField\n            variant=\"outline-ghost\"\n            invalid\n            defaultValue=\"Outline Ghost 오류 상태\"\n            className=\"w-full\"\n          />\n        </div>\n      </div>\n\n      <div className=\"flex flex-col gap-2\">\n        <span className=\"block text-2xs font-semibold text-muted-foreground\">\n          ReadOnly / Disabled 조합\n        </span>\n        <TextField\n          invalid\n          readOnly\n          defaultValue=\"읽기 전용 오류 값\"\n          className=\"w-full\"\n        />\n        <TextField\n          invalid\n          disabled\n          defaultValue=\"비활성 오류 값\"\n          className=\"w-full\"\n        />\n      </div>\n    </div>\n  );\n};"
           ]
         }
       }

@@ -449,6 +449,24 @@
             "const EdgeBranchesAndSelectColumn = () => <EdgeBranchesDemo />;"
           ],
           "warning": "Incomplete snippet: `EPSG_5179`, `EPSG_4326` could not be resolved statically."
+        },
+        "components-datagrid--cell-editing": {
+          "id": "components-datagrid--cell-editing",
+          "name": "Cell Editing",
+          "snippet": "const CellEditing = () => <CellEditingDemo />;",
+          "template": [
+            "const CellEditing = () => <CellEditingDemo />;"
+          ],
+          "warning": "Incomplete snippet: `EPSG_5179`, `EPSG_4326` could not be resolved statically."
+        },
+        "components-datagrid--double-click-only-editing": {
+          "id": "components-datagrid--double-click-only-editing",
+          "name": "Double Click Only Editing",
+          "snippet": "const DoubleClickOnlyEditing = () => <DoubleClickOnlyEditingDemo />;",
+          "template": [
+            "const DoubleClickOnlyEditing = () => <DoubleClickOnlyEditingDemo />;"
+          ],
+          "warning": "Incomplete snippet: `EPSG_5179`, `EPSG_4326` could not be resolved statically."
         }
       }
     }

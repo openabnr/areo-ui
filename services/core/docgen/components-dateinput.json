@@ -236,6 +236,25 @@
               }
             ]
           },
+          "invalid": {
+            "name": "invalid",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "입력값 유효성 검증 실패(에러) 상태 표시 여부",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextFieldProps",
+              "fileName": "src/components/TextField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TextFieldProps",
+                "fileName": "src/components/TextField.tsx"
+              }
+            ]
+          },
           "inputType": {
             "name": "inputType",
             "required": false,
@@ -595,6 +614,19 @@
           "table": {
             "type": {
               "summary": "string"
+            }
+          }
+        },
+        "invalid": {
+          "name": "invalid",
+          "description": "입력값 유효성 검증 실패(에러) 상태 표시 여부",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
             }
           }
         },

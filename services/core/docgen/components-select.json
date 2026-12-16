@@ -169,6 +169,27 @@
               }
             ]
           },
+          "invalid": {
+            "name": "invalid",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "입력값 유효성 검증 실패(에러) 상태 표시 여부",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "SimpleSelectProps",
+              "fileName": "src/components/Select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SimpleSelectProps",
+                "fileName": "src/components/Select.tsx"
+              }
+            ]
+          },
           "readOnly": {
             "name": "readOnly",
             "required": false,
@@ -268,13 +289,16 @@
             "required": false,
             "type": {
               "name": "enum",
-              "raw": "\"default\" | \"ghost\"",
+              "raw": "\"default\" | \"ghost\" | \"outline-ghost\"",
               "value": [
                 {
                   "value": "\"default\""
                 },
                 {
                   "value": "\"ghost\""
+                },
+                {
+                  "value": "\"outline-ghost\""
                 }
               ]
             },
@@ -784,6 +808,22 @@
             }
           }
         },
+        "invalid": {
+          "name": "invalid",
+          "description": "입력값 유효성 검증 실패(에러) 상태 표시 여부",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
         "readOnly": {
           "name": "readOnly",
           "description": "Whether the user should be unable to choose a different option from the select popup.",
@@ -858,16 +898,17 @@
           "description": "",
           "type": {
             "required": false,
-            "raw": "\"default\" | \"ghost\"",
+            "raw": "\"default\" | \"ghost\" | \"outline-ghost\"",
             "name": "enum",
             "value": [
               "default",
-              "ghost"
+              "ghost",
+              "outline-ghost"
             ]
           },
           "table": {
             "type": {
-              "summary": "\"default\" | \"ghost\""
+              "summary": "\"default\" | \"ghost\" | \"outline-ghost\""
             },
             "defaultValue": {
               "summary": "'default'"
