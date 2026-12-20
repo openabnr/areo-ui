@@ -171,6 +171,27 @@
               }
             ]
           },
+          "withValueOnSelect": {
+            "name": "withValueOnSelect",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "선택 완료 후 입력창에도 라벨과 함께 value 코드를 표시할지 여부",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "ComboboxProps",
+              "fileName": "src/components/Combobox.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ComboboxProps",
+                "fileName": "src/components/Combobox.tsx"
+              }
+            ]
+          },
           "autoHighlight": {
             "name": "autoHighlight",
             "required": false,
@@ -964,6 +985,22 @@
         "valueOnly": {
           "name": "valueOnly",
           "description": "입력창과 목록에 label을 숨기고 value 코드만 표시",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "withValueOnSelect": {
+          "name": "withValueOnSelect",
+          "description": "선택 완료 후 입력창에도 라벨과 함께 value 코드를 표시할지 여부",
           "type": {
             "required": false,
             "name": "boolean"

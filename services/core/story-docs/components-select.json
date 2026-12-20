@@ -9,13 +9,13 @@
         "components-select--default": {
           "id": "components-select--default",
           "name": "Default",
-          "snippet": "const Default = () => <DefaultStory\n  items={[\n    { value: 'EPSG:5179', title: 'Korea 2000 / Central Belt 2010' },\n    { value: 'EPSG:4326', title: 'WGS 84 (GPS 위경도)' },\n    { value: 'EPSG:3857', title: 'WGS 84 / Pseudo-Mercator (웹 지도)' },\n    { value: 'EPSG:5181', title: 'Korea 2000 / Central Belt (Kakao)' },\n    { value: 'EPSG:5186', title: 'Korea 2000 / East Belt (동부원점)' },\n    { value: 'EPSG:5174', title: 'Bessel 1841 / Korea Central Belt' },\n  ]}\n  placeholder=\"좌표계를 선택하세요\"\n  size=\"md\"\n  variant=\"default\"\n  invalid={false}\n  withValue\n  disabled={false}\n  readOnly={false}\n  emptyItem=\"선택\"\n  onValueChange={fn()}\n/>;",
+          "snippet": "const Default = () => <ControlledSelectDemo\n  items={[\n    { value: 'EPSG:5179', title: 'Korea 2000 / Central Belt 2010' },\n    { value: 'EPSG:4326', displayValue: 'WGS84', title: 'WGS 84 (GPS 위경도)' },\n    { value: 'EPSG:3857', title: 'WGS 84 / Pseudo-Mercator (웹 지도)' },\n    { value: 'EPSG:5181', title: 'Korea 2000 / Central Belt (Kakao)' },\n    { value: 'EPSG:5186', title: 'Korea 2000 / East Belt (동부원점)' },\n    { value: 'EPSG:5174', title: 'Bessel 1841 / Korea Central Belt' },\n  ]}\n  placeholder=\"좌표계를 선택하세요\"\n  size=\"md\"\n  variant=\"default\"\n  invalid={false}\n  withValue\n  withValueOnSelect={false}\n  disabled={false}\n  readOnly={false}\n  emptyItem=\"선택\"\n  onValueChange={fn()}\n/>;",
           "template": [
-            "const Default = () => <DefaultStory",
+            "const Default = () => <ControlledSelectDemo",
             {
               "kind": "attr",
               "arg": "items",
-              "text": "\n  items={[\n    { value: 'EPSG:5179', title: 'Korea 2000 / Central Belt 2010' },\n    { value: 'EPSG:4326', title: 'WGS 84 (GPS 위경도)' },\n    { value: 'EPSG:3857', title: 'WGS 84 / Pseudo-Mercator (웹 지도)' },\n    { value: 'EPSG:5181', title: 'Korea 2000 / Central Belt (Kakao)' },\n    { value: 'EPSG:5186', title: 'Korea 2000 / East Belt (동부원점)' },\n    { value: 'EPSG:5174', title: 'Bessel 1841 / Korea Central Belt' },\n  ]}",
+              "text": "\n  items={[\n    { value: 'EPSG:5179', title: 'Korea 2000 / Central Belt 2010' },\n    { value: 'EPSG:4326', displayValue: 'WGS84', title: 'WGS 84 (GPS 위경도)' },\n    { value: 'EPSG:3857', title: 'WGS 84 / Pseudo-Mercator (웹 지도)' },\n    { value: 'EPSG:5181', title: 'Korea 2000 / Central Belt (Kakao)' },\n    { value: 'EPSG:5186', title: 'Korea 2000 / East Belt (동부원점)' },\n    { value: 'EPSG:5174', title: 'Bessel 1841 / Korea Central Belt' },\n  ]}",
               "space": "\n  "
             },
             {
@@ -46,6 +46,12 @@
               "kind": "attr",
               "arg": "withValue",
               "text": "\n  withValue",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "withValueOnSelect",
+              "text": "\n  withValueOnSelect={false}",
               "space": "\n  "
             },
             {
@@ -82,6 +88,102 @@
                 "variant",
                 "invalid",
                 "withValue",
+                "withValueOnSelect",
+                "disabled",
+                "readOnly",
+                "emptyItem",
+                "onValueChange"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-select--with-value-on-select": {
+          "id": "components-select--with-value-on-select",
+          "name": "With Value On Select",
+          "snippet": "const WithValueOnSelect = () => <WithValueOnSelectDemo\n  items={[\n    { value: 'EPSG:5179', title: 'Korea 2000 / Central Belt 2010' },\n    { value: 'EPSG:4326', displayValue: 'WGS84', title: 'WGS 84 (GPS 위경도)' },\n    { value: 'EPSG:3857', title: 'WGS 84 / Pseudo-Mercator (웹 지도)' },\n    { value: 'EPSG:5181', title: 'Korea 2000 / Central Belt (Kakao)' },\n    { value: 'EPSG:5186', title: 'Korea 2000 / East Belt (동부원점)' },\n    { value: 'EPSG:5174', title: 'Bessel 1841 / Korea Central Belt' },\n  ]}\n  placeholder=\"좌표계를 선택하세요\"\n  size=\"md\"\n  variant=\"default\"\n  invalid={false}\n  withValue\n  withValueOnSelect\n  disabled={false}\n  readOnly={false}\n  emptyItem=\"선택\"\n  onValueChange={fn()}\n/>;",
+          "template": [
+            "const WithValueOnSelect = () => <WithValueOnSelectDemo",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n  items={[\n    { value: 'EPSG:5179', title: 'Korea 2000 / Central Belt 2010' },\n    { value: 'EPSG:4326', displayValue: 'WGS84', title: 'WGS 84 (GPS 위경도)' },\n    { value: 'EPSG:3857', title: 'WGS 84 / Pseudo-Mercator (웹 지도)' },\n    { value: 'EPSG:5181', title: 'Korea 2000 / Central Belt (Kakao)' },\n    { value: 'EPSG:5186', title: 'Korea 2000 / East Belt (동부원점)' },\n    { value: 'EPSG:5174', title: 'Bessel 1841 / Korea Central Belt' },\n  ]}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n  placeholder=\"좌표계를 선택하세요\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n  size=\"md\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n  variant=\"default\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "invalid",
+              "text": "\n  invalid={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "withValue",
+              "text": "\n  withValue",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "withValueOnSelect",
+              "text": "\n  withValueOnSelect",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n  disabled={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "readOnly",
+              "text": "\n  readOnly={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "emptyItem",
+              "text": "\n  emptyItem=\"선택\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onValueChange",
+              "text": "\n  onValueChange={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "placeholder",
+                "size",
+                "variant",
+                "invalid",
+                "withValue",
+                "withValueOnSelect",
                 "disabled",
                 "readOnly",
                 "emptyItem",
@@ -97,13 +199,13 @@
         "components-select--without-value": {
           "id": "components-select--without-value",
           "name": "Without Value",
-          "snippet": "const WithoutValue = () => <WithoutValueStory\n  items={[\n    { value: 'EPSG:5179', title: 'Korea 2000 / Central Belt 2010' },\n    { value: 'EPSG:4326', title: 'WGS 84 (GPS 위경도)' },\n    { value: 'EPSG:3857', title: 'WGS 84 / Pseudo-Mercator (웹 지도)' },\n    { value: 'EPSG:5181', title: 'Korea 2000 / Central Belt (Kakao)' },\n    { value: 'EPSG:5186', title: 'Korea 2000 / East Belt (동부원점)' },\n    { value: 'EPSG:5174', title: 'Bessel 1841 / Korea Central Belt' },\n  ]}\n  placeholder=\"좌표계를 선택하세요\"\n  size=\"md\"\n  variant=\"default\"\n  invalid={false}\n  withValue={false}\n  disabled={false}\n  readOnly={false}\n  emptyItem=\"선택\"\n  onValueChange={fn()}\n/>;",
+          "snippet": "const WithoutValue = () => <ControlledSelectDemo\n  items={[\n    { value: 'EPSG:5179', title: 'Korea 2000 / Central Belt 2010' },\n    { value: 'EPSG:4326', displayValue: 'WGS84', title: 'WGS 84 (GPS 위경도)' },\n    { value: 'EPSG:3857', title: 'WGS 84 / Pseudo-Mercator (웹 지도)' },\n    { value: 'EPSG:5181', title: 'Korea 2000 / Central Belt (Kakao)' },\n    { value: 'EPSG:5186', title: 'Korea 2000 / East Belt (동부원점)' },\n    { value: 'EPSG:5174', title: 'Bessel 1841 / Korea Central Belt' },\n  ]}\n  placeholder=\"좌표계를 선택하세요\"\n  size=\"md\"\n  variant=\"default\"\n  invalid={false}\n  withValue={false}\n  withValueOnSelect={false}\n  disabled={false}\n  readOnly={false}\n  emptyItem=\"선택\"\n  onValueChange={fn()}\n  initialValue=\"EPSG:4326\"\n/>;",
           "template": [
-            "const WithoutValue = () => <WithoutValueStory",
+            "const WithoutValue = () => <ControlledSelectDemo",
             {
               "kind": "attr",
               "arg": "items",
-              "text": "\n  items={[\n    { value: 'EPSG:5179', title: 'Korea 2000 / Central Belt 2010' },\n    { value: 'EPSG:4326', title: 'WGS 84 (GPS 위경도)' },\n    { value: 'EPSG:3857', title: 'WGS 84 / Pseudo-Mercator (웹 지도)' },\n    { value: 'EPSG:5181', title: 'Korea 2000 / Central Belt (Kakao)' },\n    { value: 'EPSG:5186', title: 'Korea 2000 / East Belt (동부원점)' },\n    { value: 'EPSG:5174', title: 'Bessel 1841 / Korea Central Belt' },\n  ]}",
+              "text": "\n  items={[\n    { value: 'EPSG:5179', title: 'Korea 2000 / Central Belt 2010' },\n    { value: 'EPSG:4326', displayValue: 'WGS84', title: 'WGS 84 (GPS 위경도)' },\n    { value: 'EPSG:3857', title: 'WGS 84 / Pseudo-Mercator (웹 지도)' },\n    { value: 'EPSG:5181', title: 'Korea 2000 / Central Belt (Kakao)' },\n    { value: 'EPSG:5186', title: 'Korea 2000 / East Belt (동부원점)' },\n    { value: 'EPSG:5174', title: 'Bessel 1841 / Korea Central Belt' },\n  ]}",
               "space": "\n  "
             },
             {
@@ -138,6 +240,12 @@
             },
             {
               "kind": "attr",
+              "arg": "withValueOnSelect",
+              "text": "\n  withValueOnSelect={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
               "arg": "disabled",
               "text": "\n  disabled={false}",
               "space": "\n  "
@@ -164,12 +272,14 @@
               "kind": "attrs",
               "spread": true,
               "except": [
+                "initialValue",
                 "items",
                 "placeholder",
                 "size",
                 "variant",
                 "invalid",
                 "withValue",
+                "withValueOnSelect",
                 "disabled",
                 "readOnly",
                 "emptyItem",
@@ -179,19 +289,19 @@
               "text": "",
               "space": "\n  "
             },
-            "\n/>;"
+            "\n  initialValue=\"EPSG:4326\"\n/>;"
           ]
         },
         "components-select--sizes": {
           "id": "components-select--sizes",
           "name": "Sizes",
-          "snippet": "const Sizes = () => <SizesStory\n  items={[\n    { value: 'EPSG:5179', title: 'Korea 2000 / Central Belt 2010' },\n    { value: 'EPSG:4326', title: 'WGS 84 (GPS 위경도)' },\n    { value: 'EPSG:3857', title: 'WGS 84 / Pseudo-Mercator (웹 지도)' },\n    { value: 'EPSG:5181', title: 'Korea 2000 / Central Belt (Kakao)' },\n    { value: 'EPSG:5186', title: 'Korea 2000 / East Belt (동부원점)' },\n    { value: 'EPSG:5174', title: 'Bessel 1841 / Korea Central Belt' },\n  ]}\n  placeholder=\"좌표계를 선택하세요\"\n  size=\"md\"\n  variant=\"default\"\n  invalid={false}\n  withValue\n  disabled={false}\n  readOnly={false}\n  emptyItem=\"선택\"\n  onValueChange={fn()}\n/>;",
+          "snippet": "const Sizes = () => <SizesDemo\n  items={[\n    { value: 'EPSG:5179', title: 'Korea 2000 / Central Belt 2010' },\n    { value: 'EPSG:4326', displayValue: 'WGS84', title: 'WGS 84 (GPS 위경도)' },\n    { value: 'EPSG:3857', title: 'WGS 84 / Pseudo-Mercator (웹 지도)' },\n    { value: 'EPSG:5181', title: 'Korea 2000 / Central Belt (Kakao)' },\n    { value: 'EPSG:5186', title: 'Korea 2000 / East Belt (동부원점)' },\n    { value: 'EPSG:5174', title: 'Bessel 1841 / Korea Central Belt' },\n  ]}\n  placeholder=\"좌표계를 선택하세요\"\n  size=\"md\"\n  variant=\"default\"\n  invalid={false}\n  withValue\n  withValueOnSelect={false}\n  disabled={false}\n  readOnly={false}\n  emptyItem=\"선택\"\n  onValueChange={fn()}\n/>;",
           "template": [
-            "const Sizes = () => <SizesStory",
+            "const Sizes = () => <SizesDemo",
             {
               "kind": "attr",
               "arg": "items",
-              "text": "\n  items={[\n    { value: 'EPSG:5179', title: 'Korea 2000 / Central Belt 2010' },\n    { value: 'EPSG:4326', title: 'WGS 84 (GPS 위경도)' },\n    { value: 'EPSG:3857', title: 'WGS 84 / Pseudo-Mercator (웹 지도)' },\n    { value: 'EPSG:5181', title: 'Korea 2000 / Central Belt (Kakao)' },\n    { value: 'EPSG:5186', title: 'Korea 2000 / East Belt (동부원점)' },\n    { value: 'EPSG:5174', title: 'Bessel 1841 / Korea Central Belt' },\n  ]}",
+              "text": "\n  items={[\n    { value: 'EPSG:5179', title: 'Korea 2000 / Central Belt 2010' },\n    { value: 'EPSG:4326', displayValue: 'WGS84', title: 'WGS 84 (GPS 위경도)' },\n    { value: 'EPSG:3857', title: 'WGS 84 / Pseudo-Mercator (웹 지도)' },\n    { value: 'EPSG:5181', title: 'Korea 2000 / Central Belt (Kakao)' },\n    { value: 'EPSG:5186', title: 'Korea 2000 / East Belt (동부원점)' },\n    { value: 'EPSG:5174', title: 'Bessel 1841 / Korea Central Belt' },\n  ]}",
               "space": "\n  "
             },
             {
@@ -226,6 +336,12 @@
             },
             {
               "kind": "attr",
+              "arg": "withValueOnSelect",
+              "text": "\n  withValueOnSelect={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
               "arg": "disabled",
               "text": "\n  disabled={false}",
               "space": "\n  "
@@ -258,6 +374,7 @@
                 "variant",
                 "invalid",
                 "withValue",
+                "withValueOnSelect",
                 "disabled",
                 "readOnly",
                 "emptyItem",
@@ -270,16 +387,16 @@
             "\n/>;"
           ]
         },
-        "components-select--ghost-variant": {
-          "id": "components-select--ghost-variant",
-          "name": "Ghost Variant",
-          "snippet": "const GhostVariant = () => <GhostVariantStory\n  items={[\n    { value: 'EPSG:5179', title: 'Korea 2000 / Central Belt 2010' },\n    { value: 'EPSG:4326', title: 'WGS 84 (GPS 위경도)' },\n    { value: 'EPSG:3857', title: 'WGS 84 / Pseudo-Mercator (웹 지도)' },\n    { value: 'EPSG:5181', title: 'Korea 2000 / Central Belt (Kakao)' },\n    { value: 'EPSG:5186', title: 'Korea 2000 / East Belt (동부원점)' },\n    { value: 'EPSG:5174', title: 'Bessel 1841 / Korea Central Belt' },\n  ]}\n  placeholder=\"좌표계를 선택하세요\"\n  size=\"md\"\n  variant=\"ghost\"\n  invalid={false}\n  withValue\n  disabled={false}\n  readOnly={false}\n  emptyItem=\"선택\"\n  onValueChange={fn()}\n/>;",
+        "components-select--variants": {
+          "id": "components-select--variants",
+          "name": "Variants",
+          "snippet": "const Variants = () => <VariantsDemo\n  items={[\n    { value: 'EPSG:5179', title: 'Korea 2000 / Central Belt 2010' },\n    { value: 'EPSG:4326', displayValue: 'WGS84', title: 'WGS 84 (GPS 위경도)' },\n    { value: 'EPSG:3857', title: 'WGS 84 / Pseudo-Mercator (웹 지도)' },\n    { value: 'EPSG:5181', title: 'Korea 2000 / Central Belt (Kakao)' },\n    { value: 'EPSG:5186', title: 'Korea 2000 / East Belt (동부원점)' },\n    { value: 'EPSG:5174', title: 'Bessel 1841 / Korea Central Belt' },\n  ]}\n  placeholder=\"좌표계를 선택하세요\"\n  size=\"md\"\n  variant=\"default\"\n  invalid={false}\n  withValue\n  withValueOnSelect={false}\n  disabled={false}\n  readOnly={false}\n  emptyItem=\"선택\"\n  onValueChange={fn()}\n/>;",
           "template": [
-            "const GhostVariant = () => <GhostVariantStory",
+            "const Variants = () => <VariantsDemo",
             {
               "kind": "attr",
               "arg": "items",
-              "text": "\n  items={[\n    { value: 'EPSG:5179', title: 'Korea 2000 / Central Belt 2010' },\n    { value: 'EPSG:4326', title: 'WGS 84 (GPS 위경도)' },\n    { value: 'EPSG:3857', title: 'WGS 84 / Pseudo-Mercator (웹 지도)' },\n    { value: 'EPSG:5181', title: 'Korea 2000 / Central Belt (Kakao)' },\n    { value: 'EPSG:5186', title: 'Korea 2000 / East Belt (동부원점)' },\n    { value: 'EPSG:5174', title: 'Bessel 1841 / Korea Central Belt' },\n  ]}",
+              "text": "\n  items={[\n    { value: 'EPSG:5179', title: 'Korea 2000 / Central Belt 2010' },\n    { value: 'EPSG:4326', displayValue: 'WGS84', title: 'WGS 84 (GPS 위경도)' },\n    { value: 'EPSG:3857', title: 'WGS 84 / Pseudo-Mercator (웹 지도)' },\n    { value: 'EPSG:5181', title: 'Korea 2000 / Central Belt (Kakao)' },\n    { value: 'EPSG:5186', title: 'Korea 2000 / East Belt (동부원점)' },\n    { value: 'EPSG:5174', title: 'Bessel 1841 / Korea Central Belt' },\n  ]}",
               "space": "\n  "
             },
             {
@@ -297,7 +414,7 @@
             {
               "kind": "attr",
               "arg": "variant",
-              "text": "\n  variant=\"ghost\"",
+              "text": "\n  variant=\"default\"",
               "space": "\n  "
             },
             {
@@ -310,6 +427,12 @@
               "kind": "attr",
               "arg": "withValue",
               "text": "\n  withValue",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "withValueOnSelect",
+              "text": "\n  withValueOnSelect={false}",
               "space": "\n  "
             },
             {
@@ -346,6 +469,7 @@
                 "variant",
                 "invalid",
                 "withValue",
+                "withValueOnSelect",
                 "disabled",
                 "readOnly",
                 "emptyItem",
@@ -361,9 +485,15 @@
         "components-select--empty-items": {
           "id": "components-select--empty-items",
           "name": "Empty Items",
-          "snippet": "const EmptyItems = () => <div className=\"flex w-72 flex-col gap-2\">\n  <SimpleSelect\n    placeholder=\"좌표계를 선택하세요\" size=\"md\" variant=\"default\" invalid={false} withValue disabled={false} readOnly={false} onValueChange={fn()}\n    items={[]}\n    emptyItem=\"선택 가능한 레이어가 없습니다\"\n  />\n</div>;",
+          "snippet": "const EmptyItems = () => <div className=\"flex w-72 flex-col gap-2\">\n  <SimpleSelect\n    items={[]}\n    placeholder=\"좌표계를 선택하세요\"\n    size=\"md\"\n    variant=\"default\"\n    invalid={false}\n    withValue\n    withValueOnSelect={false}\n    disabled={false}\n    readOnly={false}\n    emptyItem=\"선택 가능한 레이어가 없습니다\"\n    onValueChange={fn()}\n  />\n</div>;",
           "template": [
             "const EmptyItems = () => <div className=\"flex w-72 flex-col gap-2\">\n  <SimpleSelect",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[]}",
+              "space": "\n    "
+            },
             {
               "kind": "attr",
               "arg": "placeholder",
@@ -373,77 +503,90 @@
             {
               "kind": "attr",
               "arg": "size",
-              "text": " size=\"md\"",
-              "space": " "
+              "text": "\n    size=\"md\"",
+              "space": "\n    "
             },
             {
               "kind": "attr",
               "arg": "variant",
-              "text": " variant=\"default\"",
-              "space": " "
+              "text": "\n    variant=\"default\"",
+              "space": "\n    "
             },
             {
               "kind": "attr",
               "arg": "invalid",
-              "text": " invalid={false}",
-              "space": " "
+              "text": "\n    invalid={false}",
+              "space": "\n    "
             },
             {
               "kind": "attr",
               "arg": "withValue",
-              "text": " withValue",
-              "space": " "
+              "text": "\n    withValue",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "withValueOnSelect",
+              "text": "\n    withValueOnSelect={false}",
+              "space": "\n    "
             },
             {
               "kind": "attr",
               "arg": "disabled",
-              "text": " disabled={false}",
-              "space": " "
+              "text": "\n    disabled={false}",
+              "space": "\n    "
             },
             {
               "kind": "attr",
               "arg": "readOnly",
-              "text": " readOnly={false}",
-              "space": " "
+              "text": "\n    readOnly={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "emptyItem",
+              "text": "\n    emptyItem=\"선택 가능한 레이어가 없습니다\"",
+              "space": "\n    "
             },
             {
               "kind": "attr",
               "arg": "onValueChange",
-              "text": " onValueChange={fn()}",
-              "space": " "
+              "text": "\n    onValueChange={fn()}",
+              "space": "\n    "
             },
             {
               "kind": "attrs",
               "spread": true,
               "except": [
                 "items",
-                "emptyItem",
                 "placeholder",
                 "size",
                 "variant",
                 "invalid",
                 "withValue",
+                "withValueOnSelect",
                 "disabled",
                 "readOnly",
+                "emptyItem",
                 "onValueChange"
               ],
-              "separator": " ",
+              "separator": "\n    ",
               "text": "",
-              "space": " "
+              "space": "\n    "
             },
-            "\n    items={[]}\n    emptyItem=\"선택 가능한 레이어가 없습니다\"\n  />\n</div>;"
+            "\n  />\n</div>;"
           ]
         },
         "components-select--disabled-and-read-only": {
           "id": "components-select--disabled-and-read-only",
           "name": "Disabled And Read Only",
-          "snippet": "const DisabledAndReadOnly = () => <div className=\"flex w-80 flex-col gap-4\">\n  <div>\n    <span className=\"mb-1 block text-xs font-semibold text-muted-foreground\">\n      Disabled\n    </span>\n    <SimpleSelect\n      items={[\n        { value: 'EPSG:5179', title: 'Korea 2000 / Central Belt 2010' },\n        { value: 'EPSG:4326', title: 'WGS 84 (GPS 위경도)' },\n        { value: 'EPSG:3857', title: 'WGS 84 / Pseudo-Mercator (웹 지도)' },\n        { value: 'EPSG:5181', title: 'Korea 2000 / Central Belt (Kakao)' },\n        { value: 'EPSG:5186', title: 'Korea 2000 / East Belt (동부원점)' },\n        { value: 'EPSG:5174', title: 'Bessel 1841 / Korea Central Belt' },\n      ]}\n      placeholder=\"좌표계를 선택하세요\"\n      size=\"md\"\n      variant=\"default\"\n      invalid={false}\n      withValue\n      readOnly={false}\n      emptyItem=\"선택\"\n      onValueChange={fn()}\n      disabled\n      defaultValue=\"EPSG:5179\"\n    />\n  </div>\n  <div>\n    <span className=\"mb-1 block text-xs font-semibold text-muted-foreground\">\n      ReadOnly (텍스트 마우스 드래그 선택 가능)\n    </span>\n    <SimpleSelect\n      items={[\n        { value: 'EPSG:5179', title: 'Korea 2000 / Central Belt 2010' },\n        { value: 'EPSG:4326', title: 'WGS 84 (GPS 위경도)' },\n        { value: 'EPSG:3857', title: 'WGS 84 / Pseudo-Mercator (웹 지도)' },\n        { value: 'EPSG:5181', title: 'Korea 2000 / Central Belt (Kakao)' },\n        { value: 'EPSG:5186', title: 'Korea 2000 / East Belt (동부원점)' },\n        { value: 'EPSG:5174', title: 'Bessel 1841 / Korea Central Belt' },\n      ]}\n      placeholder=\"좌표계를 선택하세요\"\n      size=\"md\"\n      variant=\"default\"\n      invalid={false}\n      withValue\n      disabled={false}\n      emptyItem=\"선택\"\n      onValueChange={fn()}\n      readOnly\n      defaultValue=\"EPSG:5179\"\n    />\n  </div>\n</div>;",
+          "snippet": "const DisabledAndReadOnly = () => <div className=\"flex w-80 flex-col gap-4\">\n  <div>\n    <span className=\"mb-1 block text-xs font-semibold text-muted-foreground\">\n      Disabled\n    </span>\n    <SimpleSelect\n      items={[\n        { value: 'EPSG:5179', title: 'Korea 2000 / Central Belt 2010' },\n        { value: 'EPSG:4326', displayValue: 'WGS84', title: 'WGS 84 (GPS 위경도)' },\n        { value: 'EPSG:3857', title: 'WGS 84 / Pseudo-Mercator (웹 지도)' },\n        { value: 'EPSG:5181', title: 'Korea 2000 / Central Belt (Kakao)' },\n        { value: 'EPSG:5186', title: 'Korea 2000 / East Belt (동부원점)' },\n        { value: 'EPSG:5174', title: 'Bessel 1841 / Korea Central Belt' },\n      ]}\n      placeholder=\"좌표계를 선택하세요\"\n      size=\"md\"\n      variant=\"default\"\n      invalid={false}\n      withValue\n      withValueOnSelect={false}\n      readOnly={false}\n      emptyItem=\"선택\"\n      onValueChange={fn()}\n      disabled\n      defaultValue=\"EPSG:5179\"\n    />\n  </div>\n  <div>\n    <span className=\"mb-1 block text-xs font-semibold text-muted-foreground\">\n      ReadOnly (텍스트 마우스 드래그 선택 가능)\n    </span>\n    <SimpleSelect\n      items={[\n        { value: 'EPSG:5179', title: 'Korea 2000 / Central Belt 2010' },\n        { value: 'EPSG:4326', displayValue: 'WGS84', title: 'WGS 84 (GPS 위경도)' },\n        { value: 'EPSG:3857', title: 'WGS 84 / Pseudo-Mercator (웹 지도)' },\n        { value: 'EPSG:5181', title: 'Korea 2000 / Central Belt (Kakao)' },\n        { value: 'EPSG:5186', title: 'Korea 2000 / East Belt (동부원점)' },\n        { value: 'EPSG:5174', title: 'Bessel 1841 / Korea Central Belt' },\n      ]}\n      placeholder=\"좌표계를 선택하세요\"\n      size=\"md\"\n      variant=\"default\"\n      invalid={false}\n      withValue\n      withValueOnSelect={false}\n      disabled={false}\n      emptyItem=\"선택\"\n      onValueChange={fn()}\n      readOnly\n      defaultValue=\"EPSG:5179\"\n    />\n  </div>\n</div>;",
           "template": [
             "const DisabledAndReadOnly = () => <div className=\"flex w-80 flex-col gap-4\">\n  <div>\n    <span className=\"mb-1 block text-xs font-semibold text-muted-foreground\">\n      Disabled\n    </span>\n    <SimpleSelect",
             {
               "kind": "attr",
               "arg": "items",
-              "text": "\n      items={[\n        { value: 'EPSG:5179', title: 'Korea 2000 / Central Belt 2010' },\n        { value: 'EPSG:4326', title: 'WGS 84 (GPS 위경도)' },\n        { value: 'EPSG:3857', title: 'WGS 84 / Pseudo-Mercator (웹 지도)' },\n        { value: 'EPSG:5181', title: 'Korea 2000 / Central Belt (Kakao)' },\n        { value: 'EPSG:5186', title: 'Korea 2000 / East Belt (동부원점)' },\n        { value: 'EPSG:5174', title: 'Bessel 1841 / Korea Central Belt' },\n      ]}",
+              "text": "\n      items={[\n        { value: 'EPSG:5179', title: 'Korea 2000 / Central Belt 2010' },\n        { value: 'EPSG:4326', displayValue: 'WGS84', title: 'WGS 84 (GPS 위경도)' },\n        { value: 'EPSG:3857', title: 'WGS 84 / Pseudo-Mercator (웹 지도)' },\n        { value: 'EPSG:5181', title: 'Korea 2000 / Central Belt (Kakao)' },\n        { value: 'EPSG:5186', title: 'Korea 2000 / East Belt (동부원점)' },\n        { value: 'EPSG:5174', title: 'Bessel 1841 / Korea Central Belt' },\n      ]}",
               "space": "\n      "
             },
             {
@@ -474,6 +617,12 @@
               "kind": "attr",
               "arg": "withValue",
               "text": "\n      withValue",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "withValueOnSelect",
+              "text": "\n      withValueOnSelect={false}",
               "space": "\n      "
             },
             {
@@ -506,6 +655,7 @@
                 "variant",
                 "invalid",
                 "withValue",
+                "withValueOnSelect",
                 "readOnly",
                 "emptyItem",
                 "onValueChange"
@@ -518,7 +668,7 @@
             {
               "kind": "attr",
               "arg": "items",
-              "text": "\n      items={[\n        { value: 'EPSG:5179', title: 'Korea 2000 / Central Belt 2010' },\n        { value: 'EPSG:4326', title: 'WGS 84 (GPS 위경도)' },\n        { value: 'EPSG:3857', title: 'WGS 84 / Pseudo-Mercator (웹 지도)' },\n        { value: 'EPSG:5181', title: 'Korea 2000 / Central Belt (Kakao)' },\n        { value: 'EPSG:5186', title: 'Korea 2000 / East Belt (동부원점)' },\n        { value: 'EPSG:5174', title: 'Bessel 1841 / Korea Central Belt' },\n      ]}",
+              "text": "\n      items={[\n        { value: 'EPSG:5179', title: 'Korea 2000 / Central Belt 2010' },\n        { value: 'EPSG:4326', displayValue: 'WGS84', title: 'WGS 84 (GPS 위경도)' },\n        { value: 'EPSG:3857', title: 'WGS 84 / Pseudo-Mercator (웹 지도)' },\n        { value: 'EPSG:5181', title: 'Korea 2000 / Central Belt (Kakao)' },\n        { value: 'EPSG:5186', title: 'Korea 2000 / East Belt (동부원점)' },\n        { value: 'EPSG:5174', title: 'Bessel 1841 / Korea Central Belt' },\n      ]}",
               "space": "\n      "
             },
             {
@@ -553,6 +703,12 @@
             },
             {
               "kind": "attr",
+              "arg": "withValueOnSelect",
+              "text": "\n      withValueOnSelect={false}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
               "arg": "disabled",
               "text": "\n      disabled={false}",
               "space": "\n      "
@@ -581,6 +737,7 @@
                 "variant",
                 "invalid",
                 "withValue",
+                "withValueOnSelect",
                 "disabled",
                 "emptyItem",
                 "onValueChange"
@@ -595,13 +752,13 @@
         "components-select--uncontrolled": {
           "id": "components-select--uncontrolled",
           "name": "Uncontrolled",
-          "snippet": "const Uncontrolled = () => <div className=\"w-80\">\n  <SimpleSelect\n    items={[\n      { value: 'EPSG:5179', title: 'Korea 2000 / Central Belt 2010' },\n      { value: 'EPSG:4326', title: 'WGS 84 (GPS 위경도)' },\n      { value: 'EPSG:3857', title: 'WGS 84 / Pseudo-Mercator (웹 지도)' },\n      { value: 'EPSG:5181', title: 'Korea 2000 / Central Belt (Kakao)' },\n      { value: 'EPSG:5186', title: 'Korea 2000 / East Belt (동부원점)' },\n      { value: 'EPSG:5174', title: 'Bessel 1841 / Korea Central Belt' },\n    ]}\n    placeholder=\"좌표계를 선택하세요\"\n    size=\"md\"\n    variant=\"default\"\n    invalid={false}\n    withValue\n    disabled={false}\n    readOnly={false}\n    emptyItem=\"선택\"\n    onValueChange={fn()}\n    defaultValue=\"EPSG:5179\"\n  />\n</div>;",
+          "snippet": "const Uncontrolled = () => <div className=\"w-80\">\n  <SimpleSelect\n    items={[\n      { value: 'EPSG:5179', title: 'Korea 2000 / Central Belt 2010' },\n      { value: 'EPSG:4326', displayValue: 'WGS84', title: 'WGS 84 (GPS 위경도)' },\n      { value: 'EPSG:3857', title: 'WGS 84 / Pseudo-Mercator (웹 지도)' },\n      { value: 'EPSG:5181', title: 'Korea 2000 / Central Belt (Kakao)' },\n      { value: 'EPSG:5186', title: 'Korea 2000 / East Belt (동부원점)' },\n      { value: 'EPSG:5174', title: 'Bessel 1841 / Korea Central Belt' },\n    ]}\n    placeholder=\"좌표계를 선택하세요\"\n    size=\"md\"\n    variant=\"default\"\n    invalid={false}\n    withValue\n    withValueOnSelect={false}\n    disabled={false}\n    readOnly={false}\n    emptyItem=\"선택\"\n    onValueChange={fn()}\n    defaultValue=\"EPSG:5179\"\n  />\n</div>;",
           "template": [
             "const Uncontrolled = () => <div className=\"w-80\">\n  <SimpleSelect",
             {
               "kind": "attr",
               "arg": "items",
-              "text": "\n    items={[\n      { value: 'EPSG:5179', title: 'Korea 2000 / Central Belt 2010' },\n      { value: 'EPSG:4326', title: 'WGS 84 (GPS 위경도)' },\n      { value: 'EPSG:3857', title: 'WGS 84 / Pseudo-Mercator (웹 지도)' },\n      { value: 'EPSG:5181', title: 'Korea 2000 / Central Belt (Kakao)' },\n      { value: 'EPSG:5186', title: 'Korea 2000 / East Belt (동부원점)' },\n      { value: 'EPSG:5174', title: 'Bessel 1841 / Korea Central Belt' },\n    ]}",
+              "text": "\n    items={[\n      { value: 'EPSG:5179', title: 'Korea 2000 / Central Belt 2010' },\n      { value: 'EPSG:4326', displayValue: 'WGS84', title: 'WGS 84 (GPS 위경도)' },\n      { value: 'EPSG:3857', title: 'WGS 84 / Pseudo-Mercator (웹 지도)' },\n      { value: 'EPSG:5181', title: 'Korea 2000 / Central Belt (Kakao)' },\n      { value: 'EPSG:5186', title: 'Korea 2000 / East Belt (동부원점)' },\n      { value: 'EPSG:5174', title: 'Bessel 1841 / Korea Central Belt' },\n    ]}",
               "space": "\n    "
             },
             {
@@ -632,6 +789,12 @@
               "kind": "attr",
               "arg": "withValue",
               "text": "\n    withValue",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "withValueOnSelect",
+              "text": "\n    withValueOnSelect={false}",
               "space": "\n    "
             },
             {
@@ -674,6 +837,7 @@
                 "variant",
                 "invalid",
                 "withValue",
+                "withValueOnSelect",
                 "disabled",
                 "readOnly",
                 "emptyItem",
@@ -690,21 +854,21 @@
         "components-select--compound-pattern": {
           "id": "components-select--compound-pattern",
           "name": "Compound Pattern",
-          "snippet": "const CompoundPattern = () => <CompoundPatternStory />;",
+          "snippet": "const CompoundPattern = () => <CompoundPatternDemo />;",
           "template": [
-            "const CompoundPattern = () => <CompoundPatternStory />;"
+            "const CompoundPattern = () => <CompoundPatternDemo />;"
           ]
         },
         "components-select--invalid": {
           "id": "components-select--invalid",
           "name": "Invalid",
-          "snippet": "const Invalid = () => <InvalidStory\n  items={[\n    { value: 'EPSG:5179', title: 'Korea 2000 / Central Belt 2010' },\n    { value: 'EPSG:4326', title: 'WGS 84 (GPS 위경도)' },\n    { value: 'EPSG:3857', title: 'WGS 84 / Pseudo-Mercator (웹 지도)' },\n    { value: 'EPSG:5181', title: 'Korea 2000 / Central Belt (Kakao)' },\n    { value: 'EPSG:5186', title: 'Korea 2000 / East Belt (동부원점)' },\n    { value: 'EPSG:5174', title: 'Bessel 1841 / Korea Central Belt' },\n  ]}\n  placeholder=\"좌표계를 선택하세요\"\n  size=\"md\"\n  variant=\"default\"\n  invalid={false}\n  withValue\n  disabled={false}\n  readOnly={false}\n  emptyItem=\"선택\"\n  onValueChange={fn()}\n/>;",
+          "snippet": "const Invalid = () => <InvalidDemo\n  items={[\n    { value: 'EPSG:5179', title: 'Korea 2000 / Central Belt 2010' },\n    { value: 'EPSG:4326', displayValue: 'WGS84', title: 'WGS 84 (GPS 위경도)' },\n    { value: 'EPSG:3857', title: 'WGS 84 / Pseudo-Mercator (웹 지도)' },\n    { value: 'EPSG:5181', title: 'Korea 2000 / Central Belt (Kakao)' },\n    { value: 'EPSG:5186', title: 'Korea 2000 / East Belt (동부원점)' },\n    { value: 'EPSG:5174', title: 'Bessel 1841 / Korea Central Belt' },\n  ]}\n  placeholder=\"좌표계를 선택하세요\"\n  size=\"md\"\n  variant=\"default\"\n  invalid={false}\n  withValue\n  withValueOnSelect={false}\n  disabled={false}\n  readOnly={false}\n  emptyItem=\"선택\"\n  onValueChange={fn()}\n/>;",
           "template": [
-            "const Invalid = () => <InvalidStory",
+            "const Invalid = () => <InvalidDemo",
             {
               "kind": "attr",
               "arg": "items",
-              "text": "\n  items={[\n    { value: 'EPSG:5179', title: 'Korea 2000 / Central Belt 2010' },\n    { value: 'EPSG:4326', title: 'WGS 84 (GPS 위경도)' },\n    { value: 'EPSG:3857', title: 'WGS 84 / Pseudo-Mercator (웹 지도)' },\n    { value: 'EPSG:5181', title: 'Korea 2000 / Central Belt (Kakao)' },\n    { value: 'EPSG:5186', title: 'Korea 2000 / East Belt (동부원점)' },\n    { value: 'EPSG:5174', title: 'Bessel 1841 / Korea Central Belt' },\n  ]}",
+              "text": "\n  items={[\n    { value: 'EPSG:5179', title: 'Korea 2000 / Central Belt 2010' },\n    { value: 'EPSG:4326', displayValue: 'WGS84', title: 'WGS 84 (GPS 위경도)' },\n    { value: 'EPSG:3857', title: 'WGS 84 / Pseudo-Mercator (웹 지도)' },\n    { value: 'EPSG:5181', title: 'Korea 2000 / Central Belt (Kakao)' },\n    { value: 'EPSG:5186', title: 'Korea 2000 / East Belt (동부원점)' },\n    { value: 'EPSG:5174', title: 'Bessel 1841 / Korea Central Belt' },\n  ]}",
               "space": "\n  "
             },
             {
@@ -735,6 +899,12 @@
               "kind": "attr",
               "arg": "withValue",
               "text": "\n  withValue",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "withValueOnSelect",
+              "text": "\n  withValueOnSelect={false}",
               "space": "\n  "
             },
             {
@@ -771,6 +941,7 @@
                 "variant",
                 "invalid",
                 "withValue",
+                "withValueOnSelect",
                 "disabled",
                 "readOnly",
                 "emptyItem",

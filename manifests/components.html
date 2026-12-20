@@ -620,13 +620,13 @@
 <header>
   <div class="wrap">
     <h1>Manifest Debugger</h1>
-    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><a class="filter-pill err" data-k="errors" href="#filter-errors">3/49 API errors</a><a class="filter-pill info" data-k="infos" href="#filter-infos">48/49 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">2/49 without API description</a><span class="filter-pill ok" aria-disabled="true">270 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">15/270 incomplete snippets</a></div>
+    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><a class="filter-pill err" data-k="errors" href="#filter-errors">3/49 API errors</a><a class="filter-pill info" data-k="infos" href="#filter-infos">48/49 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">2/49 without API description</a><span class="filter-pill ok" aria-disabled="true">273 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">15/273 incomplete snippets</a></div>
   </div>
 </header>
 <main>
   <div class="wrap">
     <div class="note ok" style="margin-bottom: 16px;">
-              Using <code>react-component-meta</code>. Generation took <strong>0.2s</strong>.
+              Using <code>react-component-meta</code>. Generation took <strong>0.0s</strong>.
             </div>
     <h2 class="section-title">Components</h2>
     <div class="grid" role="list">
@@ -3357,9 +3357,9 @@ import { fn } from 'storybook/test';</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Combobox</h2>
       <div class="badges">
-        <label for="c-11-components-combobox-props" class="badge ok as-toggle">41 prop types</label>
+        <label for="c-11-components-combobox-props" class="badge ok as-toggle">42 prop types</label>
         <label for="c-11-components-combobox-info" class="badge info as-toggle">1 info</label>
-        <label for="c-11-components-combobox-stories" class="badge ok as-toggle">8 stories</label>
+        <label for="c-11-components-combobox-stories" class="badge ok as-toggle">10 stories</label>
         
         
       </div>
@@ -3393,7 +3393,7 @@ import { fn } from 'storybook/test';</code></pre>
           <div class="note ok">
             <div class="row">
               <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
-              <span class="badge ok">41 prop types</span>
+              <span class="badge ok">42 prop types</span>
             </div>
             <pre><code>Component: src/components/Combobox.tsx::Combobox</code></pre>
             <pre><code>Props:</code></pre>
@@ -3606,7 +3606,12 @@ variant?: &quot;default&quot; | &quot;ghost&quot; | &quot;outline-ghost&quot; = 
 /**
  * Whether the items are being externally virtualized.
  */
-virtualized?: boolean = false</code></pre>
+virtualized?: boolean = false
+
+/**
+ * 선택 완료 후 입력창에도 라벨과 함께 value 코드를 표시할지 여부
+ */
+withValueOnSelect?: boolean = false</code></pre>
           </div>
         </div>
     
@@ -3630,7 +3635,7 @@ import { fn } from 'storybook/test';</code></pre>
               </div>
               
               
-              <pre><code>const Default = () =&gt; &lt;DefaultComboboxDemo
+              <pre><code>const Default = () =&gt; &lt;ControlledComboboxDemo
   items={[
     { value: &#39;EPSG:5179&#39;, label: &#39;Korea 2000 / Central Belt 2010&#39; },
     { value: &#39;EPSG:4326&#39;, label: &#39;WGS 84 (GPS 위경도)&#39; },
@@ -3638,6 +3643,10 @@ import { fn } from 'storybook/test';</code></pre>
     { value: &#39;EPSG:5181&#39;, label: &#39;Korea 2000 / Central Belt (Kakao)&#39; },
     { value: &#39;EPSG:5186&#39;, label: &#39;Korea 2000 / East Belt (동부원점)&#39; },
     { value: &#39;EPSG:5174&#39;, label: &#39;Bessel 1841 / Korea Central Belt (구 지적도)&#39; },
+    {
+      value: &#39;EPSG:1000&#39;,
+      label: &#39;Bessel 1841 / Korea Central Belt 좌표계 길어~ 타이틀 길면 어떻게?&#39;,
+    },
     { value: &#39;EPSG:900913&#39;, label: &#39;Google Mercator (레거시)&#39;, readonly: true },
     { value: &#39;EPSG:0000&#39;, label: &#39;숨겨진 좌표계&#39;, visible: false },
   ]}
@@ -3647,6 +3656,45 @@ import { fn } from 'storybook/test';</code></pre>
   invalid={false}
   labelOnly={false}
   valueOnly={false}
+  withValueOnSelect={false}
+  autoHighlight
+  disabled={false}
+  readOnly={false}
+  emptyText=&quot;항목이 없습니다&quot;
+  onValueChange={fn()}
+  onEnterKeyDown={fn()}
+/&gt;;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">With Value On Select</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const WithValueOnSelect = () =&gt; &lt;WithValueOnSelectDemo
+  items={[
+    { value: &#39;EPSG:5179&#39;, label: &#39;Korea 2000 / Central Belt 2010&#39; },
+    { value: &#39;EPSG:4326&#39;, label: &#39;WGS 84 (GPS 위경도)&#39; },
+    { value: &#39;EPSG:3857&#39;, label: &#39;WGS 84 / Pseudo-Mercator (웹 지도)&#39; },
+    { value: &#39;EPSG:5181&#39;, label: &#39;Korea 2000 / Central Belt (Kakao)&#39; },
+    { value: &#39;EPSG:5186&#39;, label: &#39;Korea 2000 / East Belt (동부원점)&#39; },
+    { value: &#39;EPSG:5174&#39;, label: &#39;Bessel 1841 / Korea Central Belt (구 지적도)&#39; },
+    {
+      value: &#39;EPSG:1000&#39;,
+      label: &#39;Bessel 1841 / Korea Central Belt 좌표계 길어~ 타이틀 길면 어떻게?&#39;,
+    },
+    { value: &#39;EPSG:900913&#39;, label: &#39;Google Mercator (레거시)&#39;, readonly: true },
+    { value: &#39;EPSG:0000&#39;, label: &#39;숨겨진 좌표계&#39;, visible: false },
+  ]}
+  placeholder=&quot;선택 또는 입력...&quot;
+  size=&quot;md&quot;
+  variant=&quot;default&quot;
+  invalid={false}
+  labelOnly={false}
+  valueOnly={false}
+  withValueOnSelect
   autoHighlight
   disabled={false}
   readOnly={false}
@@ -3663,7 +3711,7 @@ import { fn } from 'storybook/test';</code></pre>
               </div>
               
               
-              <pre><code>const LabelOnly = () =&gt; &lt;LabelOnlyDemo
+              <pre><code>const LabelOnly = () =&gt; &lt;ControlledComboboxDemo
   items={[
     { value: &#39;EPSG:5179&#39;, label: &#39;Korea 2000 / Central Belt 2010&#39; },
     { value: &#39;EPSG:4326&#39;, label: &#39;WGS 84 (GPS 위경도)&#39; },
@@ -3671,6 +3719,10 @@ import { fn } from 'storybook/test';</code></pre>
     { value: &#39;EPSG:5181&#39;, label: &#39;Korea 2000 / Central Belt (Kakao)&#39; },
     { value: &#39;EPSG:5186&#39;, label: &#39;Korea 2000 / East Belt (동부원점)&#39; },
     { value: &#39;EPSG:5174&#39;, label: &#39;Bessel 1841 / Korea Central Belt (구 지적도)&#39; },
+    {
+      value: &#39;EPSG:1000&#39;,
+      label: &#39;Bessel 1841 / Korea Central Belt 좌표계 길어~ 타이틀 길면 어떻게?&#39;,
+    },
     { value: &#39;EPSG:900913&#39;, label: &#39;Google Mercator (레거시)&#39;, readonly: true },
     { value: &#39;EPSG:0000&#39;, label: &#39;숨겨진 좌표계&#39;, visible: false },
   ]}
@@ -3680,6 +3732,7 @@ import { fn } from 'storybook/test';</code></pre>
   invalid={false}
   labelOnly
   valueOnly={false}
+  withValueOnSelect={false}
   autoHighlight
   disabled={false}
   readOnly={false}
@@ -3696,7 +3749,7 @@ import { fn } from 'storybook/test';</code></pre>
               </div>
               
               
-              <pre><code>const ValueOnly = () =&gt; &lt;ValueOnlyDemo
+              <pre><code>const ValueOnly = () =&gt; &lt;ControlledComboboxDemo
   items={[
     { value: &#39;EPSG:5179&#39;, label: &#39;Korea 2000 / Central Belt 2010&#39; },
     { value: &#39;EPSG:4326&#39;, label: &#39;WGS 84 (GPS 위경도)&#39; },
@@ -3704,6 +3757,10 @@ import { fn } from 'storybook/test';</code></pre>
     { value: &#39;EPSG:5181&#39;, label: &#39;Korea 2000 / Central Belt (Kakao)&#39; },
     { value: &#39;EPSG:5186&#39;, label: &#39;Korea 2000 / East Belt (동부원점)&#39; },
     { value: &#39;EPSG:5174&#39;, label: &#39;Bessel 1841 / Korea Central Belt (구 지적도)&#39; },
+    {
+      value: &#39;EPSG:1000&#39;,
+      label: &#39;Bessel 1841 / Korea Central Belt 좌표계 길어~ 타이틀 길면 어떻게?&#39;,
+    },
     { value: &#39;EPSG:900913&#39;, label: &#39;Google Mercator (레거시)&#39;, readonly: true },
     { value: &#39;EPSG:0000&#39;, label: &#39;숨겨진 좌표계&#39;, visible: false },
   ]}
@@ -3713,12 +3770,14 @@ import { fn } from 'storybook/test';</code></pre>
   invalid={false}
   labelOnly={false}
   valueOnly
+  withValueOnSelect={false}
   autoHighlight
   disabled={false}
   readOnly={false}
   emptyText=&quot;항목이 없습니다&quot;
   onValueChange={fn()}
   onEnterKeyDown={fn()}
+  initialValue=&quot;EPSG:4326&quot;
 /&gt;;</code></pre>
               
             </div>
@@ -3737,6 +3796,10 @@ import { fn } from 'storybook/test';</code></pre>
     { value: &#39;EPSG:5181&#39;, label: &#39;Korea 2000 / Central Belt (Kakao)&#39; },
     { value: &#39;EPSG:5186&#39;, label: &#39;Korea 2000 / East Belt (동부원점)&#39; },
     { value: &#39;EPSG:5174&#39;, label: &#39;Bessel 1841 / Korea Central Belt (구 지적도)&#39; },
+    {
+      value: &#39;EPSG:1000&#39;,
+      label: &#39;Bessel 1841 / Korea Central Belt 좌표계 길어~ 타이틀 길면 어떻게?&#39;,
+    },
     { value: &#39;EPSG:900913&#39;, label: &#39;Google Mercator (레거시)&#39;, readonly: true },
     { value: &#39;EPSG:0000&#39;, label: &#39;숨겨진 좌표계&#39;, visible: false },
   ]}
@@ -3746,6 +3809,45 @@ import { fn } from 'storybook/test';</code></pre>
   invalid={false}
   labelOnly={false}
   valueOnly={false}
+  withValueOnSelect={false}
+  autoHighlight
+  disabled={false}
+  readOnly={false}
+  emptyText=&quot;항목이 없습니다&quot;
+  onValueChange={fn()}
+  onEnterKeyDown={fn()}
+/&gt;;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Variants</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Variants = () =&gt; &lt;VariantsDemo
+  items={[
+    { value: &#39;EPSG:5179&#39;, label: &#39;Korea 2000 / Central Belt 2010&#39; },
+    { value: &#39;EPSG:4326&#39;, label: &#39;WGS 84 (GPS 위경도)&#39; },
+    { value: &#39;EPSG:3857&#39;, label: &#39;WGS 84 / Pseudo-Mercator (웹 지도)&#39; },
+    { value: &#39;EPSG:5181&#39;, label: &#39;Korea 2000 / Central Belt (Kakao)&#39; },
+    { value: &#39;EPSG:5186&#39;, label: &#39;Korea 2000 / East Belt (동부원점)&#39; },
+    { value: &#39;EPSG:5174&#39;, label: &#39;Bessel 1841 / Korea Central Belt (구 지적도)&#39; },
+    {
+      value: &#39;EPSG:1000&#39;,
+      label: &#39;Bessel 1841 / Korea Central Belt 좌표계 길어~ 타이틀 길면 어떻게?&#39;,
+    },
+    { value: &#39;EPSG:900913&#39;, label: &#39;Google Mercator (레거시)&#39;, readonly: true },
+    { value: &#39;EPSG:0000&#39;, label: &#39;숨겨진 좌표계&#39;, visible: false },
+  ]}
+  placeholder=&quot;선택 또는 입력...&quot;
+  size=&quot;md&quot;
+  variant=&quot;default&quot;
+  invalid={false}
+  labelOnly={false}
+  valueOnly={false}
+  withValueOnSelect={false}
   autoHighlight
   disabled={false}
   readOnly={false}
@@ -3770,6 +3872,10 @@ import { fn } from 'storybook/test';</code></pre>
     { value: &#39;EPSG:5181&#39;, label: &#39;Korea 2000 / Central Belt (Kakao)&#39; },
     { value: &#39;EPSG:5186&#39;, label: &#39;Korea 2000 / East Belt (동부원점)&#39; },
     { value: &#39;EPSG:5174&#39;, label: &#39;Bessel 1841 / Korea Central Belt (구 지적도)&#39; },
+    {
+      value: &#39;EPSG:1000&#39;,
+      label: &#39;Bessel 1841 / Korea Central Belt 좌표계 길어~ 타이틀 길면 어떻게?&#39;,
+    },
     { value: &#39;EPSG:900913&#39;, label: &#39;Google Mercator (레거시)&#39;, readonly: true },
     { value: &#39;EPSG:0000&#39;, label: &#39;숨겨진 좌표계&#39;, visible: false },
   ]}
@@ -3779,6 +3885,7 @@ import { fn } from 'storybook/test';</code></pre>
   invalid={false}
   labelOnly={false}
   valueOnly={false}
+  withValueOnSelect={false}
   autoHighlight
   disabled={false}
   readOnly={false}
@@ -3804,6 +3911,10 @@ import { fn } from 'storybook/test';</code></pre>
       { value: &#39;EPSG:5181&#39;, label: &#39;Korea 2000 / Central Belt (Kakao)&#39; },
       { value: &#39;EPSG:5186&#39;, label: &#39;Korea 2000 / East Belt (동부원점)&#39; },
       { value: &#39;EPSG:5174&#39;, label: &#39;Bessel 1841 / Korea Central Belt (구 지적도)&#39; },
+      {
+        value: &#39;EPSG:1000&#39;,
+        label: &#39;Bessel 1841 / Korea Central Belt 좌표계 길어~ 타이틀 길면 어떻게?&#39;,
+      },
       { value: &#39;EPSG:900913&#39;, label: &#39;Google Mercator (레거시)&#39;, readonly: true },
       { value: &#39;EPSG:0000&#39;, label: &#39;숨겨진 좌표계&#39;, visible: false },
     ]}
@@ -3813,6 +3924,7 @@ import { fn } from 'storybook/test';</code></pre>
     invalid={false}
     labelOnly={false}
     valueOnly={false}
+    withValueOnSelect={false}
     autoHighlight
     disabled={false}
     readOnly={false}
@@ -3843,20 +3955,14 @@ import { fn } from 'storybook/test';</code></pre>
         { value: &#39;EPSG:5181&#39;, label: &#39;Korea 2000 / Central Belt (Kakao)&#39; },
         { value: &#39;EPSG:5186&#39;, label: &#39;Korea 2000 / East Belt (동부원점)&#39; },
         { value: &#39;EPSG:5174&#39;, label: &#39;Bessel 1841 / Korea Central Belt (구 지적도)&#39; },
+        {
+          value: &#39;EPSG:1000&#39;,
+          label: &#39;Bessel 1841 / Korea Central Belt 좌표계 길어~ 타이틀 길면 어떻게?&#39;,
+        },
         { value: &#39;EPSG:900913&#39;, label: &#39;Google Mercator (레거시)&#39;, readonly: true },
         { value: &#39;EPSG:0000&#39;, label: &#39;숨겨진 좌표계&#39;, visible: false },
-      ]}
-      placeholder=&quot;선택 또는 입력...&quot;
-      size=&quot;md&quot;
-      variant=&quot;default&quot;
-      invalid={false}
-      labelOnly={false}
-      valueOnly={false}
-      autoHighlight
-      readOnly={false}
-      emptyText=&quot;항목이 없습니다&quot;
-      onValueChange={fn()}
-      onEnterKeyDown={fn()}
+      ]} placeholder=&quot;선택 또는 입력...&quot; size=&quot;md&quot; variant=&quot;default&quot; invalid={false} labelOnly={false} valueOnly={false} withValueOnSelect={false} autoHighlight readOnly={false} emptyText=&quot;항목이 없습니다&quot; onValueChange={fn()} onEnterKeyDown={fn()}
+      aria-label=&quot;비활성 콤보박스&quot;
       disabled
       defaultValue=&quot;EPSG:5179&quot;
     /&gt;
@@ -3873,20 +3979,14 @@ import { fn } from 'storybook/test';</code></pre>
         { value: &#39;EPSG:5181&#39;, label: &#39;Korea 2000 / Central Belt (Kakao)&#39; },
         { value: &#39;EPSG:5186&#39;, label: &#39;Korea 2000 / East Belt (동부원점)&#39; },
         { value: &#39;EPSG:5174&#39;, label: &#39;Bessel 1841 / Korea Central Belt (구 지적도)&#39; },
+        {
+          value: &#39;EPSG:1000&#39;,
+          label: &#39;Bessel 1841 / Korea Central Belt 좌표계 길어~ 타이틀 길면 어떻게?&#39;,
+        },
         { value: &#39;EPSG:900913&#39;, label: &#39;Google Mercator (레거시)&#39;, readonly: true },
         { value: &#39;EPSG:0000&#39;, label: &#39;숨겨진 좌표계&#39;, visible: false },
-      ]}
-      placeholder=&quot;선택 또는 입력...&quot;
-      size=&quot;md&quot;
-      variant=&quot;default&quot;
-      invalid={false}
-      labelOnly={false}
-      valueOnly={false}
-      autoHighlight
-      disabled={false}
-      emptyText=&quot;항목이 없습니다&quot;
-      onValueChange={fn()}
-      onEnterKeyDown={fn()}
+      ]} placeholder=&quot;선택 또는 입력...&quot; size=&quot;md&quot; variant=&quot;default&quot; invalid={false} labelOnly={false} valueOnly={false} withValueOnSelect={false} autoHighlight disabled={false} emptyText=&quot;항목이 없습니다&quot; onValueChange={fn()} onEnterKeyDown={fn()}
+      aria-label=&quot;읽기 전용 콤보박스&quot;
       readOnly
       defaultValue=&quot;EPSG:5179&quot;
     /&gt;
@@ -3909,6 +4009,10 @@ import { fn } from 'storybook/test';</code></pre>
     { value: &#39;EPSG:5181&#39;, label: &#39;Korea 2000 / Central Belt (Kakao)&#39; },
     { value: &#39;EPSG:5186&#39;, label: &#39;Korea 2000 / East Belt (동부원점)&#39; },
     { value: &#39;EPSG:5174&#39;, label: &#39;Bessel 1841 / Korea Central Belt (구 지적도)&#39; },
+    {
+      value: &#39;EPSG:1000&#39;,
+      label: &#39;Bessel 1841 / Korea Central Belt 좌표계 길어~ 타이틀 길면 어떻게?&#39;,
+    },
     { value: &#39;EPSG:900913&#39;, label: &#39;Google Mercator (레거시)&#39;, readonly: true },
     { value: &#39;EPSG:0000&#39;, label: &#39;숨겨진 좌표계&#39;, visible: false },
   ]}
@@ -3918,6 +4022,7 @@ import { fn } from 'storybook/test';</code></pre>
   invalid={false}
   labelOnly={false}
   valueOnly={false}
+  withValueOnSelect={false}
   autoHighlight
   disabled={false}
   readOnly={false}
@@ -6830,7 +6935,7 @@ import { fn } from 'storybook/test';</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> DockPanel</h2>
       <div class="badges">
-        <label for="c-17-layout-dockpanel-props" class="badge ok as-toggle">29 prop types</label>
+        <label for="c-17-layout-dockpanel-props" class="badge ok as-toggle">30 prop types</label>
         <label for="c-17-layout-dockpanel-info" class="badge info as-toggle">1 info</label>
         <label for="c-17-layout-dockpanel-stories" class="badge ok as-toggle">9 stories</label>
         
@@ -6866,7 +6971,7 @@ import { fn } from 'storybook/test';</code></pre>
           <div class="note ok">
             <div class="row">
               <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
-              <span class="badge ok">29 prop types</span>
+              <span class="badge ok">30 prop types</span>
             </div>
             <pre><code>Component: src/components/DockPanel.tsx::DockPanel</code></pre>
             <pre><code>Props:</code></pre>
@@ -6963,6 +7068,11 @@ resizeDirections?: Enable
  * 리사이즈 핸들 방향별 커스텀 CSS 클래스 맵
  */
 resizeHandleClasses?: HandleClassName
+
+/**
+ * 리사이즈 핸들 방향별 커스텀 요소(아이콘 등) 맵
+ */
+resizeHandleComponents?: HandleComponent
 
 /**
  * 팝아웃 상태일 때 기존 도킹 영역에 플레이스홀더를 유지할지 여부 (false면 영역 축소)
@@ -12158,7 +12268,7 @@ import { fn } from 'storybook/test';</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> ResizablePanel</h2>
       <div class="badges">
-        <label for="c-32-layout-resizablepanel-props" class="badge ok as-toggle">19 prop types</label>
+        <label for="c-32-layout-resizablepanel-props" class="badge ok as-toggle">20 prop types</label>
         <label for="c-32-layout-resizablepanel-info" class="badge info as-toggle">1 info</label>
         <label for="c-32-layout-resizablepanel-stories" class="badge ok as-toggle">7 stories</label>
         
@@ -12194,7 +12304,7 @@ import { fn } from 'storybook/test';</code></pre>
           <div class="note ok">
             <div class="row">
               <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
-              <span class="badge ok">19 prop types</span>
+              <span class="badge ok">20 prop types</span>
             </div>
             <pre><code>Component: src/components/ResizablePanel.tsx::ResizablePanel</code></pre>
             <pre><code>Props:</code></pre>
@@ -12252,6 +12362,11 @@ resizeDirections?: Enable = {
  * 리사이즈 핸들 방향별 커스텀 CSS 클래스 맵
  */
 resizeHandleClasses?: HandleClassName
+
+/**
+ * 리사이즈 핸들 방향별 커스텀 요소(아이콘 등) 맵
+ */
+resizeHandleComponents?: HandleComponent
 
 style?: CSSProperties
 
@@ -13326,9 +13441,9 @@ import { LayersIcon, SettingsIcon, SlidersIcon } from 'lucide-react';</code></pr
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> SimpleSelect</h2>
       <div class="badges">
-        <label for="c-36-components-select-props" class="badge ok as-toggle">33 prop types</label>
+        <label for="c-36-components-select-props" class="badge ok as-toggle">34 prop types</label>
         <label for="c-36-components-select-info" class="badge info as-toggle">1 info</label>
-        <label for="c-36-components-select-stories" class="badge ok as-toggle">9 stories</label>
+        <label for="c-36-components-select-stories" class="badge ok as-toggle">10 stories</label>
         
         
       </div>
@@ -13362,7 +13477,7 @@ import { LayersIcon, SettingsIcon, SlidersIcon } from 'lucide-react';</code></pr
           <div class="note ok">
             <div class="row">
               <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
-              <span class="badge ok">33 prop types</span>
+              <span class="badge ok">34 prop types</span>
             </div>
             <pre><code>Component: src/components/Select.tsx::SimpleSelect</code></pre>
             <pre><code>Props:</code></pre>
@@ -13517,7 +13632,12 @@ variant?: &quot;default&quot; | &quot;ghost&quot; | &quot;outline-ghost&quot; = 
 /**
  * 선택 항목 우측에 실제 value 코드를 보조 텍스트로 함께 표시할지 여부
  */
-withValue?: boolean = true</code></pre>
+withValue?: boolean = true
+
+/**
+ * 선택 완료 후 표시되는 영역에도 라벨과 함께 value 코드를 표시할지 여부
+ */
+withValueOnSelect?: boolean = false</code></pre>
           </div>
         </div>
     
@@ -13541,10 +13661,10 @@ import { fn } from 'storybook/test';</code></pre>
               </div>
               
               
-              <pre><code>const Default = () =&gt; &lt;DefaultStory
+              <pre><code>const Default = () =&gt; &lt;ControlledSelectDemo
   items={[
     { value: &#39;EPSG:5179&#39;, title: &#39;Korea 2000 / Central Belt 2010&#39; },
-    { value: &#39;EPSG:4326&#39;, title: &#39;WGS 84 (GPS 위경도)&#39; },
+    { value: &#39;EPSG:4326&#39;, displayValue: &#39;WGS84&#39;, title: &#39;WGS 84 (GPS 위경도)&#39; },
     { value: &#39;EPSG:3857&#39;, title: &#39;WGS 84 / Pseudo-Mercator (웹 지도)&#39; },
     { value: &#39;EPSG:5181&#39;, title: &#39;Korea 2000 / Central Belt (Kakao)&#39; },
     { value: &#39;EPSG:5186&#39;, title: &#39;Korea 2000 / East Belt (동부원점)&#39; },
@@ -13555,6 +13675,36 @@ import { fn } from 'storybook/test';</code></pre>
   variant=&quot;default&quot;
   invalid={false}
   withValue
+  withValueOnSelect={false}
+  disabled={false}
+  readOnly={false}
+  emptyItem=&quot;선택&quot;
+  onValueChange={fn()}
+/&gt;;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">With Value On Select</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const WithValueOnSelect = () =&gt; &lt;WithValueOnSelectDemo
+  items={[
+    { value: &#39;EPSG:5179&#39;, title: &#39;Korea 2000 / Central Belt 2010&#39; },
+    { value: &#39;EPSG:4326&#39;, displayValue: &#39;WGS84&#39;, title: &#39;WGS 84 (GPS 위경도)&#39; },
+    { value: &#39;EPSG:3857&#39;, title: &#39;WGS 84 / Pseudo-Mercator (웹 지도)&#39; },
+    { value: &#39;EPSG:5181&#39;, title: &#39;Korea 2000 / Central Belt (Kakao)&#39; },
+    { value: &#39;EPSG:5186&#39;, title: &#39;Korea 2000 / East Belt (동부원점)&#39; },
+    { value: &#39;EPSG:5174&#39;, title: &#39;Bessel 1841 / Korea Central Belt&#39; },
+  ]}
+  placeholder=&quot;좌표계를 선택하세요&quot;
+  size=&quot;md&quot;
+  variant=&quot;default&quot;
+  invalid={false}
+  withValue
+  withValueOnSelect
   disabled={false}
   readOnly={false}
   emptyItem=&quot;선택&quot;
@@ -13569,10 +13719,10 @@ import { fn } from 'storybook/test';</code></pre>
               </div>
               
               
-              <pre><code>const WithoutValue = () =&gt; &lt;WithoutValueStory
+              <pre><code>const WithoutValue = () =&gt; &lt;ControlledSelectDemo
   items={[
     { value: &#39;EPSG:5179&#39;, title: &#39;Korea 2000 / Central Belt 2010&#39; },
-    { value: &#39;EPSG:4326&#39;, title: &#39;WGS 84 (GPS 위경도)&#39; },
+    { value: &#39;EPSG:4326&#39;, displayValue: &#39;WGS84&#39;, title: &#39;WGS 84 (GPS 위경도)&#39; },
     { value: &#39;EPSG:3857&#39;, title: &#39;WGS 84 / Pseudo-Mercator (웹 지도)&#39; },
     { value: &#39;EPSG:5181&#39;, title: &#39;Korea 2000 / Central Belt (Kakao)&#39; },
     { value: &#39;EPSG:5186&#39;, title: &#39;Korea 2000 / East Belt (동부원점)&#39; },
@@ -13583,10 +13733,12 @@ import { fn } from 'storybook/test';</code></pre>
   variant=&quot;default&quot;
   invalid={false}
   withValue={false}
+  withValueOnSelect={false}
   disabled={false}
   readOnly={false}
   emptyItem=&quot;선택&quot;
   onValueChange={fn()}
+  initialValue=&quot;EPSG:4326&quot;
 /&gt;;</code></pre>
               
             </div>
@@ -13597,10 +13749,10 @@ import { fn } from 'storybook/test';</code></pre>
               </div>
               
               
-              <pre><code>const Sizes = () =&gt; &lt;SizesStory
+              <pre><code>const Sizes = () =&gt; &lt;SizesDemo
   items={[
     { value: &#39;EPSG:5179&#39;, title: &#39;Korea 2000 / Central Belt 2010&#39; },
-    { value: &#39;EPSG:4326&#39;, title: &#39;WGS 84 (GPS 위경도)&#39; },
+    { value: &#39;EPSG:4326&#39;, displayValue: &#39;WGS84&#39;, title: &#39;WGS 84 (GPS 위경도)&#39; },
     { value: &#39;EPSG:3857&#39;, title: &#39;WGS 84 / Pseudo-Mercator (웹 지도)&#39; },
     { value: &#39;EPSG:5181&#39;, title: &#39;Korea 2000 / Central Belt (Kakao)&#39; },
     { value: &#39;EPSG:5186&#39;, title: &#39;Korea 2000 / East Belt (동부원점)&#39; },
@@ -13611,6 +13763,7 @@ import { fn } from 'storybook/test';</code></pre>
   variant=&quot;default&quot;
   invalid={false}
   withValue
+  withValueOnSelect={false}
   disabled={false}
   readOnly={false}
   emptyItem=&quot;선택&quot;
@@ -13620,15 +13773,15 @@ import { fn } from 'storybook/test';</code></pre>
             </div>
             <div class="note ok">
               <div class="row">
-                <span class="ex-name">Ghost Variant</span>
+                <span class="ex-name">Variants</span>
                 <span class="badge ok">story ok</span>
               </div>
               
               
-              <pre><code>const GhostVariant = () =&gt; &lt;GhostVariantStory
+              <pre><code>const Variants = () =&gt; &lt;VariantsDemo
   items={[
     { value: &#39;EPSG:5179&#39;, title: &#39;Korea 2000 / Central Belt 2010&#39; },
-    { value: &#39;EPSG:4326&#39;, title: &#39;WGS 84 (GPS 위경도)&#39; },
+    { value: &#39;EPSG:4326&#39;, displayValue: &#39;WGS84&#39;, title: &#39;WGS 84 (GPS 위경도)&#39; },
     { value: &#39;EPSG:3857&#39;, title: &#39;WGS 84 / Pseudo-Mercator (웹 지도)&#39; },
     { value: &#39;EPSG:5181&#39;, title: &#39;Korea 2000 / Central Belt (Kakao)&#39; },
     { value: &#39;EPSG:5186&#39;, title: &#39;Korea 2000 / East Belt (동부원점)&#39; },
@@ -13636,9 +13789,10 @@ import { fn } from 'storybook/test';</code></pre>
   ]}
   placeholder=&quot;좌표계를 선택하세요&quot;
   size=&quot;md&quot;
-  variant=&quot;ghost&quot;
+  variant=&quot;default&quot;
   invalid={false}
   withValue
+  withValueOnSelect={false}
   disabled={false}
   readOnly={false}
   emptyItem=&quot;선택&quot;
@@ -13655,9 +13809,17 @@ import { fn } from 'storybook/test';</code></pre>
               
               <pre><code>const EmptyItems = () =&gt; &lt;div className=&quot;flex w-72 flex-col gap-2&quot;&gt;
   &lt;SimpleSelect
-    placeholder=&quot;좌표계를 선택하세요&quot; size=&quot;md&quot; variant=&quot;default&quot; invalid={false} withValue disabled={false} readOnly={false} onValueChange={fn()}
     items={[]}
+    placeholder=&quot;좌표계를 선택하세요&quot;
+    size=&quot;md&quot;
+    variant=&quot;default&quot;
+    invalid={false}
+    withValue
+    withValueOnSelect={false}
+    disabled={false}
+    readOnly={false}
     emptyItem=&quot;선택 가능한 레이어가 없습니다&quot;
+    onValueChange={fn()}
   /&gt;
 &lt;/div&gt;;</code></pre>
               
@@ -13677,7 +13839,7 @@ import { fn } from 'storybook/test';</code></pre>
     &lt;SimpleSelect
       items={[
         { value: &#39;EPSG:5179&#39;, title: &#39;Korea 2000 / Central Belt 2010&#39; },
-        { value: &#39;EPSG:4326&#39;, title: &#39;WGS 84 (GPS 위경도)&#39; },
+        { value: &#39;EPSG:4326&#39;, displayValue: &#39;WGS84&#39;, title: &#39;WGS 84 (GPS 위경도)&#39; },
         { value: &#39;EPSG:3857&#39;, title: &#39;WGS 84 / Pseudo-Mercator (웹 지도)&#39; },
         { value: &#39;EPSG:5181&#39;, title: &#39;Korea 2000 / Central Belt (Kakao)&#39; },
         { value: &#39;EPSG:5186&#39;, title: &#39;Korea 2000 / East Belt (동부원점)&#39; },
@@ -13688,6 +13850,7 @@ import { fn } from 'storybook/test';</code></pre>
       variant=&quot;default&quot;
       invalid={false}
       withValue
+      withValueOnSelect={false}
       readOnly={false}
       emptyItem=&quot;선택&quot;
       onValueChange={fn()}
@@ -13702,7 +13865,7 @@ import { fn } from 'storybook/test';</code></pre>
     &lt;SimpleSelect
       items={[
         { value: &#39;EPSG:5179&#39;, title: &#39;Korea 2000 / Central Belt 2010&#39; },
-        { value: &#39;EPSG:4326&#39;, title: &#39;WGS 84 (GPS 위경도)&#39; },
+        { value: &#39;EPSG:4326&#39;, displayValue: &#39;WGS84&#39;, title: &#39;WGS 84 (GPS 위경도)&#39; },
         { value: &#39;EPSG:3857&#39;, title: &#39;WGS 84 / Pseudo-Mercator (웹 지도)&#39; },
         { value: &#39;EPSG:5181&#39;, title: &#39;Korea 2000 / Central Belt (Kakao)&#39; },
         { value: &#39;EPSG:5186&#39;, title: &#39;Korea 2000 / East Belt (동부원점)&#39; },
@@ -13713,6 +13876,7 @@ import { fn } from 'storybook/test';</code></pre>
       variant=&quot;default&quot;
       invalid={false}
       withValue
+      withValueOnSelect={false}
       disabled={false}
       emptyItem=&quot;선택&quot;
       onValueChange={fn()}
@@ -13734,7 +13898,7 @@ import { fn } from 'storybook/test';</code></pre>
   &lt;SimpleSelect
     items={[
       { value: &#39;EPSG:5179&#39;, title: &#39;Korea 2000 / Central Belt 2010&#39; },
-      { value: &#39;EPSG:4326&#39;, title: &#39;WGS 84 (GPS 위경도)&#39; },
+      { value: &#39;EPSG:4326&#39;, displayValue: &#39;WGS84&#39;, title: &#39;WGS 84 (GPS 위경도)&#39; },
       { value: &#39;EPSG:3857&#39;, title: &#39;WGS 84 / Pseudo-Mercator (웹 지도)&#39; },
       { value: &#39;EPSG:5181&#39;, title: &#39;Korea 2000 / Central Belt (Kakao)&#39; },
       { value: &#39;EPSG:5186&#39;, title: &#39;Korea 2000 / East Belt (동부원점)&#39; },
@@ -13745,6 +13909,7 @@ import { fn } from 'storybook/test';</code></pre>
     variant=&quot;default&quot;
     invalid={false}
     withValue
+    withValueOnSelect={false}
     disabled={false}
     readOnly={false}
     emptyItem=&quot;선택&quot;
@@ -13761,7 +13926,7 @@ import { fn } from 'storybook/test';</code></pre>
               </div>
               
               
-              <pre><code>const CompoundPattern = () =&gt; &lt;CompoundPatternStory /&gt;;</code></pre>
+              <pre><code>const CompoundPattern = () =&gt; &lt;CompoundPatternDemo /&gt;;</code></pre>
               
             </div>
             <div class="note ok">
@@ -13771,10 +13936,10 @@ import { fn } from 'storybook/test';</code></pre>
               </div>
               
               
-              <pre><code>const Invalid = () =&gt; &lt;InvalidStory
+              <pre><code>const Invalid = () =&gt; &lt;InvalidDemo
   items={[
     { value: &#39;EPSG:5179&#39;, title: &#39;Korea 2000 / Central Belt 2010&#39; },
-    { value: &#39;EPSG:4326&#39;, title: &#39;WGS 84 (GPS 위경도)&#39; },
+    { value: &#39;EPSG:4326&#39;, displayValue: &#39;WGS84&#39;, title: &#39;WGS 84 (GPS 위경도)&#39; },
     { value: &#39;EPSG:3857&#39;, title: &#39;WGS 84 / Pseudo-Mercator (웹 지도)&#39; },
     { value: &#39;EPSG:5181&#39;, title: &#39;Korea 2000 / Central Belt (Kakao)&#39; },
     { value: &#39;EPSG:5186&#39;, title: &#39;Korea 2000 / East Belt (동부원점)&#39; },
@@ -13785,6 +13950,7 @@ import { fn } from 'storybook/test';</code></pre>
   variant=&quot;default&quot;
   invalid={false}
   withValue
+  withValueOnSelect={false}
   disabled={false}
   readOnly={false}
   emptyItem=&quot;선택&quot;
