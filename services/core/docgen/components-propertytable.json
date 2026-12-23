@@ -194,6 +194,27 @@
               }
             ]
           },
+          "striped": {
+            "name": "striped",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "짝수/홀수 행 배경색 교차(줄무늬) 표시 여부",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "PropertyTableProps",
+              "fileName": "src/components/PropertyTable.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PropertyTableProps",
+                "fileName": "src/components/PropertyTable.tsx"
+              }
+            ]
+          },
           "onItemClick": {
             "name": "onItemClick",
             "required": false,
@@ -421,6 +442,22 @@
           "table": {
             "type": {
               "summary": "VirtualizeOptions"
+            }
+          }
+        },
+        "striped": {
+          "name": "striped",
+          "description": "짝수/홀수 행 배경색 교차(줄무늬) 표시 여부",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
             }
           }
         },

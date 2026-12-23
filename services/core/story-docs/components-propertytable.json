@@ -9,9 +9,15 @@
         "components-propertytable--default": {
           "id": "components-propertytable--default",
           "name": "Default",
-          "snippet": "const Default = () => (\n  <PropertyTable\n    onItemClick={fn()}\n    headers={[\n      { key: 'prop', title: '속성명', width: 160 },\n      { key: 'type', title: '타입', width: 120, align: 'center' },\n      { key: 'value', title: '값' },\n    ]}\n    variant=\"default\"\n    visibleHeaders\n    resizableColumn\n    tableWidthFixed\n    noScroll={false}\n    style={{ height: 180 }}\n    content={<tbody>\n      {SAMPLE_PROPERTIES.map(item => (\n        <tr key={item.id}>\n          <td>\n            <span>{item.name}</span>\n          </td>\n          <td className=\"justify-center text-muted-foreground\">\n            <span>{item.type}</span>\n          </td>\n          <td>\n            <span>{item.value}</span>\n          </td>\n        </tr>\n      ))}\n    </tbody>}\n  />\n);",
+          "snippet": "const Default = () => (\n  <PropertyTable\n    striped={false}\n    onItemClick={fn()}\n    headers={[\n      { key: 'prop', title: '속성명', width: 160 },\n      { key: 'type', title: '타입', width: 120, align: 'center' },\n      { key: 'value', title: '값' },\n    ]}\n    variant=\"default\"\n    visibleHeaders\n    resizableColumn\n    tableWidthFixed\n    noScroll={false}\n    style={{ height: 180 }}\n    content={<tbody>\n      {SAMPLE_PROPERTIES.map(item => (\n        <tr key={item.id}>\n          <td>\n            <span>{item.name}</span>\n          </td>\n          <td className=\"justify-center text-muted-foreground\">\n            <span>{item.type}</span>\n          </td>\n          <td>\n            <span>{item.value}</span>\n          </td>\n        </tr>\n      ))}\n    </tbody>}\n  />\n);",
           "template": [
             "const Default = () => (\n  <PropertyTable",
+            {
+              "kind": "attr",
+              "arg": "striped",
+              "text": "\n    striped={false}",
+              "space": "\n    "
+            },
             {
               "kind": "attr",
               "arg": "onItemClick",
@@ -70,6 +76,7 @@
               "kind": "attrs",
               "spread": true,
               "except": [
+                "striped",
                 "onItemClick",
                 "headers",
                 "variant",
@@ -88,12 +95,50 @@
           ],
           "warning": "Incomplete snippet: `SAMPLE_PROPERTIES` could not be resolved statically."
         },
+        "components-propertytable--striped": {
+          "id": "components-propertytable--striped",
+          "name": "Striped",
+          "snippet": "const Striped = () => <StripedTableDemo striped onItemClick={fn()} />;",
+          "template": [
+            "const Striped = () => <StripedTableDemo",
+            {
+              "kind": "attr",
+              "arg": "striped",
+              "text": " striped",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onItemClick",
+              "text": " onItemClick={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "striped",
+                "onItemClick"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
         "components-propertytable--unfixed-width-and-function-content": {
           "id": "components-propertytable--unfixed-width-and-function-content",
           "name": "Unfixed Width And Function Content",
-          "snippet": "const UnfixedWidthAndFunctionContent = () => (\n  <PropertyTable\n    onItemClick={fn()}\n    headers={[\n      { key: 'prop', title: '속성명', width: 220 },\n      { key: 'type', title: '타입', width: 220, align: 'right' },\n      { key: 'value', title: '값', width: 260 },\n    ]}\n    tableWidthFixed={false}\n    style={{ height: 150 }}\n    content={() => (\n      <tbody>\n        {SAMPLE_PROPERTIES.slice(0, 4).map(item => (\n          <tr key={item.id}>\n            <td>\n              <span>{item.name}</span>\n            </td>\n            <td>\n              <span>{item.type}</span>\n            </td>\n            <td>\n              <span>{item.value}</span>\n            </td>\n          </tr>\n        ))}\n      </tbody>\n    )}\n  />\n);",
+          "snippet": "const UnfixedWidthAndFunctionContent = () => (\n  <PropertyTable\n    striped={false}\n    onItemClick={fn()}\n    headers={[\n      { key: 'prop', title: '속성명', width: 220 },\n      { key: 'type', title: '타입', width: 220, align: 'right' },\n      { key: 'value', title: '값', width: 260 },\n    ]}\n    tableWidthFixed={false}\n    style={{ height: 150 }}\n    content={() => (\n      <tbody>\n        {SAMPLE_PROPERTIES.slice(0, 4).map(item => (\n          <tr key={item.id}>\n            <td>\n              <span>{item.name}</span>\n            </td>\n            <td>\n              <span>{item.type}</span>\n            </td>\n            <td>\n              <span>{item.value}</span>\n            </td>\n          </tr>\n        ))}\n      </tbody>\n    )}\n  />\n);",
           "template": [
             "const UnfixedWidthAndFunctionContent = () => (\n  <PropertyTable",
+            {
+              "kind": "attr",
+              "arg": "striped",
+              "text": "\n    striped={false}",
+              "space": "\n    "
+            },
             {
               "kind": "attr",
               "arg": "onItemClick",
@@ -128,6 +173,7 @@
               "kind": "attrs",
               "spread": true,
               "except": [
+                "striped",
                 "onItemClick",
                 "headers",
                 "tableWidthFixed",
@@ -145,9 +191,15 @@
         "components-propertytable--body-row-header": {
           "id": "components-propertytable--body-row-header",
           "name": "Body Row Header",
-          "snippet": "const BodyRowHeader = () => (\n  <PropertyTable\n    onItemClick={fn()}\n    headers={[\n      { key: 'header', title: '', width: 160 },\n      { key: 'col2', title: '', width: 200 },\n      { key: 'col3', title: '' },\n    ]}\n    visibleHeaders={false}\n    resizableColumn\n    tableWidthFixed\n    noScroll={false}\n    style={{ height: 180 }}\n    content={<tbody>\n      {SAMPLE_PROPERTIES.map(item => (\n        <tr key={item.id}>\n          <th scope=\"row\">\n            <span>{item.name}</span>\n          </th>\n          <td>\n            <span>{item.type}</span>\n          </td>\n          <td>\n            <span>{item.value}</span>\n          </td>\n        </tr>\n      ))}\n    </tbody>}\n  />\n);",
+          "snippet": "const BodyRowHeader = () => (\n  <PropertyTable\n    striped={false}\n    onItemClick={fn()}\n    headers={[\n      { key: 'header', title: '', width: 160 },\n      { key: 'col2', title: '', width: 200 },\n      { key: 'col3', title: '' },\n    ]}\n    visibleHeaders={false}\n    resizableColumn\n    tableWidthFixed\n    noScroll={false}\n    style={{ height: 180 }}\n    content={<tbody>\n      {SAMPLE_PROPERTIES.map(item => (\n        <tr key={item.id}>\n          <th scope=\"row\">\n            <span>{item.name}</span>\n          </th>\n          <td>\n            <span>{item.type}</span>\n          </td>\n          <td>\n            <span>{item.value}</span>\n          </td>\n        </tr>\n      ))}\n    </tbody>}\n  />\n);",
           "template": [
             "const BodyRowHeader = () => (\n  <PropertyTable",
+            {
+              "kind": "attr",
+              "arg": "striped",
+              "text": "\n    striped={false}",
+              "space": "\n    "
+            },
             {
               "kind": "attr",
               "arg": "onItemClick",
@@ -200,6 +252,7 @@
               "kind": "attrs",
               "spread": true,
               "except": [
+                "striped",
                 "onItemClick",
                 "headers",
                 "visibleHeaders",
@@ -220,9 +273,79 @@
         "components-propertytable--selectable": {
           "id": "components-propertytable--selectable",
           "name": "Selectable",
-          "snippet": "const Selectable = () => <SelectableTableDemo onItemClick={fn()} />;",
+          "snippet": "const Selectable = () => <SelectableTableDemo\n  striped={false}\n  onItemClick={fn()}\n/>;",
           "template": [
             "const Selectable = () => <SelectableTableDemo",
+            {
+              "kind": "attr",
+              "arg": "striped",
+              "text": "\n  striped={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onItemClick",
+              "text": "\n  onItemClick={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "striped",
+                "onItemClick"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-propertytable--with-checkbox-header": {
+          "id": "components-propertytable--with-checkbox-header",
+          "name": "With Checkbox Header",
+          "snippet": "const WithCheckboxHeader = () => <CheckboxHeaderTableDemo\n  striped={false}\n  onItemClick={fn()}\n/>;",
+          "template": [
+            "const WithCheckboxHeader = () => <CheckboxHeaderTableDemo",
+            {
+              "kind": "attr",
+              "arg": "striped",
+              "text": "\n  striped={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onItemClick",
+              "text": "\n  onItemClick={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "striped",
+                "onItemClick"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "components-propertytable--virtualized-rows": {
+          "id": "components-propertytable--virtualized-rows",
+          "name": "Virtualized Rows",
+          "snippet": "const VirtualizedRows = () => {\n  const rowCount = 200;\n  const headers: PropTableHeader[] = [\n    { key: 'seq', title: 'FID', width: 80, align: 'right' },\n    { key: 'code', title: '행정구역코드', width: 140, align: 'center' },\n    { key: 'name', title: '명칭' },\n  ];\n\n  return (\n    <div className=\"flex flex-col gap-2 font-sans text-xs\">\n      <span className=\"text-muted-foreground\">\n        가상 스크롤 렌더링 (28px 고정 행 높이, striped 오프셋 보정)\n      </span>\n      <PropertyTable\n        striped onItemClick={fn()}\n        headers={headers}\n        variant=\"selectable\"\n        style={{ height: 220 }}\n        virtualize={{\n          rowCount,\n          rowHeight: 28,\n          renderRow: (rowIdx, rowStyle) => (\n            <tr key={rowIdx} style={rowStyle}>\n              <td\n                className=\"justify-end font-mono text-muted-foreground\"\n                style={rowStyle}\n              >\n                <span>{rowIdx + 1}</span>\n              </td>\n              <td className=\"justify-center font-mono\" style={rowStyle}>\n                <span>{`41135${String(rowIdx % 999).padStart(3, '0')}`}</span>\n              </td>\n              <td style={rowStyle}>\n                <span>{`성남시 분당구 공간객체 #${rowIdx + 1}`}</span>\n              </td>\n            </tr>\n          ),\n        }}\n      />\n    </div>\n  );\n};",
+          "template": [
+            "const VirtualizedRows = () => {\n  const rowCount = 200;\n  const headers: PropTableHeader[] = [\n    { key: 'seq', title: 'FID', width: 80, align: 'right' },\n    { key: 'code', title: '행정구역코드', width: 140, align: 'center' },\n    { key: 'name', title: '명칭' },\n  ];\n\n  return (\n    <div className=\"flex flex-col gap-2 font-sans text-xs\">\n      <span className=\"text-muted-foreground\">\n        가상 스크롤 렌더링 (28px 고정 행 높이, striped 오프셋 보정)\n      </span>\n      <PropertyTable",
+            {
+              "kind": "attr",
+              "arg": "striped",
+              "text": "\n        striped",
+              "space": "\n        "
+            },
             {
               "kind": "attr",
               "arg": "onItemClick",
@@ -233,29 +356,18 @@
               "kind": "attrs",
               "spread": true,
               "except": [
+                "headers",
+                "variant",
+                "style",
+                "virtualize",
+                "striped",
                 "onItemClick"
               ],
               "separator": " ",
               "text": "",
               "space": " "
             },
-            " />;"
-          ]
-        },
-        "components-propertytable--with-checkbox-header": {
-          "id": "components-propertytable--with-checkbox-header",
-          "name": "With Checkbox Header",
-          "snippet": "const WithCheckboxHeader = () => <CheckboxHeaderTableDemo />;",
-          "template": [
-            "const WithCheckboxHeader = () => <CheckboxHeaderTableDemo />;"
-          ]
-        },
-        "components-propertytable--virtualized-rows": {
-          "id": "components-propertytable--virtualized-rows",
-          "name": "Virtualized Rows",
-          "snippet": "const VirtualizedRows = () => {\n  const rowCount = 200;\n  const headers: PropTableHeader[] = [\n    { key: 'seq', title: 'FID', width: 80, align: 'right' },\n    { key: 'code', title: '행정구역코드', width: 140, align: 'center' },\n    { key: 'name', title: '명칭' },\n  ];\n\n  return (\n    <div className=\"flex flex-col gap-2 font-sans text-xs\">\n      <span className=\"text-muted-foreground\">\n        가상 스크롤 렌더링 (28px 고정 행 높이)\n      </span>\n      <PropertyTable\n        headers={headers}\n        variant=\"selectable\"\n        style={{ height: 220 }}\n        virtualize={{\n          rowCount,\n          rowHeight: 28,\n          renderRow: (rowIdx, rowStyle) => (\n            <tr key={rowIdx} style={rowStyle}>\n              <td\n                className=\"justify-end font-mono text-muted-foreground\"\n                style={rowStyle}\n              >\n                <span>{rowIdx + 1}</span>\n              </td>\n              <td className=\"justify-center font-mono\" style={rowStyle}>\n                <span>{`41135${String(rowIdx % 999).padStart(3, '0')}`}</span>\n              </td>\n              <td style={rowStyle}>\n                <span>{`성남시 분당구 공간객체 #${rowIdx + 1}`}</span>\n              </td>\n            </tr>\n          ),\n        }}\n      />\n    </div>\n  );\n};",
-          "template": [
-            "const VirtualizedRows = () => {\n  const rowCount = 200;\n  const headers: PropTableHeader[] = [\n    { key: 'seq', title: 'FID', width: 80, align: 'right' },\n    { key: 'code', title: '행정구역코드', width: 140, align: 'center' },\n    { key: 'name', title: '명칭' },\n  ];\n\n  return (\n    <div className=\"flex flex-col gap-2 font-sans text-xs\">\n      <span className=\"text-muted-foreground\">\n        가상 스크롤 렌더링 (28px 고정 행 높이)\n      </span>\n      <PropertyTable\n        headers={headers}\n        variant=\"selectable\"\n        style={{ height: 220 }}\n        virtualize={{\n          rowCount,\n          rowHeight: 28,\n          renderRow: (rowIdx, rowStyle) => (\n            <tr key={rowIdx} style={rowStyle}>\n              <td\n                className=\"justify-end font-mono text-muted-foreground\"\n                style={rowStyle}\n              >\n                <span>{rowIdx + 1}</span>\n              </td>\n              <td className=\"justify-center font-mono\" style={rowStyle}>\n                <span>{`41135${String(rowIdx % 999).padStart(3, '0')}`}</span>\n              </td>\n              <td style={rowStyle}>\n                <span>{`성남시 분당구 공간객체 #${rowIdx + 1}`}</span>\n              </td>\n            </tr>\n          ),\n        }}\n      />\n    </div>\n  );\n};"
+            "\n        headers={headers}\n        variant=\"selectable\"\n        style={{ height: 220 }}\n        virtualize={{\n          rowCount,\n          rowHeight: 28,\n          renderRow: (rowIdx, rowStyle) => (\n            <tr key={rowIdx} style={rowStyle}>\n              <td\n                className=\"justify-end font-mono text-muted-foreground\"\n                style={rowStyle}\n              >\n                <span>{rowIdx + 1}</span>\n              </td>\n              <td className=\"justify-center font-mono\" style={rowStyle}>\n                <span>{`41135${String(rowIdx % 999).padStart(3, '0')}`}</span>\n              </td>\n              <td style={rowStyle}>\n                <span>{`성남시 분당구 공간객체 #${rowIdx + 1}`}</span>\n              </td>\n            </tr>\n          ),\n        }}\n      />\n    </div>\n  );\n};"
           ]
         },
         "components-propertytable--empty-no-data": {
@@ -277,9 +389,15 @@
         "components-propertytable--non-resizable-and-header-options": {
           "id": "components-propertytable--non-resizable-and-header-options",
           "name": "Non Resizable And Header Options",
-          "snippet": "const NonResizableAndHeaderOptions = () => (\n  <PropertyTable\n    onItemClick={fn()}\n    headers={[\n      { title: '선택', checkbox: true, width: 48, align: 'center' },\n      { title: '키 없음(0)', width: 0 },\n      { title: '값' },\n    ]}\n    resizableColumn={false}\n    headerStyle={{ backgroundColor: '#f8fafc' }}\n    checkProps={{\n      checked: false,\n      disabled: true,\n    }}\n    style={{ height: 150 }}\n    content={<tbody>\n      {SAMPLE_PROPERTIES.slice(0, 4).map(item => (\n        <tr key={item.id}>\n          <td />\n          <td>\n            <span>{item.name}</span>\n          </td>\n          <td>\n            <span>{item.value}</span>\n          </td>\n        </tr>\n      ))}\n    </tbody>}\n  />\n);",
+          "snippet": "const NonResizableAndHeaderOptions = () => (\n  <PropertyTable\n    striped={false}\n    onItemClick={fn()}\n    headers={[\n      { title: '선택', checkbox: true, width: 48, align: 'center' },\n      { title: '키 없음(0)', width: 0 },\n      { title: '값' },\n    ]}\n    resizableColumn={false}\n    headerStyle={{ backgroundColor: '#f8fafc' }}\n    checkProps={{\n      checked: false,\n      disabled: true,\n    }}\n    style={{ height: 150 }}\n    content={<tbody>\n      {SAMPLE_PROPERTIES.slice(0, 4).map(item => (\n        <tr key={item.id}>\n          <td />\n          <td>\n            <span>{item.name}</span>\n          </td>\n          <td>\n            <span>{item.value}</span>\n          </td>\n        </tr>\n      ))}\n    </tbody>}\n  />\n);",
           "template": [
             "const NonResizableAndHeaderOptions = () => (\n  <PropertyTable",
+            {
+              "kind": "attr",
+              "arg": "striped",
+              "text": "\n    striped={false}",
+              "space": "\n    "
+            },
             {
               "kind": "attr",
               "arg": "onItemClick",
@@ -326,6 +444,7 @@
               "kind": "attrs",
               "spread": true,
               "except": [
+                "striped",
                 "onItemClick",
                 "headers",
                 "resizableColumn",

@@ -620,7 +620,7 @@
 <header>
   <div class="wrap">
     <h1>Manifest Debugger</h1>
-    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><a class="filter-pill err" data-k="errors" href="#filter-errors">3/49 API errors</a><a class="filter-pill info" data-k="infos" href="#filter-infos">48/49 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">2/49 without API description</a><span class="filter-pill ok" aria-disabled="true">273 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">15/273 incomplete snippets</a></div>
+    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><a class="filter-pill err" data-k="errors" href="#filter-errors">3/49 API errors</a><a class="filter-pill info" data-k="infos" href="#filter-infos">48/49 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">2/49 without API description</a><span class="filter-pill ok" aria-disabled="true">274 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">15/274 incomplete snippets</a></div>
   </div>
 </header>
 <main>
@@ -11375,9 +11375,9 @@ variant?: &quot;destructive&quot; | &quot;primary&quot; | &quot;secondary&quot; 
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> PropertyTable</h2>
       <div class="badges">
-        <label for="c-29-components-propertytable-props" class="badge ok as-toggle">14 prop types</label>
+        <label for="c-29-components-propertytable-props" class="badge ok as-toggle">15 prop types</label>
         <label for="c-29-components-propertytable-info" class="badge info as-toggle">1 info</label>
-        <label for="c-29-components-propertytable-stories" class="badge ok as-toggle">10 stories · 4 incomplete</label>
+        <label for="c-29-components-propertytable-stories" class="badge ok as-toggle">11 stories · 4 incomplete</label>
         
         
       </div>
@@ -11411,7 +11411,7 @@ variant?: &quot;destructive&quot; | &quot;primary&quot; | &quot;secondary&quot; 
           <div class="note ok">
             <div class="row">
               <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
-              <span class="badge ok">14 prop types</span>
+              <span class="badge ok">15 prop types</span>
             </div>
             <pre><code>Component: src/components/PropertyTable.tsx::PropertyTable</code></pre>
             <pre><code>Props:</code></pre>
@@ -11468,6 +11468,11 @@ resizableColumn?: boolean = true
 selectIndex?: number
 
 /**
+ * 짝수/홀수 행 배경색 교차(줄무늬) 표시 여부
+ */
+striped?: boolean = false
+
+/**
  * table-layout: fixed 적용으로 컬럼 너비 고정 여부
  */
 tableWidthFixed?: boolean = true
@@ -11508,6 +11513,7 @@ import { fn } from 'storybook/test';</code></pre>
               
               <pre><code>const Default = () =&gt; (
   &lt;PropertyTable
+    striped={false}
     onItemClick={fn()}
     headers={[
       { key: &#39;prop&#39;, title: &#39;속성명&#39;, width: 160 },
@@ -11541,6 +11547,16 @@ import { fn } from 'storybook/test';</code></pre>
             </div>
             <div class="note ok">
               <div class="row">
+                <span class="ex-name">Striped</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Striped = () =&gt; &lt;StripedTableDemo striped onItemClick={fn()} /&gt;;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
                 <span class="ex-name">Unfixed Width And Function Content</span>
                 <span class="badge info">incomplete example</span>
               </div>
@@ -11548,6 +11564,7 @@ import { fn } from 'storybook/test';</code></pre>
               
               <pre><code>const UnfixedWidthAndFunctionContent = () =&gt; (
   &lt;PropertyTable
+    striped={false}
     onItemClick={fn()}
     headers={[
       { key: &#39;prop&#39;, title: &#39;속성명&#39;, width: 220 },
@@ -11586,6 +11603,7 @@ import { fn } from 'storybook/test';</code></pre>
               
               <pre><code>const BodyRowHeader = () =&gt; (
   &lt;PropertyTable
+    striped={false}
     onItemClick={fn()}
     headers={[
       { key: &#39;header&#39;, title: &#39;&#39;, width: 160 },
@@ -11623,7 +11641,10 @@ import { fn } from 'storybook/test';</code></pre>
               </div>
               
               
-              <pre><code>const Selectable = () =&gt; &lt;SelectableTableDemo onItemClick={fn()} /&gt;;</code></pre>
+              <pre><code>const Selectable = () =&gt; &lt;SelectableTableDemo
+  striped={false}
+  onItemClick={fn()}
+/&gt;;</code></pre>
               
             </div>
             <div class="note ok">
@@ -11633,7 +11654,10 @@ import { fn } from 'storybook/test';</code></pre>
               </div>
               
               
-              <pre><code>const WithCheckboxHeader = () =&gt; &lt;CheckboxHeaderTableDemo /&gt;;</code></pre>
+              <pre><code>const WithCheckboxHeader = () =&gt; &lt;CheckboxHeaderTableDemo
+  striped={false}
+  onItemClick={fn()}
+/&gt;;</code></pre>
               
             </div>
             <div class="note ok">
@@ -11654,9 +11678,10 @@ import { fn } from 'storybook/test';</code></pre>
   return (
     &lt;div className=&quot;flex flex-col gap-2 font-sans text-xs&quot;&gt;
       &lt;span className=&quot;text-muted-foreground&quot;&gt;
-        가상 스크롤 렌더링 (28px 고정 행 높이)
+        가상 스크롤 렌더링 (28px 고정 행 높이, striped 오프셋 보정)
       &lt;/span&gt;
       &lt;PropertyTable
+        striped onItemClick={fn()}
         headers={headers}
         variant=&quot;selectable&quot;
         style={{ height: 220 }}
@@ -11737,6 +11762,7 @@ import { fn } from 'storybook/test';</code></pre>
               
               <pre><code>const NonResizableAndHeaderOptions = () =&gt; (
   &lt;PropertyTable
+    striped={false}
     onItemClick={fn()}
     headers={[
       { title: &#39;선택&#39;, checkbox: true, width: 48, align: &#39;center&#39; },
